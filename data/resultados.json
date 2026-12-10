@@ -7,8 +7,19 @@
     "home": "Rayo Vallecano de Madrid",
     "away": "Athletic Club",
     "golesLocal": 0,
-    "golesVisitante": 0,
-    "resultado": "D"
+    "golesVisitante": 5,
+    "resultado": "A"
+  },
+  {
+    "id": "fd_564769",
+    "league": "primera",
+    "date": "2026-12-07T20:00:00Z",
+    "round": "Jornada 15",
+    "home": "Sevilla FC",
+    "away": "Málaga CF",
+    "golesLocal": 6,
+    "golesVisitante": 1,
+    "resultado": "H"
   },
   {
     "id": "fd_564771",

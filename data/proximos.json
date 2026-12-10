@@ -1,13 +1,5 @@
 [
   {
-    "id": "fd_564769",
-    "league": "primera",
-    "date": "2026-12-07T20:00:00Z",
-    "round": "Jornada 15",
-    "home": "Sevilla FC",
-    "away": "Málaga CF"
-  },
-  {
     "id": "fd_564783",
     "league": "primera",
     "date": "2026-12-11T20:00:00Z",
@@ -86,5 +78,77 @@
     "round": "Jornada 16",
     "home": "RCD Espanyol de Barcelona",
     "away": "RC Celta de Vigo"
+  },
+  {
+    "id": "fd_564797",
+    "league": "primera",
+    "date": "2026-12-19T13:00:00Z",
+    "round": "Jornada 17",
+    "home": "Sevilla FC",
+    "away": "Real Racing Club de Santander"
+  },
+  {
+    "id": "fd_564791",
+    "league": "primera",
+    "date": "2026-12-19T15:15:00Z",
+    "round": "Jornada 17",
+    "home": "Valencia CF",
+    "away": "RCD Espanyol de Barcelona"
+  },
+  {
+    "id": "fd_564792",
+    "league": "primera",
+    "date": "2026-12-19T17:30:00Z",
+    "round": "Jornada 17",
+    "home": "CA Osasuna",
+    "away": "Villarreal CF"
+  },
+  {
+    "id": "fd_564793",
+    "league": "primera",
+    "date": "2026-12-19T20:00:00Z",
+    "round": "Jornada 17",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol"
+  },
+  {
+    "id": "fd_564795",
+    "league": "primera",
+    "date": "2026-12-20T13:00:00Z",
+    "round": "Jornada 17",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Málaga CF"
+  },
+  {
+    "id": "fd_564794",
+    "league": "primera",
+    "date": "2026-12-20T15:15:00Z",
+    "round": "Jornada 17",
+    "home": "RC Celta de Vigo",
+    "away": "Club Atlético de Madrid"
+  },
+  {
+    "id": "fd_564789",
+    "league": "primera",
+    "date": "2026-12-20T17:30:00Z",
+    "round": "Jornada 17",
+    "home": "Getafe CF",
+    "away": "Levante UD"
+  },
+  {
+    "id": "fd_564790",
+    "league": "primera",
+    "date": "2026-12-20T17:30:00Z",
+    "round": "Jornada 17",
+    "home": "Deportivo Alavés",
+    "away": "Elche CF"
+  },
+  {
+    "id": "fd_564796",
+    "league": "primera",
+    "date": "2026-12-20T20:00:00Z",
+    "round": "Jornada 17",
+    "home": "RC Deportivo La Coruña",
+    "away": "Real Madrid CF"
   }
 ]
