@@ -1,39 +1,28 @@
-# Configurar la automatización con API-Football
+# Automatización de datos de la Quiniela
 
-## Qué hace y qué no hace
+La GitHub Action **Actualizar datos de Quiniela** (`.github/workflows/actualizar-datos.yml`) corre sola dos veces al día y publica en `data/`:
 
-- **Automático**: descargar resultados reales y próximos partidos de Primera y Segunda, actualizar el Elo de los equipos solo con pulsar un botón, crear equipos nuevos que aún no tuvieras en tu base al importarlos.
-- **Manual, a propósito**: lesiones y sanciones. Las he dejado fuera de la automatización porque el free tier de API-Football (y en general casi cualquier API asequible) tiene datos de bajas incompletos y con retraso, especialmente en Segunda y Liga F — peor que no tener el dato es tener un dato de bajas erróneo metido en el modelo sin que lo notes. El formulario manual por jugador que ya tenías sigue siendo la fuente fiable para esto.
-- **Liga F**: pendiente de tu verificación (ver paso 3). No quise adivinar el ID ni prometerte una cobertura que luego resulte no estar disponible en el plan gratuito.
+| Fichero | Qué contiene | Fuente |
+| --- | --- | --- |
+| `resultados.json` | Resultados de Primera, Segunda y Liga F | Primera: football-data.org (Secret `FOOTBALL_DATA_TOKEN`). Segunda y Liga F: JSON público de ESPN, sin clave |
+| `proximos.json` | Próximos partidos de las tres ligas | Las mismas |
+| `boleto.json` | Los 15 partidos del boleto oficial abierto, con porcentajes de casas de apuestas y de LAE (público), ya enlazados con su partido real | Página pública de pronósticos (`BOLETO_URL` en `scripts/fetch-data.js`) |
+| `boletos-historico.json` | Copia de cada boleto leído, para el backtest | — |
 
-## Pasos
+La primera vez que corre con ESPN descarga toda la temporada de Segunda y Liga F para que su Elo arranque con datos reales.
 
-### 1. Consigue tu clave gratuita
-Ve a [api-football.com](https://www.api-football.com) → Sign up → panel del dashboard → copia tu API Key (plan gratuito: 100 peticiones/día, sin tarjeta de crédito).
+## En la web
 
-### 2. Guárdala como Secret del repo (nunca la subas al código)
-En tu repositorio de GitHub: **Settings → Secrets and variables → Actions → New repository secret**
-- Name: `API_FOOTBALL_KEY`
-- Value: tu clave
+- **Al abrir la app** se aplican solos los resultados nuevos al Elo y se carga el boleto oficial (si no hay jornada abierta). Si llega un boleto nuevo con otra jornada abierta, aparece un aviso para cargarlo con un toque.
+- **Columna**: reparto óptimo de dobles y triples, modo presupuesto, probabilidades de 10 a 14 aciertos, Pleno al 15, signos de valor y exportación a texto o PDF.
+- **Historial**: backtest real (jornadas cerradas) y aproximado (temporada actual recalculada sin mirar el futuro).
 
-### 3. Verifica el ID de Liga F (Primera y Segunda ya están puestos: 140 y 141)
-Desde tu ordenador, con Node instalado:
+## Por qué el boleto no sale de SELAE
+
+Loterías no publica en JSON los partidos de la jornada abierta (solo los de jornadas jugadas) y bloquea las IPs de servidores como las de GitHub. Por eso el boleto se lee de una página pública de pronósticos. Si esa página cambia de formato, la Action **no machaca** un boleto bueno con uno roto y deja un aviso en el log y en la app. Para cambiar de fuente: modifica `BOLETO_URL` o crea el Secret `BOLETO_URL` y pasa la variable en el workflow.
+
+## Probar sin red
+
 ```
-API_FOOTBALL_KEY=tu_clave node scripts/find-league-id.js "Liga F"
+node scripts/test-boleto-lib.js
 ```
-Te dará el ID correcto y si tu plan cubre sus fixtures. Rellénalo en `data/leagues-config.json`, campo `liga_f.id`, y borra la nota `_pendiente`.
-
-### 4. Lanza la Action manualmente la primera vez
-En GitHub: pestaña **Actions → Actualizar datos de Quiniela → Run workflow**. Tarda unos segundos y genera `data/resultados.json` y `data/proximos.json` con datos reales. A partir de ahí corre sola los lunes y jueves.
-
-### 5. Úsalo desde la web
-- **Pestaña Jornada → "↓ Importar API"**: te lista los próximos partidos de Primera/Segunda (y Liga F si la activaste) para que marques cuáles quieres meter en la columna de esta semana. Los equipos que no tengas ya en tu base se crean solos con Elo inicial 1500 — ajústalo a mano en Equipos si tienes mejor criterio sobre su nivel real.
-- **Pestaña Historial → "↓ Sincronizar API"**: aplica automáticamente todos los resultados reales nuevos al Elo de los equipos. Puedes seguir marcando resultados a mano con los botones 1/X/2 para jornadas antiguas o si prefieres no depender de la Action.
-
-## Por qué no se llama a la API directamente desde el navegador
-
-Dos razones, no una sola preferencia de diseño:
-1. **Seguridad**: tu web es un repo público en GitHub Pages. Cualquier clave puesta en el JavaScript del navegador queda visible para cualquiera que abra el código fuente — te la robarían y gastarían tu cuota en horas.
-2. **Compatibilidad**: la mayoría de APIs de datos (incluida esta) están pensadas para llamarse desde un servidor, no desde un navegador, y no siempre devuelven las cabeceras CORS necesarias para que `fetch()` funcione desde `tu-usuario.github.io`.
-
-La GitHub Action resuelve ambas cosas: corre en los servidores de GitHub (nunca en el navegador de nadie), tiene la clave a salvo como Secret, y dos ficheros JSON son lo único que se publica — dato inofensivo, no una puerta a tu clave.

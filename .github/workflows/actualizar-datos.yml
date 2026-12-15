@@ -2,9 +2,10 @@ name: Actualizar datos de Quiniela
 
 on:
   schedule:
-    # Lunes y jueves a las 06:00 UTC (08:00 hora peninsular en horario de verano).
-    # Ajusta si prefieres otra cadencia — cada ejecución gasta muy pocas peticiones.
-    - cron: '0 6 * * 1,4'
+    # Cada día a las 06:17 y 17:17 UTC. Diario porque el boleto se publica a
+    # mitad de semana y los porcentajes de LAE se van llenando hasta el cierre;
+    # los lunes trae además los resultados del fin de semana.
+    - cron: '17 6,17 * * *'
   workflow_dispatch: {}   # permite lanzarlo a mano desde la pestaña "Actions" de GitHub
 
 permissions:
@@ -22,16 +23,17 @@ jobs:
         with:
           node-version: '20'
 
-      - name: Descargar datos de football-data.org
+      - name: Descargar resultados, próximos partidos y boleto oficial
         env:
           FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
+          BOLETO_URL: ${{ secrets.BOLETO_URL }}
         run: node scripts/fetch-data.js
 
       - name: Publicar cambios si los hay
         run: |
           git config user.name "quiniela-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add data/resultados.json data/proximos.json
+          git add data/*.json
           git diff --cached --quiet && exit 0
           git commit -m "Actualizar datos de jornada [automático]"
           git pull --rebase origin main

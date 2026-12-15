@@ -2,14 +2,16 @@
   "primera": {
     "provider": "football-data",
     "code": "PD",
-    "name": "Primera División (La Liga) — automatizada vía football-data.org"
+    "name": "Primera División (La Liga) — football-data.org"
   },
   "segunda": {
-    "provider": "manual",
-    "name": "Segunda División — sin API gratuita con temporada actual conocida; entrada manual desde la web"
+    "provider": "espn",
+    "code": "esp.2",
+    "name": "Segunda División — JSON público de ESPN (sin clave)"
   },
   "liga_f": {
-    "provider": "manual",
-    "name": "Liga F — sin API gratuita con temporada actual conocida; entrada manual desde la web"
+    "provider": "espn",
+    "code": "esp.w.1",
+    "name": "Liga F — JSON público de ESPN (sin clave)"
   }
 }
