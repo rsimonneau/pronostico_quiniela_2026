@@ -220,6 +220,13 @@
   .valor{color:var(--gold); font-weight:700;}
   button.small{padding:6px 10px; font-size:12px;}
   #printArea{display:none;}
+  .players-cols .player-row{flex-direction:column; align-items:stretch; gap:4px;}
+  .players-cols .status-select{width:100%;}
+  .pmeta{display:block; font-size:10.5px; color:var(--ink-soft); font-weight:400; white-space:normal;}
+  .player-row .pname{white-space:normal;}
+  .imp{font-family:'Space Mono',monospace; font-size:11px; color:var(--ink-soft); min-width:22px; text-align:right;}
+  .st{font-size:10px; padding:1px 5px; border-radius:5px; color:#fff; margin-left:4px;}
+  .st.baja{background:var(--red);} .st.duda{background:var(--gold);}
   @media print{
     body > *:not(#printArea){display:none !important;}
     #printArea{display:block !important; color:#000; font-family:Arial, sans-serif;}
@@ -355,11 +362,21 @@ function eloWinProb(home, away, cfg){
   return 1/(1+Math.pow(10, -diff/400));
 }
 
+// Bajas → multiplicadores de goles esperados.
+//  - Ataque: menos goles propios.
+//  - Defensa: MÁS goles del rival (antes se aplicaba al revés: una baja
+//    defensiva reducía los goles que encajabas).
+// Formato nuevo (plantillas automáticas): attackLoss / defenseLoss = suma de
+// importancias de los ausentes. Formato antiguo: conteo de bajas.
 function absenceAttackPenalty(abs){
-  return Math.max(0.70, 1.0 - 0.06*abs.attackersOut - 0.02*abs.totalOut);
+  if(!abs) return 1;
+  if(abs.attackLoss!=null) return Math.max(0.70, 1.0 - 0.10*abs.attackLoss);
+  return Math.max(0.70, 1.0 - 0.06*(abs.attackersOut||0) - 0.02*(abs.totalOut||0));
 }
 function absenceDefensePenalty(abs){
-  return Math.max(0.65, 1.0 - 0.07*abs.defendersOut - 0.02*abs.totalOut);
+  if(!abs) return 1;
+  if(abs.defenseLoss!=null) return Math.min(1.35, 1.0 + 0.10*abs.defenseLoss);
+  return Math.min(1.35, 1.0 + 0.07*(abs.defendersOut||0) + 0.02*(abs.totalOut||0));
 }
 
 // Traduce la diferencia de Elo en un multiplicador de ataque/defensa, para
@@ -388,11 +405,25 @@ function expectedGoals(home, away, cfg, homeAbs, awayAbs, qHome, qAway){
   return [Math.max(0.1,lamHome), Math.max(0.1,lamAway)];
 }
 
-function scoreMatrix(lamHome, lamAway, maxGoals=6){
+// Corrección de Dixon-Coles: el Poisson independiente subestima los
+// marcadores cortos igualados (0-0, 1-1). rho < 0 les da más peso y con
+// ello más X, sobre todo en partidos parejos y de pocos goles. -0.10 es un
+// valor moderado (la validación con esta temporada lo apoya en Primera y
+// Liga F; en Segunda es neutro).
+const DC_RHO = -0.10;
+function scoreMatrix(lamHome, lamAway, maxGoals=6, rho=DC_RHO){
   const hp=[], ap=[];
   for(let i=0;i<=maxGoals;i++){ hp.push(poissonPmf(i,lamHome)); ap.push(poissonPmf(i,lamAway)); }
   const m = [];
   for(let i=0;i<=maxGoals;i++){ const row=[]; for(let j=0;j<=maxGoals;j++){ row.push(hp[i]*ap[j]); } m.push(row); }
+  if(rho){
+    m[0][0] *= Math.max(0, 1 - lamHome*lamAway*rho);
+    m[0][1] *= Math.max(0, 1 + lamHome*rho);
+    m[1][0] *= Math.max(0, 1 + lamAway*rho);
+    m[1][1] *= Math.max(0, 1 - rho);
+    let s = 0; m.forEach(r=>r.forEach(v=>s+=v));
+    m.forEach(r=>r.forEach((v,j)=>r[j]=v/s));
+  }
   return m;
 }
 function outcomeProbsFromMatrix(m){
@@ -414,9 +445,10 @@ function predictMatch(home, away, league, homeAbs, awayAbs, qHome=0, qAway=0, el
   qAway = Math.max(-0.10, Math.min(0.10, qAway));
 
   const eloRaw = eloWinProb(home, away, cfg);
-  const eloPH = eloRaw*(1-cfg.drawBase);
-  const eloPA = (1-eloRaw)*(1-cfg.drawBase);
-  const eloPD = cfg.drawBase;
+  const drawBase = (typeof drawBaseFor==='function') ? drawBaseFor(league, cfg) : cfg.drawBase;
+  const eloPH = eloRaw*(1-drawBase);
+  const eloPA = (1-eloRaw)*(1-drawBase);
+  const eloPD = drawBase;
 
   const [lamH,lamA] = expectedGoals(home, away, cfg, homeAbs, awayAbs, qHome, qAway);
   const m = scoreMatrix(lamH, lamA);
@@ -429,6 +461,10 @@ function predictMatch(home, away, league, homeAbs, awayAbs, qHome=0, qAway=0, el
   let pA = w*eloPA + (1-w)*poisPA;
   const tot = pH+pD+pA;
   pH/=tot; pD/=tot; pA/=tot;
+  // Empuje manual a la X (ajustes de la pestaña Columna): sube la X y quita
+  // lo mismo a 1 y 2 en proporción.
+  const empuje = (typeof db!=='undefined' && db.modelConfig && db.modelConfig.empujeX) || 0;
+  if(empuje){ const k = Math.min(empuje, 0.9*(pH+pA)); const r = (pH+pA-k)/(pH+pA); pH*=r; pA*=r; pD+=k; }
 
   const probs = [['1',pH],['X',pD],['2',pA]].sort((a,b)=>b[1]-a[1]);
   const [sign, conf] = probs[0];
@@ -440,8 +476,8 @@ function predictMatch(home, away, league, homeAbs, awayAbs, qHome=0, qAway=0, el
   if(cfg.lowConfidence) notes.push(league==='otra'
     ? 'Otra competición: el Elo de estos equipos no se actualiza con resultados — la columna usa las casas de apuestas si hay datos.'
     : 'Liga F: histórico público más limitado — usar con más margen de error.');
-  if(homeAbs.totalOut>=3) notes.push(`${home.name} con ${homeAbs.totalOut} bajas de titulares: alta incertidumbre.`);
-  if(awayAbs.totalOut>=3) notes.push(`${away.name} con ${awayAbs.totalOut} bajas de titulares: alta incertidumbre.`);
+  if((homeAbs.totalOut||0)>=3) notes.push(`${home.name} con ${homeAbs.totalOut} bajas de titulares: alta incertidumbre.`);
+  if((awayAbs.totalOut||0)>=3) notes.push(`${away.name} con ${awayAbs.totalOut} bajas de titulares: alta incertidumbre.`);
 
   return { pH, pD, pA, score, sign, confidence:conf, recommendDouble, doubleSigns, notes };
 }
@@ -566,7 +602,27 @@ function computePrediction(match){
   const home = ensureTeam(match.homeId);
   const away = ensureTeam(match.awayId);
   if(!home || !away) return null;
-  return predictMatch(home, away, match.league, match.homeAbs, match.awayAbs, match.qHome||0, match.qAway||0);
+  const hAbs = effectiveAbsences(match, 'home', home);
+  const aAbs = effectiveAbsences(match, 'away', away);
+  let qH = match.qHome||0, qA = match.qAway||0;
+  const notesCtx = [];
+  if(db.modelConfig.motivacion && match.league!=='otra'){
+    [[home,'H'],[away,'A']].forEach(([t,side])=>{
+      const c = teamContext(t);
+      if(!c) return;
+      if(side==='H') qH += c.factor; else qA += c.factor;
+      const bits = [`${c.pos}º, ${c.pts} pts`, c.form ? `forma ${c.form}` : '', c.racha, c.texto].filter(Boolean);
+      notesCtx.push(`${t.name}: ${bits.join(' · ')}`);
+    });
+  }
+  const pred = predictMatch(home, away, match.league, hAbs, aAbs, qH, qA);
+  [[home,hAbs],[away,aAbs]].forEach(([t,abs])=>{
+    const out = abs.key.filter(k=>k.st!=='ok');
+    if(out.length) pred.notes.push(`${t.name}: ` + out.map(k=>`${k.name} ${k.st==='duda'?'(duda)':'('+(k.motivo||'baja').toLowerCase()+')'}`).join(', '));
+  });
+  pred.notes.push(...notesCtx);
+  pred.hAbs = hAbs; pred.aAbs = aAbs;
+  return pred;
 }
 
 function renderCoupon(match, idx){
@@ -623,16 +679,19 @@ function renderCoupon(match, idx){
   </div>`;
 }
 
-function playerRowHtml(team, playerId, side, idx){
-  const p = team.players.find(pl=>pl.id===playerId);
-  const status = (db.jornada.matches[idx][side+'Abs'].marks[playerId]) || 'ok';
+function playerRowHtml(match, p, side, idx){
+  const status = playerStatusIn(match, side, p);
+  const manual = !!(match[side+'Abs'].marks||{})[p.id];
+  const meta = [p.pos, p.titular!=null ? `tit. ${Math.round(p.titular*100)}%` : '',
+    p.fantasyAvg!=null ? `${p.fantasyAvg.toFixed(1)} pts/p` : (p.goals ? `${p.goals} g` : ''),
+    p.yc ? `${p.yc}🟨` : '', p.motivo && p.autoStatus!=='ok' ? p.motivo : ''].filter(Boolean).join(' · ');
   return `
     <div class="player-row">
-      <span class="pname">${escapeHtml(p.name)} <span style="color:var(--ink-soft); font-size:11px;">${p.pos||''}</span></span>
-      <select class="status-select ${status==='baja'?'baja':status==='duda'?'duda':''}" data-player="${playerId}" data-side="${side}" data-idx="${idx}">
-        <option value="ok" ${status==='ok'?'selected':''}>Titular</option>
+      <span class="pname">${escapeHtml(p.name)}<span class="pmeta">${escapeHtml(meta)}${manual?' · <b>manual</b>':''}</span></span>
+      <select class="status-select ${status==='baja'?'baja':status==='duda'?'duda':''}" data-player="${escapeHtml(p.id)}" data-side="${side}" data-idx="${idx}">
+        <option value="ok" ${status==='ok'?'selected':''}>Disponible</option>
         <option value="duda" ${status==='duda'?'selected':''}>Duda</option>
-        <option value="baja" ${status==='baja'?'selected':''}>Lesión/Sanción</option>
+        <option value="baja" ${status==='baja'?'selected':''}>Baja</option>
       </select>
     </div>`;
 }
@@ -662,46 +721,32 @@ function wireCoupon(match, idx){
 
 function renderPlayerPanels(match, idx){
   const home = ensureTeam(match.homeId), away = ensureTeam(match.awayId);
+  const panel = (team, side) => {
+    const roster = teamRoster(team);
+    if(!roster.length) return '<div style="font-size:12px;color:var(--ink-soft);">Sin plantilla (la Action la descarga sola; también puedes añadir jugadores en Equipos)</div>';
+    // Importantes primero; el resto, solo si tienen alguna incidencia
+    const shown = roster.filter(p=>p.importancia>=0.25 || playerStatusIn(match, side, p)!=='ok')
+      .sort((a,b)=>b.importancia-a.importancia);
+    const rest = roster.length - shown.length;
+    return shown.map(p=>playerRowHtml(match,p,side,idx)).join('') +
+      (rest>0 ? `<div class="pmeta" style="margin-top:6px;">+${rest} jugadores poco habituales (ver en Equipos)</div>` : '');
+  };
   const homeEl = document.getElementById('players-home-'+idx);
   const awayEl = document.getElementById('players-away-'+idx);
-  const homeHtml = (home.players||[]).map(p=>playerRowHtml(home,p.id,'home',idx)).join('')
-    || '<div style="font-size:12px;color:var(--ink-soft);">Sin plantilla añadida (edítala en Equipos)</div>';
-  const awayHtml = (away.players||[]).map(p=>playerRowHtml(away,p.id,'away',idx)).join('')
-    || '<div style="font-size:12px;color:var(--ink-soft);">Sin plantilla añadida (edítala en Equipos)</div>';
-  homeEl.innerHTML = homeHtml;
-  awayEl.innerHTML = awayHtml;
-
+  homeEl.innerHTML = panel(home,'home');
+  awayEl.innerHTML = panel(away,'away');
   [...homeEl.querySelectorAll('select'), ...awayEl.querySelectorAll('select')].forEach(sel=>{
     sel.addEventListener('change', (e)=>{
       const side = e.target.dataset.side, playerId = e.target.dataset.player;
-      const status = e.target.value;
       const team = side==='home'?home:away;
-      const player = team.players.find(p=>p.id===playerId);
-      const absKey = side+'Abs';
-      match[absKey].marks[playerId] = status;
-      recomputeAbsences(match, absKey, team);
+      const p = teamRoster(team).find(x=>x.id===playerId);
+      const marks = match[side+'Abs'].marks = match[side+'Abs'].marks || {};
+      if(p && e.target.value === (p.autoStatus||'ok')) delete marks[playerId];   // vuelve al automático
+      else marks[playerId] = e.target.value;
       saveDB();
-      sel.className = 'status-select ' + (status==='baja'?'baja':status==='duda'?'duda':'');
       refreshCouponNumbers(match, idx);
     });
   });
-}
-
-function recomputeAbsences(match, absKey, team){
-  const marks = match[absKey].marks;
-  let attackersOut=0, defendersOut=0, totalOut=0;
-  Object.entries(marks).forEach(([pid, status])=>{
-    if(status==='baja'){
-      totalOut++;
-      const p = team.players.find(pl=>pl.id===pid);
-      const pos = (p && p.pos || '').toLowerCase();
-      if(pos.includes('del') || pos.includes('centro')) attackersOut++;
-      if(pos.includes('def') || pos.includes('porter')) defendersOut++;
-    }
-  });
-  match[absKey].attackersOut = attackersOut;
-  match[absKey].defendersOut = defendersOut;
-  match[absKey].totalOut = totalOut;
 }
 
 function refreshCouponNumbers(match, idx){
@@ -895,6 +940,8 @@ async function syncResultadosDesdeAPI(opts={}){
   const createdTeams = [];
   let applied = 0;
 
+  // Aplicar en orden cronológico (el fichero viene del más nuevo al más antiguo)
+  items = items.slice().sort((a,b)=>new Date(a.date)-new Date(b.date));
   items.forEach(r=>{
     if(appliedSet.has(r.id) || !r.resultado || !LEAGUE_CONFIG[r.league]) return;
     const linked = histByApi.get(r.id);
@@ -919,6 +966,225 @@ async function syncResultadosDesdeAPI(opts={}){
   if(createdTeams.length) msg += `\n\nEquipos añadidos automáticamente (Elo inicial 1500): ${createdTeams.join(', ')}`;
   if(applied===0 && createdTeams.length===0) msg = 'No había resultados nuevos por aplicar — ya estás al día.';
   alert(msg);
+}
+
+/* =============================================================================
+   PLANTILLAS AUTOMÁTICAS, CLASIFICACIÓN Y CONTEXTO (motivación, racha, X)
+   -----------------------------------------------------------------------------
+   Datos que publica la Action:
+     data/plantillas.json  → jugadores, estado (ok/duda/baja), titularidad
+                             estimada, rendimiento e importancia (0..1)
+     data/resultados.json  → con él se calcula la clasificación y la racha
+   ========================================================================== */
+
+let plantillasRemote = null;   // data/plantillas.json
+let resultadosCache = null;    // data/resultados.json
+let standingsCache = {};       // league → tabla
+
+function loadCachedPlantillas(){
+  try { plantillasRemote = JSON.parse(localStorage.getItem('quiniela_plantillas_v1')||'null'); } catch(e){}
+}
+loadCachedPlantillas();
+
+db.modelConfig = Object.assign({ motivacion:true, empujeX:0 }, db.modelConfig||{});
+
+/* ---- Plantillas ---- */
+
+function remoteTeamFor(team){
+  if(!plantillasRemote || !team) return null;
+  if(team._rk && plantillasRemote.equipos[team._rk] && plantillasRemote.equipos[team._rk].league===team.league
+     && teamNamesMatch(plantillasRemote.equipos[team._rk].team, team.name)) return plantillasRemote.equipos[team._rk];
+  const i = plantillasRemote.equipos.findIndex(t=>t.league===team.league && teamNamesMatch(t.team, team.name));
+  team._rk = i>=0 ? i : null;
+  return i>=0 ? plantillasRemote.equipos[i] : null;
+}
+
+const POS_LABEL = { POR:'Portero', DEF:'Defensa', MED:'Centrocampista', DEL:'Delantero' };
+function posCode(pos){
+  const p = String(pos||'').toLowerCase();
+  if(p.startsWith('por') || p==='g') return 'POR';
+  if(p.startsWith('def')) return 'DEF';
+  if(p.startsWith('del')) return 'DEL';
+  return 'MED';
+}
+function playerKey(name){ return 'a:' + String(name).normalize('NFD').replace(/[̀-ͯ]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-'); }
+
+/**
+ * Plantilla completa del equipo: la automática (si hay) + los jugadores
+ * añadidos a mano. Los manuales sin datos cuentan como titulares habituales.
+ */
+function teamRoster(team){
+  const out = [];
+  const rt = remoteTeamFor(team);
+  if(rt) rt.players.forEach(p=>out.push({
+    id: playerKey(p.name), name:p.name, pos:p.pos, auto:true,
+    autoStatus:p.status||'ok', motivo:p.motivo||null,
+    titular: p.titular ?? null, importancia: p.importancia ?? 0.5,
+    rendimiento: p.rendimiento ?? null, fantasyPts: p.fantasyPts ?? null, fantasyAvg: p.fantasyAvg ?? null,
+    apps:p.apps, starts:p.starts, goals:p.goals, assists:p.assists, yc:p.yc, rc:p.rc,
+  }));
+  (team.players||[]).forEach(p=>{
+    if(out.some(o=>o.name.toLowerCase()===p.name.toLowerCase())) return;
+    out.push({ id:p.id, name:p.name, pos:posCode(p.pos), auto:false, autoStatus:'ok', motivo:null, titular:null, importancia:0.6 });
+  });
+  return out;
+}
+
+/** Estado efectivo de un jugador en un partido: lo que marques a mano manda; si no, el automático. */
+function playerStatusIn(match, side, p){
+  const marks = (match[side+'Abs'] && match[side+'Abs'].marks) || {};
+  return marks[p.id] || p.autoStatus || 'ok';
+}
+
+/**
+ * Bajas ponderadas por importancia.
+ *  - Una baja resta según su importancia (titularidad × rendimiento).
+ *  - Una duda cuenta la mitad.
+ *  - Delanteros pesan en ataque; defensas y sobre todo el portero, en defensa;
+ *    los centrocampistas un poco en ambas.
+ */
+const ABS_WEIGHTS = { DEL:{att:1.0, def:0.0}, MED:{att:0.55, def:0.30}, DEF:{att:0.10, def:1.0}, POR:{att:0, def:1.4} };
+function effectiveAbsences(match, side, team){
+  let attackLoss=0, defenseLoss=0, totalOut=0;
+  const key = [];
+  teamRoster(team).forEach(p=>{
+    const st = playerStatusIn(match, side, p);
+    if(st==='ok') return;
+    const f = st==='baja' ? 1 : 0.5;
+    const w = ABS_WEIGHTS[p.pos] || ABS_WEIGHTS.MED;
+    attackLoss += f * p.importancia * w.att;
+    defenseLoss += f * p.importancia * w.def;
+    if(st==='baja' && p.importancia>=0.45) totalOut++;
+    if(p.importancia>=0.45) key.push({ name:p.name, st, motivo:p.motivo, titular:p.titular, imp:p.importancia });
+  });
+  return { attackLoss, defenseLoss, totalOut, key, marks: (match[side+'Abs']||{}).marks||{} };
+}
+
+/* ---- Clasificación ---- */
+
+const LEAGUE_TABLE_RULES = {
+  primera: { rounds:38, zonas:[{hasta:1, tipo:'título'}, {hasta:4, tipo:'Champions'}, {hasta:6, tipo:'Europa'}], descensoDesde:18 },
+  segunda: { rounds:42, zonas:[{hasta:2, tipo:'ascenso directo'}, {hasta:6, tipo:'playoff de ascenso'}], descensoDesde:19 },
+  liga_f:  { rounds:30, zonas:[{hasta:1, tipo:'título'}, {hasta:3, tipo:'Champions'}], descensoDesde:15 },
+};
+
+function computeStandings(league){
+  if(!resultadosCache) return null;
+  const rows = {};
+  const R = n => rows[n] || (rows[n] = { team:n, pj:0, pts:0, gf:0, gc:0, form:[] });
+  resultadosCache.filter(r=>r.league===league && r.resultado)
+    .sort((a,b)=>new Date(a.date)-new Date(b.date))
+    .forEach(r=>{
+      const h=R(r.home), a=R(r.away);
+      h.pj++; a.pj++;
+      h.gf+=r.golesLocal||0; h.gc+=r.golesVisitante||0; a.gf+=r.golesVisitante||0; a.gc+=r.golesLocal||0;
+      if(r.resultado==='H'){ h.pts+=3; h.form.push('W'); a.form.push('L'); }
+      else if(r.resultado==='A'){ a.pts+=3; a.form.push('W'); h.form.push('L'); }
+      else { h.pts++; a.pts++; h.form.push('D'); a.form.push('D'); }
+    });
+  const table = Object.values(rows).sort((x,y)=> y.pts-x.pts || (y.gf-y.gc)-(x.gf-x.gc) || y.gf-x.gf);
+  table.forEach((r,i)=>{ r.pos=i+1; r.form=r.form.slice(-5); });
+  return table;
+}
+
+function standingsFor(league){
+  if(!standingsCache[league]) standingsCache[league] = computeStandings(league);
+  return standingsCache[league];
+}
+
+/**
+ * Contexto de un equipo: posición, racha y presión clasificatoria.
+ * Devuelve { pos, pts, form, texto, factor } — factor es el ajuste de
+ * goles esperados (±), que crece con lo avanzada que está la temporada.
+ */
+function teamContext(team){
+  const rules = LEAGUE_TABLE_RULES[team.league];
+  const table = rules && standingsFor(team.league);
+  if(!table || !table.length) return null;
+  const row = table.find(r=>teamNamesMatch(r.team, team.name));
+  if(!row) return null;
+  const n = table.length;
+  const progress = Math.min(1, row.pj / rules.rounds);
+  const ptsAt = pos => (table[Math.min(n, Math.max(1,pos))-1]||{}).pts ?? 0;
+  const partes = [];
+  let factor = 0;
+
+  // Descenso
+  const firstDown = Math.min(rules.descensoDesde, n);
+  const gapSalvacion = row.pos >= firstDown ? ptsAt(firstDown-1) - row.pts : row.pts - ptsAt(firstDown);
+  let objetivo = false;
+  if(row.pos >= firstDown){
+    partes.push(`en descenso, a ${gapSalvacion} pt${gapSalvacion===1?'':'s'} de la salvación`);
+    factor += 0.035; objetivo = true;
+  } else if(gapSalvacion <= 3){
+    partes.push(`a ${gapSalvacion} pt${gapSalvacion===1?'':'s'} del descenso`);
+    factor += 0.025; objetivo = true;
+  }
+  // Zonas altas (título, ascenso, Europa…)
+  rules.zonas.forEach(z=>{
+    if(objetivo) return;
+    const linea = ptsAt(z.hasta), fuera = ptsAt(z.hasta+1);
+    if(row.pos <= z.hasta && row.pts - fuera <= 3){ partes.push(`peleando el ${z.tipo} (+${row.pts-fuera})`); factor += 0.02; objetivo = true; }
+    else if(row.pos > z.hasta && linea - row.pts <= 3){ partes.push(`a ${linea-row.pts} pt${linea-row.pts===1?'':'s'} del ${z.tipo}`); factor += 0.02; objetivo = true; }
+  });
+  if(!objetivo && progress > 0.7){ partes.push('sin nada en juego'); factor -= 0.03; }
+
+  // Racha (últimos 5)
+  const f = row.form;
+  const derrotas = f.filter(x=>x==='L').length, victorias = f.filter(x=>x==='W').length;
+  let racha = '';
+  const ult = f.slice(-3);
+  if(ult.length===3 && ult.every(x=>x==='L')) racha = '3 derrotas seguidas';
+  else if(victorias===0 && f.length>=4) racha = `sin ganar en ${f.length}`;
+  else if(ult.length===3 && ult.every(x=>x==='W')) racha = '3 victorias seguidas';
+  else if(derrotas>=4) racha = `${derrotas} derrotas en 5`;
+
+  // La presión pesa más a final de temporada
+  factor *= (0.3 + 0.7*progress);
+  return { pos:row.pos, pts:row.pts, pj:row.pj, form:f.join(''), racha, texto:partes.join(', '), factor };
+}
+
+/* ---- Calibración de la X por liga ---- */
+// Empate base = media de empates de la temporada, "encogida" hacia el valor
+// histórico de cada liga (100 partidos de peso) para no sobrerreaccionar.
+const DRAW_PRIOR = { primera:0.25, segunda:0.29, liga_f:0.23, otra:0.26 };
+function calibrateDraws(){
+  if(!resultadosCache) return;
+  db.calib = db.calib || {};
+  Object.keys(DRAW_PRIOR).forEach(lg=>{
+    const rs = resultadosCache.filter(r=>r.league===lg && r.resultado);
+    if(!rs.length) return;
+    const d = rs.filter(r=>r.resultado==='D').length;
+    db.calib[lg] = { drawBase:(d + 100*DRAW_PRIOR[lg])/(rs.length + 100), n:rs.length, empates:d };
+  });
+}
+function drawBaseFor(league, cfg){
+  return (db.calib && db.calib[league] && db.calib[league].drawBase) || DRAW_PRIOR[league] || cfg.drawBase;
+}
+
+async function loadContextData(){
+  try {
+    resultadosCache = await fetchJson('./data/resultados.json');
+    standingsCache = {};
+    calibrateDraws();
+    // Racha reciente de cada equipo recalculada desde los resultados reales,
+    // en orden cronológico (la usa el modelo para el factor de forma).
+    const asc = resultadosCache.filter(r=>r.resultado).sort((a,b)=>new Date(a.date)-new Date(b.date));
+    Object.values(db.teams).forEach(t=>{
+      const rs = asc.filter(r=>r.league===t.league && (teamNamesMatch(r.home,t.name) || teamNamesMatch(r.away,t.name)));
+      if(!rs.length) return;
+      t.recent = rs.slice(-8).map(r=>{ const home = teamNamesMatch(r.home,t.name); return r.resultado==='D' ? 'D' : ((r.resultado==='H')===home ? 'W' : 'L'); });
+    });
+    saveDB();
+  } catch(e){}
+  try {
+    const p = await fetchJson('./data/plantillas.json');
+    if(p && p.equipos && p.equipos.length){
+      plantillasRemote = p;
+      Object.values(db.teams).forEach(t=>{ delete t._rk; });
+      try { localStorage.setItem('quiniela_plantillas_v1', JSON.stringify(p)); } catch(e){}
+    }
+  } catch(e){}
 }
 
 /* =============================================================================
@@ -1176,6 +1442,7 @@ function refreshBoletoPercentages(b){
 /** Al abrir la app: aplica resultados nuevos al Elo y carga el boleto vigente. */
 async function autoUpdate(){
   const partes = [];
+  await loadContextData();
   try {
     const r = await syncResultadosDesdeAPI({ silent:true });
     if(r && r.applied) partes.push(`${r.applied} resultado(s) nuevo(s) aplicados al Elo`);
@@ -1247,7 +1514,7 @@ function plenoFor(m){
   const home = ensureTeam(m.homeId), away = ensureTeam(m.awayId);
   if(!home || !away) return null;
   const cfg = LEAGUE_CONFIG[m.league];
-  const [lamH, lamA] = expectedGoals(home, away, cfg, m.homeAbs, m.awayAbs, m.qHome||0, m.qAway||0);
+  const [lamH, lamA] = expectedGoals(home, away, cfg, effectiveAbsences(m,'home',home), effectiveAbsences(m,'away',away), m.qHome||0, m.qAway||0);
   const r = plenoPrediction(lamH, lamA);
   // Otra competición con cuotas de goles: usar las casas
   if(m.league==='otra' && m.casasGoles){
@@ -1341,6 +1608,14 @@ function renderColumna(){
       <input type="range" id="pesoCasas" min="0" max="100" step="10" value="${Math.round(cfg.pesoCasas*100)}" style="width:100%;">
       <div class="hint">0% = solo tu modelo Elo + Poisson. Los partidos de otras competiciones usan siempre las casas, si hay datos.</div>
     </div>
+    <div style="margin-top:10px;">
+      <label class="field">Empuje extra a la X: <b id="empujeLbl">+${Math.round((db.modelConfig.empujeX||0)*100)} pts</b></label>
+      <input type="range" id="empujeX" min="0" max="8" step="1" value="${Math.round((db.modelConfig.empujeX||0)*100)}" style="width:100%;">
+      <div class="hint">El modelo ya ajusta la X con los empates reales de cada liga esta temporada${db.calib&&db.calib.segunda?` (Segunda: ${Math.round(db.calib.segunda.drawBase*100)}% de base, ${db.calib.segunda.empates} X en ${db.calib.segunda.n} partidos)`:''}. Esto suma puntos extra a todas las X si quieres ser más conservador.</div>
+    </div>
+    <label class="field" style="margin-top:10px; display:flex; gap:8px; align-items:center;">
+      <input type="checkbox" id="chkMotiv" ${db.modelConfig.motivacion?'checked':''}> Tener en cuenta clasificación, racha y presión (descenso, ascenso, Europa…)
+    </label>
   </div>`;
 
   // Resumen
@@ -1442,6 +1717,10 @@ function renderColumna(){
   const peso = document.getElementById('pesoCasas');
   peso.addEventListener('input', ()=>{ document.getElementById('pesoLbl').textContent = peso.value + '%'; });
   peso.addEventListener('change', ()=>{ cfg.pesoCasas = parseInt(peso.value,10)/100; saveDB(); renderColumna(); });
+  const emp = document.getElementById('empujeX');
+  emp.addEventListener('input', ()=>{ document.getElementById('empujeLbl').textContent = '+' + emp.value + ' pts'; });
+  emp.addEventListener('change', ()=>{ db.modelConfig.empujeX = parseInt(emp.value,10)/100; saveDB(); renderColumna(); });
+  document.getElementById('chkMotiv').addEventListener('change', e=>{ db.modelConfig.motivacion = e.target.checked; saveDB(); renderColumna(); });
 }
 
 /* ---- Exportar ---- */
@@ -1573,11 +1852,20 @@ async function openBoletoImport(){
 
 /* ---- Tab: Equipos ---- */
 function renderEquipos(){
-  const byLeague = {primera:[], segunda:[], liga_f:[]};
-  Object.entries(db.teams).forEach(([id,t])=> byLeague[t.league].push([id,t]));
+  const byLeague = {};
+  Object.keys(LEAGUE_CONFIG).forEach(k=>byLeague[k]=[]);
+  Object.entries(db.teams).forEach(([id,t])=> (byLeague[t.league] || (byLeague[t.league]=[])).push([id,t]));
+  // Ordenar por clasificación cuando la hay
+  Object.entries(byLeague).forEach(([k,arr])=>arr.sort((a,b)=>{
+    const ca = teamContext(a[1]), cb = teamContext(b[1]);
+    return (ca?ca.pos:99) - (cb?cb.pos:99) || a[1].name.localeCompare(b[1].name);
+  }));
 
   let html = '';
+  if(plantillasRemote) html += `<div class="hint" style="margin-bottom:8px;">Plantillas automáticas actualizadas el ${new Date(plantillasRemote.actualizado).toLocaleString('es-ES',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit'})}. Toca «Plantilla» en cada equipo.</div>`;
+  else html += `<div class="hint" style="margin-bottom:8px;">Las plantillas automáticas aparecerán cuando la Action publique data/plantillas.json.</div>`;
   Object.entries(LEAGUE_CONFIG).forEach(([key,cfg])=>{
+    if(key==='otra' && !byLeague.otra.length) return;
     html += `<h2 class="section-title">${cfg.name}</h2>`;
     if(byLeague[key].length===0){
       html += `<div style="font-size:13px;color:var(--ink-soft);margin-bottom:10px;">Sin equipos todavía.</div>`;
@@ -1587,11 +1875,11 @@ function renderEquipos(){
         <div class="head">
           <b>${escapeHtml(t.name)}</b>
           <div>
-            <button class="small" data-edit-players="${id}">Plantilla (${(t.players||[]).length})</button>
+            <button class="small" data-edit-players="${id}">Plantilla (${teamRoster(t).length})</button>
             <button class="small" data-del-team="${id}" style="color:var(--red);">✕</button>
           </div>
         </div>
-        <div class="meta">Elo ${Math.round(t.elo)} · forma: ${(t.recent||[]).join('') || '—'}
+        <div class="meta">${(()=>{ const c=teamContext(t); return c ? `${c.pos}º · ${c.pts} pts · ` : ''; })()}Elo ${Math.round(t.elo)} · forma: ${(t.recent||[]).slice(-5).join('') || '—'}${(()=>{ const n=teamRoster(t).filter(p=>p.autoStatus!=='ok' && p.importancia>=0.3).length; return n?` · <span style="color:var(--red);">${n} baja(s)/duda(s)</span>`:''; })()}
           <button class="link" data-edit-elo="${id}" style="margin-left:8px;">editar Elo</button>
         </div>
         <div id="roster-${id}"></div>
@@ -1630,16 +1918,27 @@ function renderEquipos(){
 
 function renderRoster(teamId, container){
   const t = db.teams[teamId];
-  const rows = (t.players||[]).map(p=>`
+  const roster = teamRoster(t);
+  const c = teamContext(t);
+  const stIcon = st => st==='baja' ? '<span class="st baja">Baja</span>' : st==='duda' ? '<span class="st duda">Duda</span>' : '';
+  const rows = roster.slice().sort((a,b)=>({POR:0,DEF:1,MED:2,DEL:3}[a.pos]-{POR:0,DEF:1,MED:2,DEL:3}[b.pos]) || b.importancia-a.importancia).map(p=>`
     <div class="player-row">
-      <span class="pname">${escapeHtml(p.name)} <span style="color:var(--ink-soft);font-size:11px;">${p.pos||''}</span></span>
-      <button class="link" data-del-player="${p.id}">quitar</button>
+      <span class="pname">${escapeHtml(p.name)} ${stIcon(p.autoStatus)}
+        <span class="pmeta">${[p.pos,
+          p.titular!=null?`titular ${Math.round(p.titular*100)}%`:'manual',
+          p.fantasyAvg!=null?`${p.fantasyAvg.toFixed(1)} pts fantasy/partido`:(p.apps?`${p.goals||0} g · ${p.assists||0} a`:''),
+          p.yc||p.rc?`${p.yc||0}🟨 ${p.rc||0}🟥`:'',
+          p.motivo && p.autoStatus!=='ok'?p.motivo:''].filter(Boolean).map(escapeHtml).join(' · ')}</span></span>
+      <span class="imp" title="Importancia en el equipo">${Math.round((p.importancia||0)*100)}</span>
+      ${p.auto ? '' : `<button class="link" data-del-player="${p.id}">quitar</button>`}
     </div>`).join('');
   container.innerHTML = `
     <div style="margin-top:10px; padding-top:10px; border-top:1px dashed var(--paper-line);">
-      ${rows || '<div style="font-size:12px;color:var(--ink-soft);">Sin jugadores añadidos.</div>'}
+      ${c ? `<div class="pmeta" style="margin-bottom:6px;">${c.pos}º con ${c.pts} pts en ${c.pj} partidos · últimos: ${c.form||'—'}${c.racha?' · '+escapeHtml(c.racha):''}${c.texto?' · '+escapeHtml(c.texto):''}</div>` : ''}
+      <div class="pmeta" style="margin-bottom:6px;">El número de la derecha es la importancia del jugador (titularidad × rendimiento, 0-100): es lo que pesa su baja en el pronóstico.</div>
+      ${rows || '<div style="font-size:12px;color:var(--ink-soft);">Sin jugadores.</div>'}
       <div class="add-player-row">
-        <input type="text" placeholder="Nombre del jugador" id="newPlayerName-${teamId}">
+        <input type="text" placeholder="Añadir jugador a mano" id="newPlayerName-${teamId}">
         <select id="newPlayerPos-${teamId}" style="max-width:130px;">
           <option value="Portero">Portero</option>
           <option value="Defensa">Defensa</option>
@@ -1650,7 +1949,7 @@ function renderRoster(teamId, container){
       </div>
     </div>`;
   container.querySelectorAll('[data-del-player]').forEach(btn=>btn.onclick=()=>{
-    t.players = t.players.filter(p=>p.id!==btn.dataset.delPlayer);
+    t.players = (t.players||[]).filter(p=>p.id!==btn.dataset.delPlayer);
     saveDB(); renderRoster(teamId, container);
   });
   document.getElementById('addPlayerBtn-'+teamId).onclick = ()=>{

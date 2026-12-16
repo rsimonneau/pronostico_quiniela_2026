@@ -36,8 +36,9 @@ const path = require('path');
 
 const TOKEN = process.env.FOOTBALL_DATA_TOKEN;
 const {
-  parseBoletoHtml, normalizeEspnEvent, matchFixture,
+  parseBoletoHtml, normalizeEspnEvent, matchFixture, nameScore,
 } = require('./boleto-lib');
+const { buildPlantillas } = require('./plantillas');
 
 // Fuente del boleto oficial abierto (15 partidos + porcentajes de casas y LAE).
 // SELAE no publica los emparejamientos de la jornada abierta en JSON y además
@@ -146,7 +147,9 @@ function inicioTemporada(hoy) {
 async function fetchFootballData(leagueKey, cfg, desde, hoy, hasta, resultadosById, proximos) {
   if (!TOKEN) throw new Error('falta FOOTBALL_DATA_TOKEN');
   console.log(`↓ ${leagueKey} (football-data ${cfg.code}): ${fechaISO(desde)} → ${fechaISO(hasta)}`);
-  const pasados = await apiGet(`/competitions/${cfg.code}/matches`, { dateFrom: fechaISO(desde), dateTo: fechaISO(hoy) });
+  // Temporada completa de partidos terminados (1 petición): así la
+  // clasificación y el Elo tienen todos los resultados, no solo los recientes.
+  const pasados = await apiGet(`/competitions/${cfg.code}/matches`, { status: 'FINISHED' });
   (pasados.matches || []).forEach(m => {
     const norm = normalizeMatch(m, leagueKey);
     if (norm.resultado) resultadosById.set(norm.id, norm);
@@ -242,6 +245,29 @@ async function main() {
   const proximosOrdenados = proximos.sort((a, b) => new Date(a.date) - new Date(b.date));
   saveJson('resultados.json', resultadosOrdenados);
   saveJson('proximos.json', proximosOrdenados);
+
+  // ---- Plantillas (estado, titularidad, tarjetas) ----
+  try {
+    console.log('↓ Plantillas');
+    const gamesCache = {};
+    const teamGamesOf = (league, team) => {
+      const k = league + '|' + team;
+      if (gamesCache[k] != null) return gamesCache[k];
+      const names = [...new Set(resultadosOrdenados.filter(r => r.league === league).flatMap(r => [r.home, r.away]))];
+      let best = null, bs = 0;
+      names.forEach(n => { const s = nameScore(team, n); if (s > bs) { bs = s; best = n; } });
+      return (gamesCache[k] = best && bs >= 0.6
+        ? resultadosOrdenados.filter(r => r.league === league && (r.home === best || r.away === best)).length : 0);
+    };
+    const plantillas = await buildPlantillas({ previous: loadJson('plantillas.json', null), teamGamesOf, nameScore });
+    if (plantillas.equipos.length) saveJson('plantillas.json', plantillas);
+    const jug = plantillas.equipos.reduce((s, t) => s + t.players.length, 0);
+    const bajas = plantillas.equipos.reduce((s, t) => s + t.players.filter(p => p.status !== 'ok').length, 0);
+    console.log(`✓ Plantillas: ${plantillas.equipos.length} equipos, ${jug} jugadores, ${bajas} bajas/dudas.`);
+  } catch (err) {
+    errores.push(`plantillas: ${err.message}`);
+    console.error(`✕ Error en plantillas: ${err.message}`);
+  }
 
   // ---- Boleto oficial ----
   try {
