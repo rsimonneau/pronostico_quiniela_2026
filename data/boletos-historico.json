@@ -1,0 +1,272 @@
+[
+  {
+    "fuente": "https://www.laranadetrespatas.com/quiniela-inteligente",
+    "actualizado": "2026-12-16T10:32:35.851Z",
+    "jornada": 31,
+    "fechaSorteo": "2026-12-17",
+    "partidos": [
+      {
+        "n": 1,
+        "local": "SEVILLA",
+        "visitante": "RACING SANTANDER",
+        "casas": {
+          "1": 0.62,
+          "2": 0.17,
+          "X": 0.21
+        },
+        "lae": null,
+        "league": "primera",
+        "fixtureId": "fd_564797",
+        "home": "Sevilla FC",
+        "away": "Real Racing Club de Santander",
+        "date": "2026-12-19T13:00:00Z"
+      },
+      {
+        "n": 2,
+        "local": "VALENCIA",
+        "visitante": "ESPANYOL",
+        "casas": {
+          "1": 0.44,
+          "2": 0.28,
+          "X": 0.28
+        },
+        "lae": null,
+        "league": "primera",
+        "fixtureId": "fd_564791",
+        "home": "Valencia CF",
+        "away": "RCD Espanyol de Barcelona",
+        "date": "2026-12-19T15:15:00Z"
+      },
+      {
+        "n": 3,
+        "local": "OSASUNA",
+        "visitante": "VILLARREAL",
+        "casas": {
+          "1": 0.32,
+          "2": 0.41,
+          "X": 0.27
+        },
+        "lae": null,
+        "league": "primera",
+        "fixtureId": "fd_564792",
+        "home": "CA Osasuna",
+        "away": "Villarreal CF",
+        "date": "2026-12-19T17:30:00Z"
+      },
+      {
+        "n": 4,
+        "local": "BARCELONA",
+        "visitante": "REAL SOCIEDAD",
+        "casas": {
+          "1": 0.84,
+          "2": 0.06,
+          "X": 0.1
+        },
+        "lae": null,
+        "league": "primera",
+        "fixtureId": "fd_564793",
+        "home": "FC Barcelona",
+        "away": "Real Sociedad de Fútbol",
+        "date": "2026-12-19T20:00:00Z"
+      },
+      {
+        "n": 5,
+        "local": "RAYO VALLECANO",
+        "visitante": "M�LAGA",
+        "casas": {
+          "1": 0.59,
+          "2": 0.18,
+          "X": 0.23
+        },
+        "lae": null,
+        "league": null,
+        "fixtureId": null,
+        "home": "RAYO VALLECANO",
+        "away": "M�LAGA",
+        "date": null
+      },
+      {
+        "n": 6,
+        "local": "CELTA",
+        "visitante": "AT. MADRID",
+        "casas": {
+          "1": 0.24,
+          "2": 0.49,
+          "X": 0.27
+        },
+        "lae": null,
+        "league": "primera",
+        "fixtureId": "fd_564794",
+        "home": "RC Celta de Vigo",
+        "away": "Club Atlético de Madrid",
+        "date": "2026-12-20T15:15:00Z"
+      },
+      {
+        "n": 7,
+        "local": "ALAV�S",
+        "visitante": "ELCHE",
+        "casas": {
+          "1": 0.53,
+          "2": 0.21,
+          "X": 0.26
+        },
+        "lae": null,
+        "league": null,
+        "fixtureId": null,
+        "home": "ALAV�S",
+        "away": "ELCHE",
+        "date": null
+      },
+      {
+        "n": 8,
+        "local": "DEPORTIVO",
+        "visitante": "REAL MADRID",
+        "casas": {
+          "1": 0.11,
+          "2": 0.73,
+          "X": 0.16
+        },
+        "lae": null,
+        "league": "primera",
+        "fixtureId": "fd_564796",
+        "home": "RC Deportivo La Coruña",
+        "away": "Real Madrid CF",
+        "date": "2026-12-20T20:00:00Z"
+      },
+      {
+        "n": 9,
+        "local": "BURGOS",
+        "visitante": "GIRONA",
+        "casas": {
+          "1": 0.33,
+          "2": 0.38,
+          "X": 0.29
+        },
+        "lae": null,
+        "league": null,
+        "fixtureId": null,
+        "home": "BURGOS",
+        "away": "GIRONA",
+        "date": null
+      },
+      {
+        "n": 10,
+        "local": "CASTELL�N",
+        "visitante": "GRANADA",
+        "casas": {
+          "1": 0.66,
+          "2": 0.13,
+          "X": 0.21
+        },
+        "lae": null,
+        "league": null,
+        "fixtureId": null,
+        "home": "CASTELL�N",
+        "away": "GRANADA",
+        "date": null
+      },
+      {
+        "n": 11,
+        "local": "CEUTA",
+        "visitante": "EIBAR",
+        "casas": {
+          "1": 0.29,
+          "2": 0.44,
+          "X": 0.27
+        },
+        "lae": null,
+        "league": null,
+        "fixtureId": null,
+        "home": "CEUTA",
+        "away": "EIBAR",
+        "date": null
+      },
+      {
+        "n": 12,
+        "local": "SABADELL",
+        "visitante": "LAS PALMAS",
+        "casas": {
+          "1": 0.48,
+          "2": 0.24,
+          "X": 0.28
+        },
+        "lae": null,
+        "league": null,
+        "fixtureId": null,
+        "home": "SABADELL",
+        "away": "LAS PALMAS",
+        "date": null
+      },
+      {
+        "n": 13,
+        "local": "SPORTING",
+        "visitante": "LEGAN�S",
+        "casas": {
+          "1": 0.47,
+          "2": 0.24,
+          "X": 0.29
+        },
+        "lae": null,
+        "league": null,
+        "fixtureId": null,
+        "home": "SPORTING",
+        "away": "LEGAN�S",
+        "date": null
+      },
+      {
+        "n": 14,
+        "local": "TENERIFE",
+        "visitante": "R. OVIEDO",
+        "casas": {
+          "1": 0.44,
+          "2": 0.26,
+          "X": 0.3
+        },
+        "lae": null,
+        "league": null,
+        "fixtureId": null,
+        "home": "TENERIFE",
+        "away": "R. OVIEDO",
+        "date": null
+      },
+      {
+        "n": 15,
+        "local": "ATHLETIC CLUB",
+        "visitante": "BETIS",
+        "pleno": true,
+        "casas": null,
+        "lae": null,
+        "casasGoles": {
+          "local": {
+            "0": 0.23,
+            "1": 0.33,
+            "2": 0.25,
+            "M": 0.19
+          },
+          "visitante": {
+            "0": 0.33,
+            "1": 0.37,
+            "2": 0.2,
+            "M": 0.1
+          }
+        },
+        "laeGoles": null,
+        "league": "primera",
+        "fixtureId": "fd_564788",
+        "home": "Athletic Club",
+        "away": "Real Betis Balompié",
+        "date": "2026-12-21T20:00:00Z"
+      }
+    ],
+    "avisos": [
+      "Partido 5 (RAYO VALLECANO - M�LAGA) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 7 (ALAV�S - ELCHE) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 9 (BURGOS - GIRONA) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 10 (CASTELL�N - GRANADA) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 11 (CEUTA - EIBAR) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 12 (SABADELL - LAS PALMAS) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 13 (SPORTING - LEGAN�S) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 14 (TENERIFE - R. OVIEDO) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\"."
+    ]
+  }
+]
