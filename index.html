@@ -1190,7 +1190,10 @@ async function autoUpdate(){
       const created = importBoleto(boletoRemoto);
       partes.push(`boleto de la jornada ${boletoRemoto.jornada} cargado` + (created.length ? ` (${created.length} equipo(s) nuevos con Elo 1500)` : ''));
     } else if(db.jornada.boletoKey === boletoKey(boletoRemoto)){
-      if(refreshBoletoPercentages(boletoRemoto)) partes.push('porcentajes del boleto actualizados');
+      // Si la Action ha corregido el emparejado (liga/partido), recargar conservando bajas y ajustes
+      const relink = boletoRemoto.partidos.some(p=>{ const m = db.jornada.matches.find(x=>x.boletoN===p.n); return m && (m.apiId||null) !== (p.fixtureId||null); });
+      if(relink){ importBoleto(boletoRemoto); partes.push('boleto actualizado'); }
+      else if(refreshBoletoPercentages(boletoRemoto)) partes.push('porcentajes del boleto actualizados');
     }
   } catch(e){ /* sin boleto.json todavía */ }
   autoUpdateMsg = partes.length ? 'Actualizado: ' + partes.join(' · ') + '.' : '';

@@ -98,12 +98,43 @@ function saveJson(file, data) {
 
 function ymd(date) { return fechaISO(date).replace(/-/g, ''); }
 
+// ESPN responde 400 a los rangos de fechas: se pide día a día (5 en paralelo).
+async function espnDay(code, day) {
+  const url = `${ESPN_BASE}/${code}/scoreboard?dates=${ymd(day)}`;
+  for (let intento = 0; intento < 3; intento++) {
+    const res = await fetch(url, { headers: { 'User-Agent': UA } });
+    if (res.ok) return (await res.json()).events || [];
+    if (res.status < 500 && res.status !== 429) throw new Error(`HTTP ${res.status} en ESPN ${code} (${ymd(day)})`);
+    await new Promise(r => setTimeout(r, 1500 * (intento + 1)));
+  }
+  throw new Error(`ESPN ${code} no responde (${ymd(day)})`);
+}
+
 async function espnRange(code, from, to) {
-  const url = `${ESPN_BASE}/${code}/scoreboard?dates=${ymd(from)}-${ymd(to)}&limit=1000`;
-  const res = await fetch(url, { headers: { 'User-Agent': UA } });
-  if (!res.ok) throw new Error(`HTTP ${res.status} en ESPN ${code}`);
-  const j = await res.json();
-  return j.events || [];
+  const days = [];
+  for (let d = new Date(from); d <= to; d = new Date(d.getTime() + 86400000)) days.push(d);
+  const events = [];
+  const errores = [];
+  for (let i = 0; i < days.length; i += 5) {
+    const lote = await Promise.allSettled(days.slice(i, i + 5).map(d => espnDay(code, d)));
+    lote.forEach(r => r.status === 'fulfilled' ? events.push(...r.value) : errores.push(r.reason.message));
+  }
+  if (errores.length) console.log(`   ${errores.length} día(s) con error en ESPN ${code}: ${errores[0]}`);
+  if (errores.length === days.length) throw new Error(errores[0]);
+  return events;
+}
+
+/** Lee el HTML respetando su codificación (la página del boleto va en ISO-8859-1). */
+async function readHtml(res) {
+  const buf = Buffer.from(await res.arrayBuffer());
+  const head = buf.slice(0, 4096).toString('latin1');
+  const m = (res.headers.get('content-type') || '').match(/charset=([\w-]+)/i)
+    || head.match(/<meta[^>]+charset=["']?([\w-]+)/i);
+  let charset = m ? m[1].toLowerCase() : 'utf-8';
+  if (charset === 'iso-8859-1' || charset === 'latin1') charset = 'windows-1252';
+  let text = new TextDecoder(charset).decode(buf);
+  if (charset === 'utf-8' && text.includes('\uFFFD')) text = new TextDecoder('windows-1252').decode(buf);
+  return text;
 }
 
 /** Temporada actual: empieza el 1 de julio. */
@@ -152,7 +183,7 @@ async function fetchBoleto(fixtures) {
   console.log(`↓ Boleto oficial: ${BOLETO_URL}`);
   const res = await fetch(BOLETO_URL, { headers: { 'User-Agent': UA, 'Accept-Language': 'es-ES,es;q=0.9' } });
   if (!res.ok) throw new Error(`HTTP ${res.status} al leer el boleto`);
-  const parsed = parseBoletoHtml(await res.text());
+  const parsed = parseBoletoHtml(await readHtml(res));
   const avisos = [];
   if (parsed.partidos.length < 15) {
     avisos.push(`Solo se han leído ${parsed.partidos.length} de 15 partidos del boleto (¿ha cambiado el formato de la página?).`);
