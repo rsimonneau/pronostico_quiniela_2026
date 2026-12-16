@@ -1472,6 +1472,9 @@ function archiveJornada(j){
   j.matches.forEach(m=>{
     const p = matchProbs(m);
     if(p) m.snapshot = { p1:p.p1, pX:p.pX, p2:p.p2 };
+    // Modelo puro (sin casas ni empuje) para poder comparar pesos después
+    const pred = computePrediction(m);
+    if(pred) m.snapshotModelo = { p1:pred.pH, pX:pred.pD, p2:pred.pA };
   });
   const col = buildColumn(j);
   db.history.unshift({
@@ -1817,9 +1820,60 @@ function backtestTable(bt){
   </table>`;
 }
 
+/**
+ * ¿Qué peso de las casas habría funcionado mejor? Usa las jornadas cerradas
+ * que guardan a la vez el modelo puro, los porcentajes de las casas y el
+ * resultado real. Métrica principal: log-loss (cuanto más bajo, mejor
+ * calibradas las probabilidades); además, aciertos con tu configuración.
+ */
+const PESOS_CASAS = [0, 0.3, 0.5, 0.6, 0.7, 1];
+function backtestPesoCasas(){
+  const toSign = {H:'1',D:'X',A:'2'};
+  const jornadas = [];
+  db.history.forEach(h=>{
+    const { comb } = splitJornada(h);
+    const ok = comb.filter(m=>m.snapshotModelo && m.casas && m.realResult);
+    if(ok.length >= 10) jornadas.push(ok);
+  });
+  if(!jornadas.length) return null;
+  const cfg = db.columnaConfig || {};
+  const D = cfg.dobles ?? 3, T = cfg.triples ?? 0;
+  const rows = PESOS_CASAS.map(w=>{
+    let ll=0, n=0, hits=0, cuenta=0;
+    jornadas.forEach(ms=>{
+      const probs = ms.map(m=>{
+        const a=m.snapshotModelo, c=m.casas;
+        const p1=(1-w)*a.p1+w*c['1'], pX=(1-w)*a.pX+w*c['X'], p2=(1-w)*a.p2+w*c['2'], t=p1+pX+p2;
+        return { p1:p1/t, pX:pX/t, p2:p2/t };
+      });
+      ms.forEach((m,i)=>{ const r=toSign[m.realResult]; ll += -Math.log(Math.max(1e-6, r==='1'?probs[i].p1:r==='X'?probs[i].pX:probs[i].p2)); n++; });
+      if(D+T <= probs.length){
+        const opt = optimizeColumn(probs, D, T);
+        hits += opt.picks.reduce((s,pk,i)=>s+(pk.signs.includes(toSign[ms[i].realResult])?1:0),0) * 14/ms.length;
+        cuenta++;
+      }
+    });
+    return { w, ll:ll/n, aciertos: cuenta ? hits/cuenta : null };
+  });
+  const best = rows.reduce((a,b)=> b.ll < a.ll ? b : a);
+  return { n: jornadas.length, rows, best, D, T };
+}
+
+function pesoCasasTable(bt){
+  const actual = Math.round(((db.columnaConfig||{}).pesoCasas||0)*100);
+  return `<table class="mini"><tr><th>Peso casas</th><th>Log-loss</th><th>Aciertos medios (${bt.D}D/${bt.T}T)</th></tr>
+    ${bt.rows.map(r=>`<tr class="${r===bt.best?'sel':''}"><td>${Math.round(r.w*100)}%${Math.round(r.w*100)===actual?' (tu ajuste)':''}${r===bt.best?' ★':''}</td><td class="mono">${r.ll.toFixed(3)}</td><td class="mono">${r.aciertos!=null?r.aciertos.toFixed(2):'—'}</td></tr>`).join('')}
+  </table>
+  <div class="hint">★ = el peso con probabilidades mejor calibradas en tus ${bt.n} jornada(s). Con menos de 6-8 jornadas las diferencias son sobre todo ruido: no cambies el ajuste por una o dos jornadas.</div>`;
+}
+
 async function renderBacktestInto(el){
   const real = backtestReal();
   let html = `<h2 class="section-title">Backtest</h2>`;
+  const pc = backtestPesoCasas();
+  html += `<h2 class="section-title" style="font-size:13px;">¿Qué peso de las casas funciona mejor?</h2>` + (pc
+    ? pesoCasasTable(pc)
+    : `<div class="hint">Aparecerá cuando cierres la primera jornada del boleto oficial y lleguen sus resultados (se cierran solas al cargar el boleto siguiente). Compara 0 %, 30 %, 50 %, 60 %, 70 % y 100 %.</div>`);
   html += real.n
     ? `<div class="hint">Con tus ${real.n} jornada(s) cerradas (probabilidades guardadas al cerrar cada jornada; aciertos sobre 14):</div>` + backtestTable(real)
     : `<div class="hint">Backtest real: aún no hay jornadas cerradas con foto de probabilidades y resultado. Se va llenando solo al cerrar cada jornada.</div>`;
