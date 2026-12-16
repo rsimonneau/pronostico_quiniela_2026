@@ -1,6 +1,6 @@
 {
   "fuente": "https://www.laranadetrespatas.com/quiniela-inteligente",
-  "actualizado": "2026-12-16T10:32:35.851Z",
+  "actualizado": "2026-12-16T10:35:30.128Z",
   "jornada": 31,
   "fechaSorteo": "2026-12-17",
   "partidos": [
@@ -71,18 +71,18 @@
     {
       "n": 5,
       "local": "RAYO VALLECANO",
-      "visitante": "M�LAGA",
+      "visitante": "MÁLAGA",
       "casas": {
         "1": 0.59,
         "2": 0.18,
         "X": 0.23
       },
       "lae": null,
-      "league": null,
-      "fixtureId": null,
-      "home": "RAYO VALLECANO",
-      "away": "M�LAGA",
-      "date": null
+      "league": "primera",
+      "fixtureId": "fd_564795",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Málaga CF",
+      "date": "2026-12-20T13:00:00Z"
     },
     {
       "n": 6,
@@ -102,7 +102,7 @@
     },
     {
       "n": 7,
-      "local": "ALAV�S",
+      "local": "ALAVÉS",
       "visitante": "ELCHE",
       "casas": {
         "1": 0.53,
@@ -110,11 +110,11 @@
         "X": 0.26
       },
       "lae": null,
-      "league": null,
-      "fixtureId": null,
-      "home": "ALAV�S",
-      "away": "ELCHE",
-      "date": null
+      "league": "primera",
+      "fixtureId": "fd_564790",
+      "home": "Deportivo Alavés",
+      "away": "Elche CF",
+      "date": "2026-12-20T17:30:00Z"
     },
     {
       "n": 8,
@@ -142,15 +142,15 @@
         "X": 0.29
       },
       "lae": null,
-      "league": null,
-      "fixtureId": null,
-      "home": "BURGOS",
-      "away": "GIRONA",
-      "date": null
+      "league": "segunda",
+      "fixtureId": "espn_401883084",
+      "home": "Burgos",
+      "away": "Girona",
+      "date": "2026-12-19T17:30Z"
     },
     {
       "n": 10,
-      "local": "CASTELL�N",
+      "local": "CASTELLÓN",
       "visitante": "GRANADA",
       "casas": {
         "1": 0.66,
@@ -158,11 +158,11 @@
         "X": 0.21
       },
       "lae": null,
-      "league": null,
-      "fixtureId": null,
-      "home": "CASTELL�N",
-      "away": "GRANADA",
-      "date": null
+      "league": "segunda",
+      "fixtureId": "espn_401882286",
+      "home": "Castellón",
+      "away": "Granada",
+      "date": "2026-12-20T20:00Z"
     },
     {
       "n": 11,
@@ -174,11 +174,11 @@
         "X": 0.27
       },
       "lae": null,
-      "league": null,
-      "fixtureId": null,
-      "home": "CEUTA",
-      "away": "EIBAR",
-      "date": null
+      "league": "segunda",
+      "fixtureId": "espn_401883083",
+      "home": "Ceuta",
+      "away": "Eibar",
+      "date": "2026-12-19T15:15Z"
     },
     {
       "n": 12,
@@ -190,27 +190,27 @@
         "X": 0.28
       },
       "lae": null,
-      "league": null,
-      "fixtureId": null,
-      "home": "SABADELL",
-      "away": "LAS PALMAS",
-      "date": null
+      "league": "segunda",
+      "fixtureId": "espn_401883082",
+      "home": "CD Sabadell",
+      "away": "Las Palmas",
+      "date": "2026-12-19T13:00Z"
     },
     {
       "n": 13,
       "local": "SPORTING",
-      "visitante": "LEGAN�S",
+      "visitante": "LEGANÉS",
       "casas": {
         "1": 0.47,
         "2": 0.24,
         "X": 0.29
       },
       "lae": null,
-      "league": null,
-      "fixtureId": null,
-      "home": "SPORTING",
-      "away": "LEGAN�S",
-      "date": null
+      "league": "segunda",
+      "fixtureId": "espn_401883081",
+      "home": "Sporting Gijón",
+      "away": "Leganés",
+      "date": "2026-12-20T17:30Z"
     },
     {
       "n": 14,
@@ -222,11 +222,11 @@
         "X": 0.3
       },
       "lae": null,
-      "league": null,
-      "fixtureId": null,
-      "home": "TENERIFE",
-      "away": "R. OVIEDO",
-      "date": null
+      "league": "segunda",
+      "fixtureId": "espn_401883080",
+      "home": "Tenerife",
+      "away": "Real Oviedo",
+      "date": "2026-12-20T15:15Z"
     },
     {
       "n": 15,
@@ -257,14 +257,5 @@
       "date": "2026-12-21T20:00:00Z"
     }
   ],
-  "avisos": [
-    "Partido 5 (RAYO VALLECANO - M�LAGA) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 7 (ALAV�S - ELCHE) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 9 (BURGOS - GIRONA) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 10 (CASTELL�N - GRANADA) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 11 (CEUTA - EIBAR) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 12 (SABADELL - LAS PALMAS) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 13 (SPORTING - LEGAN�S) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 14 (TENERIFE - R. OVIEDO) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\"."
-  ]
+  "avisos": []
 }

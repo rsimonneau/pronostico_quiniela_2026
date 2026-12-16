@@ -1,11 +1,27 @@
 [
   {
+    "id": "espn_401882466",
+    "league": "liga_f",
+    "date": "2026-12-16T19:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Tenerife",
+    "away": "Alavés"
+  },
+  {
     "id": "fd_564797",
     "league": "primera",
     "date": "2026-12-19T13:00:00Z",
     "round": "Jornada 17",
     "home": "Sevilla FC",
     "away": "Real Racing Club de Santander"
+  },
+  {
+    "id": "espn_401883082",
+    "league": "segunda",
+    "date": "2026-12-19T13:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "CD Sabadell",
+    "away": "Las Palmas"
   },
   {
     "id": "fd_564791",
@@ -16,12 +32,36 @@
     "away": "RCD Espanyol de Barcelona"
   },
   {
+    "id": "espn_401883083",
+    "league": "segunda",
+    "date": "2026-12-19T15:15Z",
+    "round": "Semana 2026-12-14",
+    "home": "Ceuta",
+    "away": "Eibar"
+  },
+  {
     "id": "fd_564792",
     "league": "primera",
     "date": "2026-12-19T17:30:00Z",
     "round": "Jornada 17",
     "home": "CA Osasuna",
     "away": "Villarreal CF"
+  },
+  {
+    "id": "espn_401883084",
+    "league": "segunda",
+    "date": "2026-12-19T17:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Burgos",
+    "away": "Girona"
+  },
+  {
+    "id": "espn_401882285",
+    "league": "segunda",
+    "date": "2026-12-19T17:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Real Sociedad II",
+    "away": "Córdoba"
   },
   {
     "id": "fd_564793",
@@ -32,6 +72,14 @@
     "away": "Real Sociedad de Fútbol"
   },
   {
+    "id": "espn_401883086",
+    "league": "segunda",
+    "date": "2026-12-19T20:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Almería",
+    "away": "Real Valladolid"
+  },
+  {
     "id": "fd_564795",
     "league": "primera",
     "date": "2026-12-20T13:00:00Z",
@@ -40,12 +88,28 @@
     "away": "Málaga CF"
   },
   {
+    "id": "espn_401882287",
+    "league": "segunda",
+    "date": "2026-12-20T13:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Albacete",
+    "away": "Mallorca"
+  },
+  {
     "id": "fd_564794",
     "league": "primera",
     "date": "2026-12-20T15:15:00Z",
     "round": "Jornada 17",
     "home": "RC Celta de Vigo",
     "away": "Club Atlético de Madrid"
+  },
+  {
+    "id": "espn_401883080",
+    "league": "segunda",
+    "date": "2026-12-20T15:15Z",
+    "round": "Semana 2026-12-14",
+    "home": "Tenerife",
+    "away": "Real Oviedo"
   },
   {
     "id": "fd_564789",
@@ -64,12 +128,44 @@
     "away": "Elche CF"
   },
   {
+    "id": "espn_401883085",
+    "league": "segunda",
+    "date": "2026-12-20T17:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "FC Andorra",
+    "away": "Cádiz"
+  },
+  {
+    "id": "espn_401883081",
+    "league": "segunda",
+    "date": "2026-12-20T17:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Sporting Gijón",
+    "away": "Leganés"
+  },
+  {
     "id": "fd_564796",
     "league": "primera",
     "date": "2026-12-20T20:00:00Z",
     "round": "Jornada 17",
     "home": "RC Deportivo La Coruña",
     "away": "Real Madrid CF"
+  },
+  {
+    "id": "espn_401882286",
+    "league": "segunda",
+    "date": "2026-12-20T20:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Castellón",
+    "away": "Granada"
+  },
+  {
+    "id": "espn_401883300",
+    "league": "segunda",
+    "date": "2026-12-21T19:30Z",
+    "round": "Semana 2026-12-21",
+    "home": "RC Celta Fortuna",
+    "away": "Eldense"
   },
   {
     "id": "fd_564788",

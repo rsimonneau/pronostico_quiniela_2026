@@ -11,6 +11,17 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401882289",
+    "league": "segunda",
+    "date": "2026-12-14T19:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Eldense",
+    "away": "FC Andorra",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564780",
     "league": "primera",
     "date": "2026-12-13T20:00:00Z",
@@ -19,6 +30,17 @@
     "away": "CA Osasuna",
     "golesLocal": 5,
     "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883087",
+    "league": "segunda",
+    "date": "2026-12-13T20:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Real Valladolid",
+    "away": "Tenerife",
+    "golesLocal": 2,
+    "golesVisitante": 1,
     "resultado": "H"
   },
   {
@@ -33,6 +55,50 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883092",
+    "league": "segunda",
+    "date": "2026-12-13T17:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Córdoba",
+    "away": "Castellón",
+    "golesLocal": 1,
+    "golesVisitante": 4,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883088",
+    "league": "segunda",
+    "date": "2026-12-13T17:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Mallorca",
+    "away": "Burgos",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882434",
+    "league": "liga_f",
+    "date": "2026-12-13T17:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Dux Logroño",
+    "away": "Deportivo",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882435",
+    "league": "liga_f",
+    "date": "2026-12-13T16:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Tenerife",
+    "away": "Eibar",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564781",
     "league": "primera",
     "date": "2026-12-13T15:15:00Z",
@@ -44,6 +110,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883090",
+    "league": "segunda",
+    "date": "2026-12-13T15:15Z",
+    "round": "Semana 2026-12-07",
+    "home": "Granada",
+    "away": "Girona",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882433",
+    "league": "liga_f",
+    "date": "2026-12-13T15:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Espanyol",
+    "away": "Sevilla",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564787",
     "league": "primera",
     "date": "2026-12-13T13:00:00Z",
@@ -52,6 +140,39 @@
     "away": "Valencia CF",
     "golesLocal": 2,
     "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883091",
+    "league": "segunda",
+    "date": "2026-12-13T13:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Eibar",
+    "away": "Sporting Gijón",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882432",
+    "league": "liga_f",
+    "date": "2026-12-13T11:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Granada",
+    "away": "Athletic Club",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882430",
+    "league": "liga_f",
+    "date": "2026-12-13T11:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Real Sociedad",
+    "away": "Atlético Madrid",
+    "golesLocal": 0,
+    "golesVisitante": 0,
     "resultado": "D"
   },
   {
@@ -66,6 +187,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883301",
+    "league": "segunda",
+    "date": "2026-12-12T20:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Las Palmas",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882436",
+    "league": "liga_f",
+    "date": "2026-12-12T19:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Alavés",
+    "away": "Real Madrid",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564779",
     "league": "primera",
     "date": "2026-12-12T17:30:00Z",
@@ -74,6 +217,28 @@
     "away": "FC Barcelona",
     "golesLocal": 0,
     "golesVisitante": 6,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882288",
+    "league": "segunda",
+    "date": "2026-12-12T17:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Real Oviedo",
+    "away": "Real Sociedad II",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882429",
+    "league": "liga_f",
+    "date": "2026-12-12T15:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Valencia",
+    "away": "Barcelona",
+    "golesLocal": 1,
+    "golesVisitante": 2,
     "resultado": "A"
   },
   {
@@ -88,12 +253,45 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883093",
+    "league": "segunda",
+    "date": "2026-12-12T15:15Z",
+    "round": "Semana 2026-12-07",
+    "home": "Cádiz",
+    "away": "CD Sabadell",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882431",
+    "league": "liga_f",
+    "date": "2026-12-12T14:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Madrid CFF",
+    "away": "FC Badalona",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564782",
     "league": "primera",
     "date": "2026-12-12T13:00:00Z",
     "round": "Jornada 16",
     "home": "Levante UD",
     "away": "Deportivo Alavés",
+    "golesLocal": 3,
+    "golesVisitante": 3,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883089",
+    "league": "segunda",
+    "date": "2026-12-12T13:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Leganés",
+    "away": "Ceuta",
     "golesLocal": 3,
     "golesVisitante": 3,
     "resultado": "D"
@@ -110,6 +308,50 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883094",
+    "league": "segunda",
+    "date": "2026-12-11T19:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Almería",
+    "away": "Albacete",
+    "golesLocal": 3,
+    "golesVisitante": 3,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883120",
+    "league": "segunda",
+    "date": "2026-12-09T20:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Castellón",
+    "away": "Eibar",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883122",
+    "league": "segunda",
+    "date": "2026-12-09T20:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "FC Andorra",
+    "away": "Mallorca",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883142",
+    "league": "segunda",
+    "date": "2026-12-09T20:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Granada",
+    "away": "Tenerife",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564698",
     "league": "primera",
     "date": "2026-12-09T19:00:00Z",
@@ -121,6 +363,94 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401882437",
+    "league": "liga_f",
+    "date": "2026-12-09T19:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Sevilla",
+    "away": "Granada",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882441",
+    "league": "liga_f",
+    "date": "2026-12-09T18:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Eibar",
+    "away": "Dux Logroño",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882442",
+    "league": "liga_f",
+    "date": "2026-12-09T17:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Deportivo",
+    "away": "Real Sociedad",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882438",
+    "league": "liga_f",
+    "date": "2026-12-08T18:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Real Madrid",
+    "away": "Madrid CFF",
+    "golesLocal": 8,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882440",
+    "league": "liga_f",
+    "date": "2026-12-08T17:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Barcelona",
+    "away": "Espanyol",
+    "golesLocal": 4,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882443",
+    "league": "liga_f",
+    "date": "2026-12-08T15:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Atlético Madrid",
+    "away": "Tenerife",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882439",
+    "league": "liga_f",
+    "date": "2026-12-08T12:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "FC Badalona",
+    "away": "Valencia",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882444",
+    "league": "liga_f",
+    "date": "2026-12-08T11:00Z",
+    "round": "Semana 2026-12-07",
+    "home": "Athletic Club",
+    "away": "Alavés",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564769",
     "league": "primera",
     "date": "2026-12-07T20:00:00Z",
@@ -129,6 +459,28 @@
     "away": "Málaga CF",
     "golesLocal": 6,
     "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883098",
+    "league": "segunda",
+    "date": "2026-12-07T17:30Z",
+    "round": "Semana 2026-12-07",
+    "home": "Córdoba",
+    "away": "Las Palmas",
+    "golesLocal": 4,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882293",
+    "league": "segunda",
+    "date": "2026-12-07T15:15Z",
+    "round": "Semana 2026-12-07",
+    "home": "Burgos",
+    "away": "Cádiz",
+    "golesLocal": 4,
+    "golesVisitante": 3,
     "resultado": "H"
   },
   {
@@ -143,6 +495,17 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883097",
+    "league": "segunda",
+    "date": "2026-12-06T20:00Z",
+    "round": "Semana 2026-11-30",
+    "home": "Girona",
+    "away": "Real Valladolid",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564774",
     "league": "primera",
     "date": "2026-12-06T17:30:00Z",
@@ -152,6 +515,28 @@
     "golesLocal": 0,
     "golesVisitante": 3,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401882292",
+    "league": "segunda",
+    "date": "2026-12-06T17:30Z",
+    "round": "Semana 2026-11-30",
+    "home": "Ceuta",
+    "away": "Albacete",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882290",
+    "league": "segunda",
+    "date": "2026-12-06T17:30Z",
+    "round": "Semana 2026-11-30",
+    "home": "Sporting Gijón",
+    "away": "Granada",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
   },
   {
     "id": "fd_564775",
@@ -165,6 +550,17 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883099",
+    "league": "segunda",
+    "date": "2026-12-06T15:15Z",
+    "round": "Semana 2026-11-30",
+    "home": "Castellón",
+    "away": "Almería",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564768",
     "league": "primera",
     "date": "2026-12-06T13:00:00Z",
@@ -174,6 +570,17 @@
     "golesLocal": 2,
     "golesVisitante": 0,
     "resultado": "H"
+  },
+  {
+    "id": "espn_401883302",
+    "league": "segunda",
+    "date": "2026-12-06T13:00Z",
+    "round": "Semana 2026-11-30",
+    "home": "RC Celta Fortuna",
+    "away": "Mallorca",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
   },
   {
     "id": "fd_564773",
@@ -187,6 +594,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883095",
+    "league": "segunda",
+    "date": "2026-12-05T20:00Z",
+    "round": "Semana 2026-11-30",
+    "home": "Tenerife",
+    "away": "Eldense",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564776",
     "league": "primera",
     "date": "2026-12-05T17:30:00Z",
@@ -195,6 +613,17 @@
     "away": "Real Sociedad de Fútbol",
     "golesLocal": 3,
     "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882294",
+    "league": "segunda",
+    "date": "2026-12-05T17:30Z",
+    "round": "Semana 2026-11-30",
+    "home": "FC Andorra",
+    "away": "Real Oviedo",
+    "golesLocal": 1,
+    "golesVisitante": 0,
     "resultado": "H"
   },
   {
@@ -209,6 +638,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401882291",
+    "league": "segunda",
+    "date": "2026-12-05T15:15Z",
+    "round": "Semana 2026-11-30",
+    "home": "CD Sabadell",
+    "away": "Eibar",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564772",
     "league": "primera",
     "date": "2026-12-05T13:00:00Z",
@@ -218,6 +658,17 @@
     "golesLocal": 1,
     "golesVisitante": 2,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401883096",
+    "league": "segunda",
+    "date": "2026-12-05T13:00Z",
+    "round": "Semana 2026-11-30",
+    "home": "Real Sociedad II",
+    "away": "Leganés",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
   },
   {
     "id": "fd_564770",
@@ -264,6 +715,17 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883303",
+    "league": "segunda",
+    "date": "2026-11-30T19:30Z",
+    "round": "Semana 2026-11-30",
+    "home": "Real Oviedo",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564764",
     "league": "primera",
     "date": "2026-11-29T20:00:00Z",
@@ -275,6 +737,17 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883106",
+    "league": "segunda",
+    "date": "2026-11-29T20:00Z",
+    "round": "Semana 2026-11-23",
+    "home": "Almería",
+    "away": "Sporting Gijón",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564758",
     "league": "primera",
     "date": "2026-11-29T17:30:00Z",
@@ -283,6 +756,17 @@
     "away": "Villarreal CF",
     "golesLocal": 1,
     "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883105",
+    "league": "segunda",
+    "date": "2026-11-29T17:30Z",
+    "round": "Semana 2026-11-23",
+    "home": "Cádiz",
+    "away": "Córdoba",
+    "golesLocal": 1,
+    "golesVisitante": 3,
     "resultado": "A"
   },
   {
@@ -297,6 +781,17 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401882295",
+    "league": "segunda",
+    "date": "2026-11-29T15:15Z",
+    "round": "Semana 2026-11-23",
+    "home": "Mallorca",
+    "away": "Castellón",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564761",
     "league": "primera",
     "date": "2026-11-29T13:00:00Z",
@@ -306,6 +801,17 @@
     "golesLocal": 1,
     "golesVisitante": 1,
     "resultado": "D"
+  },
+  {
+    "id": "espn_401883103",
+    "league": "segunda",
+    "date": "2026-11-29T13:00Z",
+    "round": "Semana 2026-11-23",
+    "home": "Granada",
+    "away": "Ceuta",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
   },
   {
     "id": "fd_564762",
@@ -319,6 +825,17 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883100",
+    "league": "segunda",
+    "date": "2026-11-28T20:00Z",
+    "round": "Semana 2026-11-23",
+    "home": "Real Valladolid",
+    "away": "Real Sociedad II",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564759",
     "league": "primera",
     "date": "2026-11-28T17:30:00Z",
@@ -328,6 +845,17 @@
     "golesLocal": 2,
     "golesVisitante": 3,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401883104",
+    "league": "segunda",
+    "date": "2026-11-28T17:30Z",
+    "round": "Semana 2026-11-23",
+    "home": "Eibar",
+    "away": "Burgos",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
   },
   {
     "id": "fd_564767",
@@ -341,6 +869,28 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401882297",
+    "league": "segunda",
+    "date": "2026-11-28T15:15Z",
+    "round": "Semana 2026-11-23",
+    "home": "Albacete",
+    "away": "Tenerife",
+    "golesLocal": 4,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882296",
+    "league": "segunda",
+    "date": "2026-11-28T15:15Z",
+    "round": "Semana 2026-11-23",
+    "home": "Eldense",
+    "away": "Girona",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564760",
     "league": "primera",
     "date": "2026-11-28T13:00:00Z",
@@ -350,6 +900,17 @@
     "golesLocal": 0,
     "golesVisitante": 1,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401883101",
+    "league": "segunda",
+    "date": "2026-11-28T13:00Z",
+    "round": "Semana 2026-11-23",
+    "home": "Las Palmas",
+    "away": "FC Andorra",
+    "golesLocal": 4,
+    "golesVisitante": 1,
+    "resultado": "H"
   },
   {
     "id": "fd_564765",
@@ -363,6 +924,17 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883102",
+    "league": "segunda",
+    "date": "2026-11-27T19:30Z",
+    "round": "Semana 2026-11-23",
+    "home": "Leganés",
+    "away": "CD Sabadell",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564757",
     "league": "primera",
     "date": "2026-11-23T20:00:00Z",
@@ -372,6 +944,28 @@
     "golesLocal": 1,
     "golesVisitante": 1,
     "resultado": "D"
+  },
+  {
+    "id": "espn_401883110",
+    "league": "segunda",
+    "date": "2026-11-23T19:30Z",
+    "round": "Semana 2026-11-23",
+    "home": "Ceuta",
+    "away": "Almería",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882449",
+    "league": "liga_f",
+    "date": "2026-11-23T19:00Z",
+    "round": "Semana 2026-11-23",
+    "home": "Espanyol",
+    "away": "Valencia",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
   },
   {
     "id": "fd_564753",
@@ -385,6 +979,28 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883111",
+    "league": "segunda",
+    "date": "2026-11-22T20:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Burgos",
+    "away": "Albacete",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882448",
+    "league": "liga_f",
+    "date": "2026-11-22T18:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Barcelona",
+    "away": "Athletic Club",
+    "golesLocal": 6,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564752",
     "league": "primera",
     "date": "2026-11-22T17:30:00Z",
@@ -394,6 +1010,39 @@
     "golesLocal": 1,
     "golesVisitante": 0,
     "resultado": "H"
+  },
+  {
+    "id": "espn_401883109",
+    "league": "segunda",
+    "date": "2026-11-22T17:30Z",
+    "round": "Semana 2026-11-16",
+    "home": "Girona",
+    "away": "Eibar",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883304",
+    "league": "segunda",
+    "date": "2026-11-22T17:30Z",
+    "round": "Semana 2026-11-16",
+    "home": "RC Celta Fortuna",
+    "away": "Real Valladolid",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882452",
+    "league": "liga_f",
+    "date": "2026-11-22T16:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Tenerife",
+    "away": "Madrid CFF",
+    "golesLocal": 0,
+    "golesVisitante": 3,
+    "resultado": "A"
   },
   {
     "id": "fd_564750",
@@ -407,6 +1056,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401882298",
+    "league": "segunda",
+    "date": "2026-11-22T15:15Z",
+    "round": "Semana 2026-11-16",
+    "home": "Sporting Gijón",
+    "away": "Las Palmas",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564749",
     "league": "primera",
     "date": "2026-11-22T13:00:00Z",
@@ -418,6 +1078,39 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401882300",
+    "league": "segunda",
+    "date": "2026-11-22T13:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Córdoba",
+    "away": "Real Oviedo",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882447",
+    "league": "liga_f",
+    "date": "2026-11-22T11:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Granada",
+    "away": "Real Madrid",
+    "golesLocal": 1,
+    "golesVisitante": 5,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882445",
+    "league": "liga_f",
+    "date": "2026-11-22T11:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Real Sociedad",
+    "away": "Sevilla",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564754",
     "league": "primera",
     "date": "2026-11-21T20:00:00Z",
@@ -425,6 +1118,28 @@
     "home": "Real Madrid CF",
     "away": "RC Celta de Vigo",
     "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883107",
+    "league": "segunda",
+    "date": "2026-11-21T20:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Tenerife",
+    "away": "Mallorca",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882451",
+    "league": "liga_f",
+    "date": "2026-11-21T18:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Dux Logroño",
+    "away": "Alavés",
+    "golesLocal": 3,
     "golesVisitante": 1,
     "resultado": "H"
   },
@@ -440,6 +1155,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401882301",
+    "league": "segunda",
+    "date": "2026-11-21T17:30Z",
+    "round": "Semana 2026-11-16",
+    "home": "Castellón",
+    "away": "Eldense",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882450",
+    "league": "liga_f",
+    "date": "2026-11-21T16:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "Eibar",
+    "away": "Atlético Madrid",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564751",
     "league": "primera",
     "date": "2026-11-21T15:15:00Z",
@@ -448,6 +1185,17 @@
     "away": "Valencia CF",
     "golesLocal": 0,
     "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883108",
+    "league": "segunda",
+    "date": "2026-11-21T15:15Z",
+    "round": "Semana 2026-11-16",
+    "home": "Real Sociedad II",
+    "away": "Cádiz",
+    "golesLocal": 0,
+    "golesVisitante": 3,
     "resultado": "A"
   },
   {
@@ -462,6 +1210,28 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401882299",
+    "league": "segunda",
+    "date": "2026-11-21T13:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "CD Sabadell",
+    "away": "Granada",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882446",
+    "league": "liga_f",
+    "date": "2026-11-21T11:00Z",
+    "round": "Semana 2026-11-16",
+    "home": "FC Badalona",
+    "away": "Deportivo",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564748",
     "league": "primera",
     "date": "2026-11-20T20:00:00Z",
@@ -471,6 +1241,270 @@
     "golesLocal": 0,
     "golesVisitante": 1,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401883112",
+    "league": "segunda",
+    "date": "2026-11-20T19:30Z",
+    "round": "Semana 2026-11-16",
+    "home": "FC Andorra",
+    "away": "Leganés",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883305",
+    "league": "segunda",
+    "date": "2026-11-16T19:30Z",
+    "round": "Semana 2026-11-16",
+    "home": "Albacete",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883117",
+    "league": "segunda",
+    "date": "2026-11-15T17:30Z",
+    "round": "Semana 2026-11-09",
+    "home": "Eibar",
+    "away": "Cádiz",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883137",
+    "league": "segunda",
+    "date": "2026-11-15T17:30Z",
+    "round": "Semana 2026-11-09",
+    "home": "Eldense",
+    "away": "CD Sabadell",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882453",
+    "league": "liga_f",
+    "date": "2026-11-15T17:15Z",
+    "round": "Semana 2026-11-09",
+    "home": "Valencia",
+    "away": "Granada",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882459",
+    "league": "liga_f",
+    "date": "2026-11-15T17:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Deportivo",
+    "away": "Barcelona",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883116",
+    "league": "segunda",
+    "date": "2026-11-15T15:15Z",
+    "round": "Semana 2026-11-09",
+    "home": "Granada",
+    "away": "Las Palmas",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882454",
+    "league": "liga_f",
+    "date": "2026-11-15T15:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Sevilla",
+    "away": "Atlético Madrid",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883113",
+    "league": "segunda",
+    "date": "2026-11-15T13:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Tenerife",
+    "away": "Ceuta",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882457",
+    "league": "liga_f",
+    "date": "2026-11-15T11:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Madrid CFF",
+    "away": "Dux Logroño",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882455",
+    "league": "liga_f",
+    "date": "2026-11-15T11:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Real Sociedad",
+    "away": "Athletic Club",
+    "golesLocal": 1,
+    "golesVisitante": 4,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883115",
+    "league": "segunda",
+    "date": "2026-11-14T20:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Real Oviedo",
+    "away": "Girona",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882456",
+    "league": "liga_f",
+    "date": "2026-11-14T19:30Z",
+    "round": "Semana 2026-11-09",
+    "home": "Real Madrid",
+    "away": "FC Badalona",
+    "golesLocal": 3,
+    "golesVisitante": 3,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883118",
+    "league": "segunda",
+    "date": "2026-11-14T17:30Z",
+    "round": "Semana 2026-11-09",
+    "home": "Almería",
+    "away": "FC Andorra",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883135",
+    "league": "segunda",
+    "date": "2026-11-14T17:30Z",
+    "round": "Semana 2026-11-09",
+    "home": "Mallorca",
+    "away": "Córdoba",
+    "golesLocal": 3,
+    "golesVisitante": 3,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882460",
+    "league": "liga_f",
+    "date": "2026-11-14T17:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Alavés",
+    "away": "Eibar",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883134",
+    "league": "segunda",
+    "date": "2026-11-14T15:15Z",
+    "round": "Semana 2026-11-09",
+    "home": "Real Sociedad II",
+    "away": "Sporting Gijón",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883114",
+    "league": "segunda",
+    "date": "2026-11-14T13:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Real Valladolid",
+    "away": "Castellón",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882458",
+    "league": "liga_f",
+    "date": "2026-11-14T11:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Espanyol",
+    "away": "Tenerife",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883136",
+    "league": "segunda",
+    "date": "2026-11-13T19:30Z",
+    "round": "Semana 2026-11-09",
+    "home": "Leganés",
+    "away": "Burgos",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882465",
+    "league": "liga_f",
+    "date": "2026-11-09T20:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Deportivo",
+    "away": "Valencia",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883139",
+    "league": "segunda",
+    "date": "2026-11-09T19:30Z",
+    "round": "Semana 2026-11-09",
+    "home": "CD Sabadell",
+    "away": "Real Sociedad II",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883140",
+    "league": "segunda",
+    "date": "2026-11-09T19:30Z",
+    "round": "Semana 2026-11-09",
+    "home": "Las Palmas",
+    "away": "Eldense",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882467",
+    "league": "liga_f",
+    "date": "2026-11-09T18:00Z",
+    "round": "Semana 2026-11-09",
+    "home": "Atlético Madrid",
+    "away": "FC Badalona",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
   },
   {
     "id": "fd_564746",
@@ -506,6 +1540,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883138",
+    "league": "segunda",
+    "date": "2026-11-08T17:30Z",
+    "round": "Semana 2026-11-02",
+    "home": "Sporting Gijón",
+    "away": "Real Valladolid",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564743",
     "league": "primera",
     "date": "2026-11-08T15:15:00Z",
@@ -514,6 +1559,28 @@
     "away": "Rayo Vallecano de Madrid",
     "golesLocal": 1,
     "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883119",
+    "league": "segunda",
+    "date": "2026-11-08T15:15Z",
+    "round": "Semana 2026-11-02",
+    "home": "Girona",
+    "away": "Almería",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882462",
+    "league": "liga_f",
+    "date": "2026-11-08T15:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Barcelona",
+    "away": "Madrid CFF",
+    "golesLocal": 5,
+    "golesVisitante": 1,
     "resultado": "H"
   },
   {
@@ -526,6 +1593,17 @@
     "golesLocal": 0,
     "golesVisitante": 2,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401882464",
+    "league": "liga_f",
+    "date": "2026-11-08T11:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Dux Logroño",
+    "away": "Sevilla",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
   },
   {
     "id": "fd_564741",
@@ -550,6 +1628,39 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883143",
+    "league": "segunda",
+    "date": "2026-11-07T17:30Z",
+    "round": "Semana 2026-11-02",
+    "home": "Córdoba",
+    "away": "Ceuta",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883141",
+    "league": "segunda",
+    "date": "2026-11-07T17:30Z",
+    "round": "Semana 2026-11-02",
+    "home": "Leganés",
+    "away": "Albacete",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882463",
+    "league": "liga_f",
+    "date": "2026-11-07T16:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Eibar",
+    "away": "Real Sociedad",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564745",
     "league": "primera",
     "date": "2026-11-07T15:15:00Z",
@@ -561,6 +1672,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883121",
+    "league": "segunda",
+    "date": "2026-11-07T15:15Z",
+    "round": "Semana 2026-11-02",
+    "home": "Cádiz",
+    "away": "Real Oviedo",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882468",
+    "league": "liga_f",
+    "date": "2026-11-07T15:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Athletic Club",
+    "away": "Real Madrid",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564744",
     "league": "primera",
     "date": "2026-11-07T13:00:00Z",
@@ -569,6 +1702,28 @@
     "away": "Real Racing Club de Santander",
     "golesLocal": 1,
     "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883306",
+    "league": "segunda",
+    "date": "2026-11-07T13:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Burgos",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882461",
+    "league": "liga_f",
+    "date": "2026-11-07T11:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Granada",
+    "away": "Espanyol",
+    "golesLocal": 0,
+    "golesVisitante": 1,
     "resultado": "A"
   },
   {
@@ -594,6 +1749,61 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883147",
+    "league": "segunda",
+    "date": "2026-11-02T20:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Mallorca",
+    "away": "Cádiz",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882475",
+    "league": "liga_f",
+    "date": "2026-11-02T20:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Tenerife",
+    "away": "Athletic Club",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883123",
+    "league": "segunda",
+    "date": "2026-11-02T17:30Z",
+    "round": "Semana 2026-11-02",
+    "home": "Real Valladolid",
+    "away": "Leganés",
+    "golesLocal": 4,
+    "golesVisitante": 3,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883146",
+    "league": "segunda",
+    "date": "2026-11-02T15:15Z",
+    "round": "Semana 2026-11-02",
+    "home": "Real Oviedo",
+    "away": "Las Palmas",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883144",
+    "league": "segunda",
+    "date": "2026-11-02T13:00Z",
+    "round": "Semana 2026-11-02",
+    "home": "Tenerife",
+    "away": "FC Andorra",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564729",
     "league": "primera",
     "date": "2026-11-01T20:00:00Z",
@@ -603,6 +1813,17 @@
     "golesLocal": 2,
     "golesVisitante": 1,
     "resultado": "H"
+  },
+  {
+    "id": "espn_401882470",
+    "league": "liga_f",
+    "date": "2026-11-01T18:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Sevilla",
+    "away": "Real Madrid",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
   },
   {
     "id": "fd_564728",
@@ -616,6 +1837,17 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883149",
+    "league": "segunda",
+    "date": "2026-11-01T17:30Z",
+    "round": "Semana 2026-10-26",
+    "home": "Burgos",
+    "away": "Castellón",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564734",
     "league": "primera",
     "date": "2026-11-01T15:15:00Z",
@@ -624,6 +1856,17 @@
     "away": "Real Madrid CF",
     "golesLocal": 0,
     "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883125",
+    "league": "segunda",
+    "date": "2026-11-01T15:15Z",
+    "round": "Semana 2026-10-26",
+    "home": "Ceuta",
+    "away": "Sporting Gijón",
+    "golesLocal": 0,
+    "golesVisitante": 2,
     "resultado": "A"
   },
   {
@@ -638,6 +1881,39 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883124",
+    "league": "segunda",
+    "date": "2026-11-01T13:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Eldense",
+    "away": "Granada",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882471",
+    "league": "liga_f",
+    "date": "2026-11-01T11:30Z",
+    "round": "Semana 2026-10-26",
+    "home": "FC Badalona",
+    "away": "Barcelona",
+    "golesLocal": 0,
+    "golesVisitante": 4,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882476",
+    "league": "liga_f",
+    "date": "2026-11-01T11:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Alavés",
+    "away": "Real Sociedad",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564732",
     "league": "primera",
     "date": "2026-10-31T20:00:00Z",
@@ -649,12 +1925,45 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883126",
+    "league": "segunda",
+    "date": "2026-10-31T20:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Albacete",
+    "away": "CD Sabadell",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564736",
     "league": "primera",
     "date": "2026-10-31T17:30:00Z",
     "round": "Jornada 11",
     "home": "Real Betis Balompié",
     "away": "Málaga CF",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883307",
+    "league": "segunda",
+    "date": "2026-10-31T17:30Z",
+    "round": "Semana 2026-10-26",
+    "home": "RC Celta Fortuna",
+    "away": "Córdoba",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882472",
+    "league": "liga_f",
+    "date": "2026-10-31T17:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Madrid CFF",
+    "away": "Deportivo",
     "golesLocal": 2,
     "golesVisitante": 1,
     "resultado": "H"
@@ -671,6 +1980,28 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883148",
+    "league": "segunda",
+    "date": "2026-10-31T15:15Z",
+    "round": "Semana 2026-10-26",
+    "home": "Eibar",
+    "away": "Almería",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882474",
+    "league": "liga_f",
+    "date": "2026-10-31T15:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Espanyol",
+    "away": "Dux Logroño",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564730",
     "league": "primera",
     "date": "2026-10-31T13:00:00Z",
@@ -680,6 +2011,39 @@
     "golesLocal": 0,
     "golesVisitante": 2,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401883145",
+    "league": "segunda",
+    "date": "2026-10-31T13:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Real Sociedad II",
+    "away": "Girona",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882473",
+    "league": "liga_f",
+    "date": "2026-10-31T11:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Granada",
+    "away": "Atlético Madrid",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882469",
+    "league": "liga_f",
+    "date": "2026-10-31T11:00Z",
+    "round": "Semana 2026-10-26",
+    "home": "Valencia",
+    "away": "Eibar",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
   },
   {
     "id": "fd_564737",
@@ -704,6 +2068,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883131",
+    "league": "segunda",
+    "date": "2026-10-26T19:30Z",
+    "round": "Semana 2026-10-26",
+    "home": "FC Andorra",
+    "away": "Burgos",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564723",
     "league": "primera",
     "date": "2026-10-25T20:00:00Z",
@@ -726,6 +2101,28 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883129",
+    "league": "segunda",
+    "date": "2026-10-25T17:30Z",
+    "round": "Semana 2026-10-19",
+    "home": "Castellón",
+    "away": "Sporting Gijón",
+    "golesLocal": 4,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882480",
+    "league": "liga_f",
+    "date": "2026-10-25T16:00Z",
+    "round": "Semana 2026-10-19",
+    "home": "Eibar",
+    "away": "Madrid CFF",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564725",
     "league": "primera",
     "date": "2026-10-25T15:15:00Z",
@@ -735,6 +2132,28 @@
     "golesLocal": 0,
     "golesVisitante": 0,
     "resultado": "D"
+  },
+  {
+    "id": "espn_401883132",
+    "league": "segunda",
+    "date": "2026-10-25T15:15Z",
+    "round": "Semana 2026-10-19",
+    "home": "Albacete",
+    "away": "Eldense",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883130",
+    "league": "segunda",
+    "date": "2026-10-25T15:15Z",
+    "round": "Semana 2026-10-19",
+    "home": "Cádiz",
+    "away": "Ceuta",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
   },
   {
     "id": "fd_564720",
@@ -748,6 +2167,28 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883127",
+    "league": "segunda",
+    "date": "2026-10-25T13:00Z",
+    "round": "Semana 2026-10-19",
+    "home": "CD Sabadell",
+    "away": "Tenerife",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882482",
+    "league": "liga_f",
+    "date": "2026-10-25T11:45Z",
+    "round": "Semana 2026-10-19",
+    "home": "Deportivo",
+    "away": "Alavés",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564724",
     "league": "primera",
     "date": "2026-10-24T19:00:00Z",
@@ -755,6 +2196,28 @@
     "home": "Club Atlético de Madrid",
     "away": "RC Deportivo La Coruña",
     "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883153",
+    "league": "segunda",
+    "date": "2026-10-24T19:00Z",
+    "round": "Semana 2026-10-19",
+    "home": "Almería",
+    "away": "Real Oviedo",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882479",
+    "league": "liga_f",
+    "date": "2026-10-24T18:30Z",
+    "round": "Semana 2026-10-19",
+    "home": "Barcelona",
+    "away": "Granada",
+    "golesLocal": 3,
     "golesVisitante": 0,
     "resultado": "H"
   },
@@ -770,6 +2233,39 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883308",
+    "league": "segunda",
+    "date": "2026-10-24T16:30Z",
+    "round": "Semana 2026-10-19",
+    "home": "Girona",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 5,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883150",
+    "league": "segunda",
+    "date": "2026-10-24T16:30Z",
+    "round": "Semana 2026-10-19",
+    "home": "Las Palmas",
+    "away": "Real Sociedad II",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882481",
+    "league": "liga_f",
+    "date": "2026-10-24T16:15Z",
+    "round": "Semana 2026-10-19",
+    "home": "Dux Logroño",
+    "away": "FC Badalona",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564727",
     "league": "primera",
     "date": "2026-10-24T14:15:00Z",
@@ -778,6 +2274,28 @@
     "away": "RCD Espanyol de Barcelona",
     "golesLocal": 2,
     "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883151",
+    "league": "segunda",
+    "date": "2026-10-24T14:15Z",
+    "round": "Semana 2026-10-19",
+    "home": "Leganés",
+    "away": "Mallorca",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882478",
+    "league": "liga_f",
+    "date": "2026-10-24T14:00Z",
+    "round": "Semana 2026-10-19",
+    "home": "Real Madrid",
+    "away": "Tenerife",
+    "golesLocal": 3,
+    "golesVisitante": 2,
     "resultado": "H"
   },
   {
@@ -792,6 +2310,39 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883128",
+    "league": "segunda",
+    "date": "2026-10-24T12:00Z",
+    "round": "Semana 2026-10-19",
+    "home": "Córdoba",
+    "away": "Eibar",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882484",
+    "league": "liga_f",
+    "date": "2026-10-24T10:00Z",
+    "round": "Semana 2026-10-19",
+    "home": "Athletic Club",
+    "away": "Sevilla",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882477",
+    "league": "liga_f",
+    "date": "2026-10-24T10:00Z",
+    "round": "Semana 2026-10-19",
+    "home": "Real Sociedad",
+    "away": "Espanyol",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564719",
     "league": "primera",
     "date": "2026-10-23T19:00:00Z",
@@ -801,6 +2352,28 @@
     "golesLocal": 1,
     "golesVisitante": 1,
     "resultado": "D"
+  },
+  {
+    "id": "espn_401883152",
+    "league": "segunda",
+    "date": "2026-10-23T18:30Z",
+    "round": "Semana 2026-10-19",
+    "home": "Granada",
+    "away": "Real Valladolid",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882483",
+    "league": "liga_f",
+    "date": "2026-10-23T17:30Z",
+    "round": "Semana 2026-10-19",
+    "home": "Atlético Madrid",
+    "away": "Valencia",
+    "golesLocal": 4,
+    "golesVisitante": 0,
+    "resultado": "H"
   },
   {
     "id": "fd_564685",
@@ -825,6 +2398,17 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883309",
+    "league": "segunda",
+    "date": "2026-10-19T18:30Z",
+    "round": "Semana 2026-10-19",
+    "home": "RC Celta Fortuna",
+    "away": "Tenerife",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564709",
     "league": "primera",
     "date": "2026-10-18T19:00:00Z",
@@ -833,6 +2417,17 @@
     "away": "Sevilla FC",
     "golesLocal": 4,
     "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883180",
+    "league": "segunda",
+    "date": "2026-10-18T19:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Burgos",
+    "away": "CD Sabadell",
+    "golesLocal": 1,
+    "golesVisitante": 0,
     "resultado": "H"
   },
   {
@@ -847,6 +2442,39 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883177",
+    "league": "segunda",
+    "date": "2026-10-18T16:30Z",
+    "round": "Semana 2026-10-12",
+    "home": "Girona",
+    "away": "FC Andorra",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883154",
+    "league": "segunda",
+    "date": "2026-10-18T16:30Z",
+    "round": "Semana 2026-10-12",
+    "home": "Real Valladolid",
+    "away": "Eldense",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882490",
+    "league": "liga_f",
+    "date": "2026-10-18T16:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Atlético Madrid",
+    "away": "Madrid CFF",
+    "golesLocal": 4,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564712",
     "league": "primera",
     "date": "2026-10-18T14:15:00Z",
@@ -858,6 +2486,28 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883156",
+    "league": "segunda",
+    "date": "2026-10-18T14:15Z",
+    "round": "Semana 2026-10-12",
+    "home": "Granada",
+    "away": "Cádiz",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882488",
+    "league": "liga_f",
+    "date": "2026-10-18T14:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Eibar",
+    "away": "Deportivo",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564715",
     "league": "primera",
     "date": "2026-10-18T12:00:00Z",
@@ -866,6 +2516,39 @@
     "away": "Real Racing Club de Santander",
     "golesLocal": 2,
     "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883179",
+    "league": "segunda",
+    "date": "2026-10-18T12:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Ceuta",
+    "away": "Real Oviedo",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882492",
+    "league": "liga_f",
+    "date": "2026-10-18T10:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Alavés",
+    "away": "Sevilla",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882485",
+    "league": "liga_f",
+    "date": "2026-10-18T10:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Real Sociedad",
+    "away": "Barcelona",
+    "golesLocal": 2,
+    "golesVisitante": 1,
     "resultado": "H"
   },
   {
@@ -880,6 +2563,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883157",
+    "league": "segunda",
+    "date": "2026-10-17T19:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Las Palmas",
+    "away": "Castellón",
+    "golesLocal": 0,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882486",
+    "league": "liga_f",
+    "date": "2026-10-17T18:30Z",
+    "round": "Semana 2026-10-12",
+    "home": "Real Madrid",
+    "away": "Espanyol",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564713",
     "league": "primera",
     "date": "2026-10-17T16:30:00Z",
@@ -891,6 +2596,28 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883155",
+    "league": "segunda",
+    "date": "2026-10-17T16:30Z",
+    "round": "Semana 2026-10-12",
+    "home": "Sporting Gijón",
+    "away": "Albacete",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882491",
+    "league": "liga_f",
+    "date": "2026-10-17T14:30Z",
+    "round": "Semana 2026-10-12",
+    "home": "Athletic Club",
+    "away": "Valencia",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564708",
     "league": "primera",
     "date": "2026-10-17T14:15:00Z",
@@ -899,6 +2626,17 @@
     "away": "Elche CF",
     "golesLocal": 0,
     "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883178",
+    "league": "segunda",
+    "date": "2026-10-17T14:15Z",
+    "round": "Semana 2026-10-12",
+    "home": "Eibar",
+    "away": "Mallorca",
+    "golesLocal": 1,
+    "golesVisitante": 1,
     "resultado": "D"
   },
   {
@@ -913,6 +2651,39 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883133",
+    "league": "segunda",
+    "date": "2026-10-17T12:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Real Sociedad II",
+    "away": "Almería",
+    "golesLocal": 2,
+    "golesVisitante": 4,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882489",
+    "league": "liga_f",
+    "date": "2026-10-17T10:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Dux Logroño",
+    "away": "Granada",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882487",
+    "league": "liga_f",
+    "date": "2026-10-17T10:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "FC Badalona",
+    "away": "Tenerife",
+    "golesLocal": 0,
+    "golesVisitante": 4,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564716",
     "league": "primera",
     "date": "2026-10-16T19:00:00Z",
@@ -922,6 +2693,17 @@
     "golesLocal": 1,
     "golesVisitante": 1,
     "resultado": "D"
+  },
+  {
+    "id": "espn_401883158",
+    "league": "segunda",
+    "date": "2026-10-16T18:30Z",
+    "round": "Semana 2026-10-12",
+    "home": "Leganés",
+    "away": "Córdoba",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
   },
   {
     "id": "fd_564704",
@@ -935,6 +2717,50 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883181",
+    "league": "segunda",
+    "date": "2026-10-12T19:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Tenerife",
+    "away": "Girona",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883182",
+    "league": "segunda",
+    "date": "2026-10-12T16:30Z",
+    "round": "Semana 2026-10-12",
+    "home": "Real Oviedo",
+    "away": "Eibar",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883187",
+    "league": "segunda",
+    "date": "2026-10-12T14:15Z",
+    "round": "Semana 2026-10-12",
+    "home": "Burgos",
+    "away": "Granada",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883159",
+    "league": "segunda",
+    "date": "2026-10-12T12:00Z",
+    "round": "Semana 2026-10-12",
+    "home": "Real Valladolid",
+    "away": "Albacete",
+    "golesLocal": 5,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564705",
     "league": "primera",
     "date": "2026-10-11T19:00:00Z",
@@ -946,6 +2772,17 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883186",
+    "league": "segunda",
+    "date": "2026-10-11T19:00Z",
+    "round": "Semana 2026-10-05",
+    "home": "Cádiz",
+    "away": "Sporting Gijón",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564701",
     "league": "primera",
     "date": "2026-10-11T16:30:00Z",
@@ -954,6 +2791,17 @@
     "away": "CA Osasuna",
     "golesLocal": 5,
     "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883183",
+    "league": "segunda",
+    "date": "2026-10-11T16:30Z",
+    "round": "Semana 2026-10-05",
+    "home": "Mallorca",
+    "away": "Las Palmas",
+    "golesLocal": 3,
+    "golesVisitante": 1,
     "resultado": "H"
   },
   {
@@ -968,6 +2816,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883189",
+    "league": "segunda",
+    "date": "2026-10-11T14:15Z",
+    "round": "Semana 2026-10-05",
+    "home": "Almería",
+    "away": "Leganés",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564703",
     "league": "primera",
     "date": "2026-10-11T12:00:00Z",
@@ -979,6 +2838,17 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883188",
+    "league": "segunda",
+    "date": "2026-10-11T12:00Z",
+    "round": "Semana 2026-10-05",
+    "home": "FC Andorra",
+    "away": "Castellón",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564702",
     "league": "primera",
     "date": "2026-10-10T19:00:00Z",
@@ -987,6 +2857,17 @@
     "away": "Villarreal CF",
     "golesLocal": 1,
     "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883310",
+    "league": "segunda",
+    "date": "2026-10-10T19:00Z",
+    "round": "Semana 2026-10-05",
+    "home": "RC Celta Fortuna",
+    "away": "Real Sociedad II",
+    "golesLocal": 4,
+    "golesVisitante": 1,
     "resultado": "H"
   },
   {
@@ -1001,12 +2882,34 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883184",
+    "league": "segunda",
+    "date": "2026-10-10T16:30Z",
+    "round": "Semana 2026-10-05",
+    "home": "Eldense",
+    "away": "Córdoba",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564699",
     "league": "primera",
     "date": "2026-10-10T14:15:00Z",
     "round": "Jornada 8",
     "home": "Deportivo Alavés",
     "away": "Club Atlético de Madrid",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883185",
+    "league": "segunda",
+    "date": "2026-10-10T14:15Z",
+    "round": "Semana 2026-10-05",
+    "home": "Ceuta",
+    "away": "CD Sabadell",
     "golesLocal": 1,
     "golesVisitante": 2,
     "resultado": "A"
@@ -1023,6 +2926,424 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883161",
+    "league": "segunda",
+    "date": "2026-10-05T18:30Z",
+    "round": "Semana 2026-10-05",
+    "home": "Córdoba",
+    "away": "Tenerife",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883190",
+    "league": "segunda",
+    "date": "2026-10-04T19:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "CD Sabadell",
+    "away": "FC Andorra",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883160",
+    "league": "segunda",
+    "date": "2026-10-04T19:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Girona",
+    "away": "Mallorca",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882493",
+    "league": "liga_f",
+    "date": "2026-10-04T17:30Z",
+    "round": "Semana 2026-09-28",
+    "home": "Valencia",
+    "away": "Real Sociedad",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882497",
+    "league": "liga_f",
+    "date": "2026-10-04T17:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Barcelona",
+    "away": "Real Madrid",
+    "golesLocal": 7,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883162",
+    "league": "segunda",
+    "date": "2026-10-04T16:30Z",
+    "round": "Semana 2026-09-28",
+    "home": "Castellón",
+    "away": "Ceuta",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883192",
+    "league": "segunda",
+    "date": "2026-10-04T16:30Z",
+    "round": "Semana 2026-09-28",
+    "home": "Las Palmas",
+    "away": "Real Valladolid",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883311",
+    "league": "segunda",
+    "date": "2026-10-04T14:15Z",
+    "round": "Semana 2026-09-28",
+    "home": "Sporting Gijón",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883191",
+    "league": "segunda",
+    "date": "2026-10-04T12:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Real Sociedad II",
+    "away": "Granada",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882496",
+    "league": "liga_f",
+    "date": "2026-10-04T10:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Granada",
+    "away": "Eibar",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882500",
+    "league": "liga_f",
+    "date": "2026-10-04T10:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Tenerife",
+    "away": "Dux Logroño",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883194",
+    "league": "segunda",
+    "date": "2026-10-03T16:30Z",
+    "round": "Semana 2026-09-28",
+    "home": "Cádiz",
+    "away": "Leganés",
+    "golesLocal": 4,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882495",
+    "league": "liga_f",
+    "date": "2026-10-03T16:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Madrid CFF",
+    "away": "Athletic Club",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883195",
+    "league": "segunda",
+    "date": "2026-10-03T14:15Z",
+    "round": "Semana 2026-09-28",
+    "home": "Almería",
+    "away": "Burgos",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882499",
+    "league": "liga_f",
+    "date": "2026-10-03T14:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Deportivo",
+    "away": "Atlético Madrid",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883196",
+    "league": "segunda",
+    "date": "2026-10-03T12:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Albacete",
+    "away": "Eibar",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882498",
+    "league": "liga_f",
+    "date": "2026-10-03T10:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Espanyol",
+    "away": "Alavés",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882494",
+    "league": "liga_f",
+    "date": "2026-10-03T10:00Z",
+    "round": "Semana 2026-09-28",
+    "home": "Sevilla",
+    "away": "FC Badalona",
+    "golesLocal": 3,
+    "golesVisitante": 3,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883193",
+    "league": "segunda",
+    "date": "2026-10-02T18:30Z",
+    "round": "Semana 2026-09-28",
+    "home": "Eldense",
+    "away": "Real Oviedo",
+    "golesLocal": 4,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883199",
+    "league": "segunda",
+    "date": "2026-09-28T18:30Z",
+    "round": "Semana 2026-09-28",
+    "home": "Leganés",
+    "away": "Castellón",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883198",
+    "league": "segunda",
+    "date": "2026-09-27T19:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "Real Oviedo",
+    "away": "Sporting Gijón",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883202",
+    "league": "segunda",
+    "date": "2026-09-27T16:30Z",
+    "round": "Semana 2026-09-21",
+    "home": "Burgos",
+    "away": "Eldense",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883201",
+    "league": "segunda",
+    "date": "2026-09-27T16:30Z",
+    "round": "Semana 2026-09-21",
+    "home": "Eibar",
+    "away": "Las Palmas",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882507",
+    "league": "liga_f",
+    "date": "2026-09-27T16:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "Deportivo",
+    "away": "Espanyol",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883164",
+    "league": "segunda",
+    "date": "2026-09-27T14:15Z",
+    "round": "Semana 2026-09-21",
+    "home": "Mallorca",
+    "away": "Almería",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882502",
+    "league": "liga_f",
+    "date": "2026-09-27T14:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "Sevilla",
+    "away": "Eibar",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883197",
+    "league": "segunda",
+    "date": "2026-09-27T12:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "Real Valladolid",
+    "away": "Córdoba",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882508",
+    "league": "liga_f",
+    "date": "2026-09-27T10:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "Athletic Club",
+    "away": "Atlético Madrid",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882501",
+    "league": "liga_f",
+    "date": "2026-09-27T10:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "Valencia",
+    "away": "Tenerife",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883312",
+    "league": "segunda",
+    "date": "2026-09-26T16:30Z",
+    "round": "Semana 2026-09-21",
+    "home": "RC Celta Fortuna",
+    "away": "CD Sabadell",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883163",
+    "league": "segunda",
+    "date": "2026-09-26T16:30Z",
+    "round": "Semana 2026-09-21",
+    "home": "Tenerife",
+    "away": "Cádiz",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882505",
+    "league": "liga_f",
+    "date": "2026-09-26T16:30Z",
+    "round": "Semana 2026-09-21",
+    "home": "Madrid CFF",
+    "away": "Alavés",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882506",
+    "league": "liga_f",
+    "date": "2026-09-26T14:30Z",
+    "round": "Semana 2026-09-21",
+    "home": "Dux Logroño",
+    "away": "Barcelona",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883165",
+    "league": "segunda",
+    "date": "2026-09-26T14:15Z",
+    "round": "Semana 2026-09-21",
+    "home": "Granada",
+    "away": "FC Andorra",
+    "golesLocal": 2,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883166",
+    "league": "segunda",
+    "date": "2026-09-26T12:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "Ceuta",
+    "away": "Real Sociedad II",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882504",
+    "league": "liga_f",
+    "date": "2026-09-26T10:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "FC Badalona",
+    "away": "Granada",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882503",
+    "league": "liga_f",
+    "date": "2026-09-26T10:00Z",
+    "round": "Semana 2026-09-21",
+    "home": "Real Sociedad",
+    "away": "Real Madrid",
+    "golesLocal": 3,
+    "golesVisitante": 5,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883200",
+    "league": "segunda",
+    "date": "2026-09-25T18:30Z",
+    "round": "Semana 2026-09-21",
+    "home": "Girona",
+    "away": "Albacete",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564689",
     "league": "primera",
     "date": "2026-09-20T19:00:00Z",
@@ -1032,6 +3353,17 @@
     "golesLocal": 2,
     "golesVisitante": 3,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401883204",
+    "league": "segunda",
+    "date": "2026-09-20T19:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Leganés",
+    "away": "Granada",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
   },
   {
     "id": "fd_564695",
@@ -1056,6 +3388,39 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883313",
+    "league": "segunda",
+    "date": "2026-09-20T16:30Z",
+    "round": "Semana 2026-09-14",
+    "home": "Almería",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883168",
+    "league": "segunda",
+    "date": "2026-09-20T16:30Z",
+    "round": "Semana 2026-09-14",
+    "home": "Las Palmas",
+    "away": "Burgos",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882513",
+    "league": "liga_f",
+    "date": "2026-09-20T16:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Eibar",
+    "away": "Athletic Club",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564688",
     "league": "primera",
     "date": "2026-09-20T14:15:00Z",
@@ -1065,6 +3430,17 @@
     "golesLocal": 2,
     "golesVisitante": 1,
     "resultado": "H"
+  },
+  {
+    "id": "espn_401883169",
+    "league": "segunda",
+    "date": "2026-09-20T14:15Z",
+    "round": "Semana 2026-09-14",
+    "home": "Ceuta",
+    "away": "Real Valladolid",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
   },
   {
     "id": "fd_564697",
@@ -1078,6 +3454,39 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883203",
+    "league": "segunda",
+    "date": "2026-09-20T12:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "CD Sabadell",
+    "away": "Real Oviedo",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882511",
+    "league": "liga_f",
+    "date": "2026-09-20T10:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Granada",
+    "away": "Deportivo",
+    "golesLocal": 0,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882514",
+    "league": "liga_f",
+    "date": "2026-09-20T10:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Tenerife",
+    "away": "Sevilla",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564690",
     "league": "primera",
     "date": "2026-09-19T19:00:00Z",
@@ -1089,6 +3498,28 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883206",
+    "league": "segunda",
+    "date": "2026-09-19T19:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Cádiz",
+    "away": "Girona",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882509",
+    "league": "liga_f",
+    "date": "2026-09-19T18:30Z",
+    "round": "Semana 2026-09-14",
+    "home": "Real Madrid",
+    "away": "Valencia",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564694",
     "league": "primera",
     "date": "2026-09-19T16:30:00Z",
@@ -1096,6 +3527,39 @@
     "home": "RC Celta de Vigo",
     "away": "Real Racing Club de Santander",
     "golesLocal": 5,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883170",
+    "league": "segunda",
+    "date": "2026-09-19T16:30Z",
+    "round": "Semana 2026-09-14",
+    "home": "Castellón",
+    "away": "Tenerife",
+    "golesLocal": 5,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883205",
+    "league": "segunda",
+    "date": "2026-09-19T16:30Z",
+    "round": "Semana 2026-09-14",
+    "home": "Eldense",
+    "away": "Eibar",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882515",
+    "league": "liga_f",
+    "date": "2026-09-19T16:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Atlético Madrid",
+    "away": "Dux Logroño",
+    "golesLocal": 1,
     "golesVisitante": 0,
     "resultado": "H"
   },
@@ -1111,6 +3575,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883207",
+    "league": "segunda",
+    "date": "2026-09-19T14:15Z",
+    "round": "Semana 2026-09-14",
+    "home": "FC Andorra",
+    "away": "Sporting Gijón",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882512",
+    "league": "liga_f",
+    "date": "2026-09-19T14:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Espanyol",
+    "away": "Madrid CFF",
+    "golesLocal": 5,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564693",
     "league": "primera",
     "date": "2026-09-19T12:00:00Z",
@@ -1122,6 +3608,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883167",
+    "league": "segunda",
+    "date": "2026-09-19T12:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Real Sociedad II",
+    "away": "Mallorca",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882510",
+    "league": "liga_f",
+    "date": "2026-09-19T10:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "FC Badalona",
+    "away": "Real Sociedad",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564692",
     "league": "primera",
     "date": "2026-09-18T19:00:00Z",
@@ -1130,6 +3638,28 @@
     "away": "Elche CF",
     "golesLocal": 1,
     "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883171",
+    "league": "segunda",
+    "date": "2026-09-18T18:30Z",
+    "round": "Semana 2026-09-14",
+    "home": "Albacete",
+    "away": "Córdoba",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882516",
+    "league": "liga_f",
+    "date": "2026-09-18T18:00Z",
+    "round": "Semana 2026-09-14",
+    "home": "Alavés",
+    "away": "Barcelona",
+    "golesLocal": 0,
+    "golesVisitante": 6,
     "resultado": "A"
   },
   {
@@ -1232,6 +3762,17 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883314",
+    "league": "segunda",
+    "date": "2026-09-14T18:30Z",
+    "round": "Semana 2026-09-14",
+    "home": "RC Celta Fortuna",
+    "away": "Eibar",
+    "golesLocal": 0,
+    "golesVisitante": 4,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564674",
     "league": "primera",
     "date": "2026-09-13T19:00:00Z",
@@ -1240,6 +3781,28 @@
     "away": "Club Atlético de Madrid",
     "golesLocal": 0,
     "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883209",
+    "league": "segunda",
+    "date": "2026-09-13T19:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "Tenerife",
+    "away": "Leganés",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882520",
+    "league": "liga_f",
+    "date": "2026-09-13T17:30Z",
+    "round": "Semana 2026-09-07",
+    "home": "Eibar",
+    "away": "FC Badalona",
+    "golesLocal": 1,
+    "golesVisitante": 4,
     "resultado": "A"
   },
   {
@@ -1254,6 +3817,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883172",
+    "league": "segunda",
+    "date": "2026-09-13T16:30Z",
+    "round": "Semana 2026-09-07",
+    "home": "Mallorca",
+    "away": "CD Sabadell",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882521",
+    "league": "liga_f",
+    "date": "2026-09-13T15:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "Dux Logroño",
+    "away": "Valencia",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564675",
     "league": "primera",
     "date": "2026-09-13T14:15:00Z",
@@ -1265,12 +3850,56 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883208",
+    "league": "segunda",
+    "date": "2026-09-13T14:15Z",
+    "round": "Semana 2026-09-07",
+    "home": "Real Valladolid",
+    "away": "Real Oviedo",
+    "golesLocal": 0,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564672",
     "league": "primera",
     "date": "2026-09-13T12:00:00Z",
     "round": "Jornada 5",
     "home": "RC Celta de Vigo",
     "away": "Málaga CF",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883210",
+    "league": "segunda",
+    "date": "2026-09-13T12:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "Sporting Gijón",
+    "away": "Eldense",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882524",
+    "league": "liga_f",
+    "date": "2026-09-13T10:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "Alavés",
+    "away": "Granada",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882517",
+    "league": "liga_f",
+    "date": "2026-09-13T10:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "Real Sociedad",
+    "away": "Tenerife",
     "golesLocal": 1,
     "golesVisitante": 1,
     "resultado": "D"
@@ -1287,6 +3916,28 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883213",
+    "league": "segunda",
+    "date": "2026-09-12T19:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "Córdoba",
+    "away": "Almería",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882519",
+    "league": "liga_f",
+    "date": "2026-09-12T17:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "Barcelona",
+    "away": "Atlético Madrid",
+    "golesLocal": 4,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564676",
     "league": "primera",
     "date": "2026-09-12T16:30:00Z",
@@ -1298,6 +3949,39 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883212",
+    "league": "segunda",
+    "date": "2026-09-12T16:30Z",
+    "round": "Semana 2026-09-07",
+    "home": "Girona",
+    "away": "Castellón",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883211",
+    "league": "segunda",
+    "date": "2026-09-12T16:30Z",
+    "round": "Semana 2026-09-07",
+    "home": "Granada",
+    "away": "Albacete",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882518",
+    "league": "liga_f",
+    "date": "2026-09-12T14:30Z",
+    "round": "Semana 2026-09-07",
+    "home": "Madrid CFF",
+    "away": "Sevilla",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564673",
     "league": "primera",
     "date": "2026-09-12T14:15:00Z",
@@ -1306,6 +3990,17 @@
     "away": "RCD Espanyol de Barcelona",
     "golesLocal": 0,
     "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883214",
+    "league": "segunda",
+    "date": "2026-09-12T14:15Z",
+    "round": "Semana 2026-09-07",
+    "home": "Cádiz",
+    "away": "Las Palmas",
+    "golesLocal": 0,
+    "golesVisitante": 1,
     "resultado": "A"
   },
   {
@@ -1320,6 +4015,28 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883173",
+    "league": "segunda",
+    "date": "2026-09-12T12:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "FC Andorra",
+    "away": "Real Sociedad II",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882523",
+    "league": "liga_f",
+    "date": "2026-09-12T10:00Z",
+    "round": "Semana 2026-09-07",
+    "home": "Athletic Club",
+    "away": "Espanyol",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564669",
     "league": "primera",
     "date": "2026-09-11T19:00:00Z",
@@ -1328,6 +4045,28 @@
     "away": "Valencia CF",
     "golesLocal": 1,
     "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882522",
+    "league": "liga_f",
+    "date": "2026-09-11T18:45Z",
+    "round": "Semana 2026-09-07",
+    "home": "Deportivo",
+    "away": "Real Madrid",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883215",
+    "league": "segunda",
+    "date": "2026-09-11T18:30Z",
+    "round": "Semana 2026-09-07",
+    "home": "Burgos",
+    "away": "Ceuta",
+    "golesLocal": 3,
+    "golesVisitante": 1,
     "resultado": "H"
   },
   {
@@ -1340,6 +4079,28 @@
     "golesLocal": 2,
     "golesVisitante": 3,
     "resultado": "A"
+  },
+  {
+    "id": "espn_401883216",
+    "league": "segunda",
+    "date": "2026-09-07T18:30Z",
+    "round": "Semana 2026-09-07",
+    "home": "CD Sabadell",
+    "away": "Córdoba",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882528",
+    "league": "liga_f",
+    "date": "2026-09-07T17:30Z",
+    "round": "Semana 2026-09-07",
+    "home": "Granada",
+    "away": "Real Sociedad",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
   },
   {
     "id": "fd_564665",
@@ -1361,6 +4122,28 @@
     "away": "Sevilla FC",
     "golesLocal": 1,
     "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883241",
+    "league": "segunda",
+    "date": "2026-09-06T19:00Z",
+    "round": "Semana 2026-08-31",
+    "home": "Almería",
+    "away": "Cádiz",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882527",
+    "league": "liga_f",
+    "date": "2026-09-06T18:30Z",
+    "round": "Semana 2026-08-31",
+    "home": "Real Madrid",
+    "away": "Eibar",
+    "golesLocal": 0,
+    "golesVisitante": 0,
     "resultado": "D"
   },
   {
@@ -1386,6 +4169,28 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401883240",
+    "league": "segunda",
+    "date": "2026-09-06T16:30Z",
+    "round": "Semana 2026-08-31",
+    "home": "Castellón",
+    "away": "Albacete",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882530",
+    "league": "liga_f",
+    "date": "2026-09-06T16:30Z",
+    "round": "Semana 2026-08-31",
+    "home": "Dux Logroño",
+    "away": "Athletic Club",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564659",
     "league": "primera",
     "date": "2026-09-06T14:15:00Z",
@@ -1397,6 +4202,50 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401883218",
+    "league": "segunda",
+    "date": "2026-09-06T14:15Z",
+    "round": "Semana 2026-08-31",
+    "home": "Real Oviedo",
+    "away": "Burgos",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883220",
+    "league": "segunda",
+    "date": "2026-09-06T12:00Z",
+    "round": "Semana 2026-08-31",
+    "home": "Eibar",
+    "away": "Granada",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882531",
+    "league": "liga_f",
+    "date": "2026-09-06T10:45Z",
+    "round": "Semana 2026-08-31",
+    "home": "Tenerife",
+    "away": "Deportivo",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882532",
+    "league": "liga_f",
+    "date": "2026-09-06T10:00Z",
+    "round": "Semana 2026-08-31",
+    "home": "Atlético Madrid",
+    "away": "Alavés",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564662",
     "league": "primera",
     "date": "2026-09-05T19:00:00Z",
@@ -1405,6 +4254,28 @@
     "away": "RC Deportivo La Coruña",
     "golesLocal": 2,
     "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883219",
+    "league": "segunda",
+    "date": "2026-09-05T19:00Z",
+    "round": "Semana 2026-08-31",
+    "home": "Eldense",
+    "away": "Mallorca",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882526",
+    "league": "liga_f",
+    "date": "2026-09-05T18:30Z",
+    "round": "Semana 2026-08-31",
+    "home": "Sevilla",
+    "away": "Barcelona",
+    "golesLocal": 0,
+    "golesVisitante": 4,
     "resultado": "A"
   },
   {
@@ -1419,6 +4290,28 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883315",
+    "league": "segunda",
+    "date": "2026-09-05T16:30Z",
+    "round": "Semana 2026-08-31",
+    "home": "Ceuta",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883174",
+    "league": "segunda",
+    "date": "2026-09-05T16:30Z",
+    "round": "Semana 2026-08-31",
+    "home": "Real Valladolid",
+    "away": "FC Andorra",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564663",
     "league": "primera",
     "date": "2026-09-05T14:15:00Z",
@@ -1430,6 +4323,50 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883175",
+    "league": "segunda",
+    "date": "2026-09-05T14:15Z",
+    "round": "Semana 2026-08-31",
+    "home": "Sporting Gijón",
+    "away": "Girona",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883217",
+    "league": "segunda",
+    "date": "2026-09-05T12:00Z",
+    "round": "Semana 2026-08-31",
+    "home": "Real Sociedad II",
+    "away": "Tenerife",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401882529",
+    "league": "liga_f",
+    "date": "2026-09-05T10:00Z",
+    "round": "Semana 2026-08-31",
+    "home": "Espanyol",
+    "away": "FC Badalona",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882525",
+    "league": "liga_f",
+    "date": "2026-09-05T10:00Z",
+    "round": "Semana 2026-08-31",
+    "home": "Valencia",
+    "away": "Madrid CFF",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564667",
     "league": "primera",
     "date": "2026-09-04T19:00:00Z",
@@ -1439,6 +4376,17 @@
     "golesLocal": 1,
     "golesVisitante": 0,
     "resultado": "H"
+  },
+  {
+    "id": "espn_401883176",
+    "league": "segunda",
+    "date": "2026-09-04T18:30Z",
+    "round": "Semana 2026-08-31",
+    "home": "Las Palmas",
+    "away": "Leganés",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
   },
   {
     "id": "fd_564682",
@@ -1463,6 +4411,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401883316",
+    "league": "segunda",
+    "date": "2026-08-31T19:30Z",
+    "round": "Semana 2026-08-31",
+    "home": "RC Celta Fortuna",
+    "away": "Castellón",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
     "id": "fd_564657",
     "league": "primera",
     "date": "2026-08-31T17:30:00Z",
@@ -1472,5 +4431,445 @@
     "golesLocal": 1,
     "golesVisitante": 0,
     "resultado": "H"
+  },
+  {
+    "id": "espn_401883247",
+    "league": "segunda",
+    "date": "2026-08-31T17:00Z",
+    "round": "Semana 2026-08-31",
+    "home": "Burgos",
+    "away": "Real Sociedad II",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883221",
+    "league": "segunda",
+    "date": "2026-08-30T19:30Z",
+    "round": "Semana 2026-08-24",
+    "home": "Córdoba",
+    "away": "Granada",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882534",
+    "league": "liga_f",
+    "date": "2026-08-30T19:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Real Madrid",
+    "away": "Atlético Madrid",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883222",
+    "league": "segunda",
+    "date": "2026-08-30T17:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Cádiz",
+    "away": "Real Valladolid",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883244",
+    "league": "segunda",
+    "date": "2026-08-30T17:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Mallorca",
+    "away": "Ceuta",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882536",
+    "league": "liga_f",
+    "date": "2026-08-30T17:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Barcelona",
+    "away": "Tenerife",
+    "golesLocal": 5,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883223",
+    "league": "segunda",
+    "date": "2026-08-30T15:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "FC Andorra",
+    "away": "Eibar",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882540",
+    "league": "liga_f",
+    "date": "2026-08-30T15:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Alavés",
+    "away": "Valencia",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882539",
+    "league": "liga_f",
+    "date": "2026-08-30T10:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Athletic Club",
+    "away": "FC Badalona",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883246",
+    "league": "segunda",
+    "date": "2026-08-29T19:30Z",
+    "round": "Semana 2026-08-24",
+    "home": "Girona",
+    "away": "Las Palmas",
+    "golesLocal": 5,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882535",
+    "league": "liga_f",
+    "date": "2026-08-29T19:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Madrid CFF",
+    "away": "Granada",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883248",
+    "league": "segunda",
+    "date": "2026-08-29T17:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Albacete",
+    "away": "Real Oviedo",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883245",
+    "league": "segunda",
+    "date": "2026-08-29T17:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Leganés",
+    "away": "Eldense",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883243",
+    "league": "segunda",
+    "date": "2026-08-29T15:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "CD Sabadell",
+    "away": "Almería",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882537",
+    "league": "liga_f",
+    "date": "2026-08-29T15:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Eibar",
+    "away": "Espanyol",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882538",
+    "league": "liga_f",
+    "date": "2026-08-29T10:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Deportivo",
+    "away": "Sevilla",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401882533",
+    "league": "liga_f",
+    "date": "2026-08-29T10:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Real Sociedad",
+    "away": "Dux Logroño",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883242",
+    "league": "segunda",
+    "date": "2026-08-28T19:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "Tenerife",
+    "away": "Sporting Gijón",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883252",
+    "league": "segunda",
+    "date": "2026-08-24T19:30Z",
+    "round": "Semana 2026-08-24",
+    "home": "Granada",
+    "away": "Mallorca",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883317",
+    "league": "segunda",
+    "date": "2026-08-24T17:00Z",
+    "round": "Semana 2026-08-24",
+    "home": "RC Celta Fortuna",
+    "away": "FC Andorra",
+    "golesLocal": 4,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883249",
+    "league": "segunda",
+    "date": "2026-08-23T19:30Z",
+    "round": "Semana 2026-08-17",
+    "home": "Tenerife",
+    "away": "Almería",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883255",
+    "league": "segunda",
+    "date": "2026-08-23T17:00Z",
+    "round": "Semana 2026-08-17",
+    "home": "Castellón",
+    "away": "CD Sabadell",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883250",
+    "league": "segunda",
+    "date": "2026-08-23T17:00Z",
+    "round": "Semana 2026-08-17",
+    "home": "Sporting Gijón",
+    "away": "Burgos",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883254",
+    "league": "segunda",
+    "date": "2026-08-23T15:00Z",
+    "round": "Semana 2026-08-17",
+    "home": "Eibar",
+    "away": "Real Valladolid",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883253",
+    "league": "segunda",
+    "date": "2026-08-22T19:30Z",
+    "round": "Semana 2026-08-17",
+    "home": "Eldense",
+    "away": "Cádiz",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883256",
+    "league": "segunda",
+    "date": "2026-08-22T17:00Z",
+    "round": "Semana 2026-08-17",
+    "home": "Albacete",
+    "away": "Real Sociedad II",
+    "golesLocal": 1,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883225",
+    "league": "segunda",
+    "date": "2026-08-22T17:00Z",
+    "round": "Semana 2026-08-17",
+    "home": "Ceuta",
+    "away": "Las Palmas",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883251",
+    "league": "segunda",
+    "date": "2026-08-22T15:00Z",
+    "round": "Semana 2026-08-17",
+    "home": "Real Oviedo",
+    "away": "Leganés",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883224",
+    "league": "segunda",
+    "date": "2026-08-21T19:00Z",
+    "round": "Semana 2026-08-17",
+    "home": "Córdoba",
+    "away": "Girona",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883231",
+    "league": "segunda",
+    "date": "2026-08-17T19:30Z",
+    "round": "Semana 2026-08-17",
+    "home": "Almería",
+    "away": "Eldense",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883257",
+    "league": "segunda",
+    "date": "2026-08-17T17:00Z",
+    "round": "Semana 2026-08-17",
+    "home": "Sporting Gijón",
+    "away": "CD Sabadell",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883228",
+    "league": "segunda",
+    "date": "2026-08-16T19:30Z",
+    "round": "Semana 2026-08-10",
+    "home": "Las Palmas",
+    "away": "Albacete",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883230",
+    "league": "segunda",
+    "date": "2026-08-16T17:00Z",
+    "round": "Semana 2026-08-10",
+    "home": "Burgos",
+    "away": "Córdoba",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883259",
+    "league": "segunda",
+    "date": "2026-08-16T17:00Z",
+    "round": "Semana 2026-08-10",
+    "home": "Girona",
+    "away": "Leganés",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883229",
+    "league": "segunda",
+    "date": "2026-08-16T15:00Z",
+    "round": "Semana 2026-08-10",
+    "home": "Eibar",
+    "away": "Tenerife",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883258",
+    "league": "segunda",
+    "date": "2026-08-15T19:30Z",
+    "round": "Semana 2026-08-10",
+    "home": "Mallorca",
+    "away": "Real Valladolid",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883318",
+    "league": "segunda",
+    "date": "2026-08-15T17:00Z",
+    "round": "Semana 2026-08-10",
+    "home": "Cádiz",
+    "away": "RC Celta Fortuna",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883227",
+    "league": "segunda",
+    "date": "2026-08-15T17:00Z",
+    "round": "Semana 2026-08-10",
+    "home": "Real Oviedo",
+    "away": "Granada",
+    "golesLocal": 0,
+    "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401883260",
+    "league": "segunda",
+    "date": "2026-08-15T15:00Z",
+    "round": "Semana 2026-08-10",
+    "home": "FC Andorra",
+    "away": "Ceuta",
+    "golesLocal": 5,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883226",
+    "league": "segunda",
+    "date": "2026-08-14T18:30Z",
+    "round": "Semana 2026-08-10",
+    "home": "Real Sociedad II",
+    "away": "Castellón",
+    "golesLocal": 0,
+    "golesVisitante": 1,
+    "resultado": "A"
   }
 ]
