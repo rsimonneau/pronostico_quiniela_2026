@@ -13,6 +13,7 @@ assert.strictEqual(P.statusFromFantasy('injured').status, 'baja');
 assert.strictEqual(P.statusFromFantasy('sanctioned').motivo, 'Sancionado');
 assert.strictEqual(P.statusFromFantasy('doubtful').status, 'duda');
 assert.strictEqual(P.statusFromFantasy('ok').status, 'ok');
+assert.strictEqual(P.statusFromFantasy('out_of_league').status, 'ok');
 
 assert.ok(P.samePlayer('Mbappé', 'Kylian Mbappé'));
 assert.ok(P.samePlayer('Lamine Yamal', 'Lamine Yamal Nasraoui'.split(' ').slice(0, 2).join(' ')));

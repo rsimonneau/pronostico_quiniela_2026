@@ -84,7 +84,7 @@ function statusFromFantasy(s) {
   if (s === 'injured') return { status: 'baja', motivo: 'Lesionado' };
   if (s === 'sanctioned' || s === 'suspended') return { status: 'baja', motivo: 'Sancionado' };
   if (s === 'doubtful') return { status: 'duda', motivo: 'Duda' };
-  if (s === 'out_of_league') return { status: 'baja', motivo: 'Fuera de la liga' };
+  // out_of_league = filial / cedido / sin ficha: no cuenta como baja (no juega igualmente)
   return { status: 'ok', motivo: null };
 }
 
@@ -164,13 +164,15 @@ async function fetchFantasy() {
   ]);
   const unwrap = x => Array.isArray(x) ? x : (x && (x.data || x.elements || x.items || x.teams)) || [];
   const teams = {};
-  unwrap(teamsRaw).forEach(t => { teams[String(t.id)] = t.name || t.shortName || t.slug; });
+  unwrap(teamsRaw).forEach(t => { teams[String(t.id)] = [t.name, t.shortName, t.slug && String(t.slug).replace(/-/g, ' ')].filter(Boolean); });
   return unwrap(players)
     .filter(p => Number(p.positionId) !== 5) // 5 = entrenador
     .map(p => ({
       name: p.nickname || p.name,
       pos: POS_FANTASY[Number(p.positionId)] || 'MED',
-      team: teams[String(p.teamId)] || (p.team && p.team.name) || null,
+      team: (teams[String(p.teamId)] || [p.team && p.team.name].filter(Boolean))[0] || null,
+      teamNames: teams[String(p.teamId)] || [p.team && p.team.name].filter(Boolean),
+      teamId: String(p.teamId),
       fantasyStatus: p.playerStatus || 'ok',
       fantasyPts: Number(p.points) || 0,
       fantasyAvg: p.averagePoints != null ? Number(p.averagePoints) : null,
@@ -224,13 +226,27 @@ async function buildPlantillas({ previous, teamGamesOf, nameScore, log = console
 
       if (league === 'primera' && fantasy.length) {
         // Jugadores fantasy de este equipo
-        const fx = fantasy.filter(f => f.team && nameScore(f.team, t.team) >= 0.6);
+        let fx = fantasy.filter(f => f.teamNames.some(n => nameScore(n, t.team) >= 0.6));
+        if (!fx.length) {
+          // Nombre de club distinto en cada fuente: elegir el equipo fantasy
+          // con más jugadores en común con la plantilla de ESPN.
+          const byTeam = {};
+          fantasy.forEach(f => (byTeam[f.teamId] = byTeam[f.teamId] || []).push(f));
+          let best = null, bestN = 0;
+          Object.values(byTeam).forEach(arr => {
+            const n = arr.filter(f => players.some(p => samePlayer(f.name, p.name))).length;
+            if (n > bestN) { bestN = n; best = arr; }
+          });
+          if (best && bestN >= 5) fx = best;
+          else avisos.push(`Sin datos de LaLiga Fantasy para ${t.team}.`);
+        }
         players.forEach(p => {
           const f = fx.find(x => samePlayer(x.name, p.name));
           if (f) Object.assign(p, { fantasyStatus: f.fantasyStatus, fantasyPts: f.fantasyPts, fantasyAvg: f.fantasyAvg, valor: f.valor, alias: f.name });
         });
         // Jugadores que ESPN no tiene (altas recientes)
         fx.filter(f => !players.some(p => samePlayer(f.name, p.name)))
+          .filter(f => f.fantasyStatus !== 'out_of_league')
           .forEach(f => players.push({ name: f.name, pos: f.pos, apps: 0, starts: 0, goals: 0, assists: 0, yc: 0, rc: 0, ...f }));
       }
 
@@ -243,7 +259,7 @@ async function buildPlantillas({ previous, teamGamesOf, nameScore, log = console
         if (sancion) p.sancion = sancion;
         if (sancion && st.status === 'ok') st = { status: 'baja', motivo: sancion.motivo };
         p.status = st.status; p.motivo = st.motivo;
-        delete p.espnInjury; delete p.team;
+        delete p.espnInjury; delete p.team; delete p.teamNames; delete p.teamId;
       });
       equipos.push({ league, team: t.team, partidos: games, players: finishTeam(players, games, league) });
     });
