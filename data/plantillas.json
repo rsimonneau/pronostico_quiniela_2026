@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:55:43.238Z",
+  "actualizado": "2026-12-17T21:11:17.720Z",
   "avisos": [],
   "equipos": [
     {
@@ -10717,13 +10717,13 @@
           "assists": 0,
           "yc": 0,
           "rc": 0,
-          "fantasyStatus": "ok",
+          "fantasyStatus": "injured",
           "fantasyPts": 0,
           "fantasyAvg": 0,
           "valor": 744246,
           "alias": "Asencio",
-          "status": "ok",
-          "motivo": null,
+          "status": "baja",
+          "motivo": "Lesionado",
           "titular": 0,
           "rendimiento": 0,
           "importancia": 0
@@ -24565,6 +24565,21 @@
           "importancia": 0.26
         },
         {
+          "name": "Victor Moreno",
+          "pos": "DEF",
+          "apps": 10,
+          "starts": 7,
+          "goals": 0,
+          "assists": 0,
+          "yc": 1,
+          "rc": 0,
+          "status": "ok",
+          "motivo": null,
+          "titular": 0.39,
+          "rendimiento": 0,
+          "importancia": 0.23
+        },
+        {
           "name": "Roko Jureskin",
           "pos": "DEF",
           "apps": 5,
@@ -24668,21 +24683,6 @@
           "titular": 0.5,
           "rendimiento": 0.08,
           "importancia": 0.35
-        },
-        {
-          "name": "Víctor Moreno",
-          "pos": "MED",
-          "apps": 10,
-          "starts": 7,
-          "goals": 0,
-          "assists": 0,
-          "yc": 1,
-          "rc": 0,
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.39,
-          "rendimiento": 0,
-          "importancia": 0.23
         },
         {
           "name": "Anes Krdzalic",
@@ -28880,21 +28880,6 @@
           "importancia": 0.34
         },
         {
-          "name": "Blanca Muñoz",
-          "pos": "DEF",
-          "apps": 10,
-          "starts": 8,
-          "goals": 0,
-          "assists": 0,
-          "yc": 4,
-          "rc": 0,
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.57,
-          "rendimiento": 0,
-          "importancia": 0.34
-        },
-        {
           "name": "Gabriela Rocío Álvarez Huerta",
           "pos": "DEF",
           "apps": 5,
@@ -28998,6 +28983,21 @@
           "titular": 0.79,
           "rendimiento": 0,
           "importancia": 0.47
+        },
+        {
+          "name": "Blanca Muñoz",
+          "pos": "MED",
+          "apps": 10,
+          "starts": 8,
+          "goals": 0,
+          "assists": 0,
+          "yc": 4,
+          "rc": 0,
+          "status": "ok",
+          "motivo": null,
+          "titular": 0.57,
+          "rendimiento": 0,
+          "importancia": 0.34
         },
         {
           "name": "Vera Molina",
