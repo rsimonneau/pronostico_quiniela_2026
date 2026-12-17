@@ -1,7 +1,7 @@
 [
   {
     "fuente": "https://www.laranadetrespatas.com/quiniela-inteligente",
-    "actualizado": "2026-12-16T23:26:15.267Z",
+    "actualizado": "2026-12-17T12:55:44.413Z",
     "jornada": 31,
     "fechaSorteo": "2026-12-17",
     "partidos": [
@@ -10,11 +10,15 @@
         "local": "SEVILLA",
         "visitante": "RACING SANTANDER",
         "casas": {
-          "1": 0.62,
+          "1": 0.63,
           "2": 0.17,
-          "X": 0.21
+          "X": 0.2
         },
-        "lae": null,
+        "lae": {
+          "1": 0.65,
+          "2": 0.13,
+          "X": 0.22
+        },
         "league": "primera",
         "fixtureId": "fd_564797",
         "home": "Sevilla FC",
@@ -27,10 +31,14 @@
         "visitante": "ESPANYOL",
         "casas": {
           "1": 0.44,
-          "2": 0.28,
-          "X": 0.28
+          "2": 0.27,
+          "X": 0.29
         },
-        "lae": null,
+        "lae": {
+          "1": 0.51,
+          "2": 0.16,
+          "X": 0.33
+        },
         "league": "primera",
         "fixtureId": "fd_564791",
         "home": "Valencia CF",
@@ -46,7 +54,11 @@
           "2": 0.41,
           "X": 0.27
         },
-        "lae": null,
+        "lae": {
+          "1": 0.22,
+          "2": 0.47,
+          "X": 0.31
+        },
         "league": "primera",
         "fixtureId": "fd_564792",
         "home": "CA Osasuna",
@@ -58,11 +70,15 @@
         "local": "BARCELONA",
         "visitante": "REAL SOCIEDAD",
         "casas": {
-          "1": 0.84,
+          "1": 0.85,
           "2": 0.06,
-          "X": 0.1
+          "X": 0.09
         },
-        "lae": null,
+        "lae": {
+          "1": 0.85,
+          "2": 0.06,
+          "X": 0.09
+        },
         "league": "primera",
         "fixtureId": "fd_564793",
         "home": "FC Barcelona",
@@ -78,7 +94,11 @@
           "2": 0.18,
           "X": 0.23
         },
-        "lae": null,
+        "lae": {
+          "1": 0.71,
+          "2": 0.13,
+          "X": 0.16
+        },
         "league": "primera",
         "fixtureId": "fd_564795",
         "home": "Rayo Vallecano de Madrid",
@@ -90,11 +110,15 @@
         "local": "CELTA",
         "visitante": "AT. MADRID",
         "casas": {
-          "1": 0.24,
-          "2": 0.49,
+          "1": 0.23,
+          "2": 0.5,
           "X": 0.27
         },
-        "lae": null,
+        "lae": {
+          "1": 0.13,
+          "2": 0.66,
+          "X": 0.21
+        },
         "league": "primera",
         "fixtureId": "fd_564794",
         "home": "RC Celta de Vigo",
@@ -110,7 +134,11 @@
           "2": 0.21,
           "X": 0.26
         },
-        "lae": null,
+        "lae": {
+          "1": 0.65,
+          "2": 0.11,
+          "X": 0.24
+        },
         "league": "primera",
         "fixtureId": "fd_564790",
         "home": "Deportivo Alavés",
@@ -122,11 +150,15 @@
         "local": "DEPORTIVO",
         "visitante": "REAL MADRID",
         "casas": {
-          "1": 0.11,
-          "2": 0.73,
-          "X": 0.16
+          "1": 0.09,
+          "2": 0.76,
+          "X": 0.15
         },
-        "lae": null,
+        "lae": {
+          "1": 0.08,
+          "2": 0.82,
+          "X": 0.1
+        },
         "league": "primera",
         "fixtureId": "fd_564796",
         "home": "RC Deportivo La Coruña",
@@ -142,7 +174,11 @@
           "2": 0.38,
           "X": 0.29
         },
-        "lae": null,
+        "lae": {
+          "1": 0.34,
+          "2": 0.31,
+          "X": 0.35
+        },
         "league": "segunda",
         "fixtureId": "espn_401883084",
         "home": "Burgos",
@@ -155,10 +191,14 @@
         "visitante": "GRANADA",
         "casas": {
           "1": 0.66,
-          "2": 0.13,
+          "2": 0.14,
+          "X": 0.2
+        },
+        "lae": {
+          "1": 0.67,
+          "2": 0.12,
           "X": 0.21
         },
-        "lae": null,
         "league": "segunda",
         "fixtureId": "espn_401882286",
         "home": "Castellón",
@@ -170,11 +210,15 @@
         "local": "CEUTA",
         "visitante": "EIBAR",
         "casas": {
-          "1": 0.29,
-          "2": 0.44,
+          "1": 0.28,
+          "2": 0.45,
           "X": 0.27
         },
-        "lae": null,
+        "lae": {
+          "1": 0.16,
+          "2": 0.61,
+          "X": 0.23
+        },
         "league": "segunda",
         "fixtureId": "espn_401883083",
         "home": "Ceuta",
@@ -190,7 +234,11 @@
           "2": 0.24,
           "X": 0.28
         },
-        "lae": null,
+        "lae": {
+          "1": 0.31,
+          "2": 0.34,
+          "X": 0.35
+        },
         "league": "segunda",
         "fixtureId": "espn_401883082",
         "home": "CD Sabadell",
@@ -206,7 +254,11 @@
           "2": 0.24,
           "X": 0.29
         },
-        "lae": null,
+        "lae": {
+          "1": 0.6,
+          "2": 0.13,
+          "X": 0.27
+        },
         "league": "segunda",
         "fixtureId": "espn_401883081",
         "home": "Sporting Gijón",
@@ -218,11 +270,15 @@
         "local": "TENERIFE",
         "visitante": "R. OVIEDO",
         "casas": {
-          "1": 0.44,
-          "2": 0.26,
+          "1": 0.43,
+          "2": 0.27,
           "X": 0.3
         },
-        "lae": null,
+        "lae": {
+          "1": 0.42,
+          "2": 0.24,
+          "X": 0.34
+        },
         "league": "segunda",
         "fixtureId": "espn_401883080",
         "home": "Tenerife",
@@ -238,8 +294,8 @@
         "lae": null,
         "casasGoles": {
           "local": {
-            "0": 0.23,
-            "1": 0.33,
+            "0": 0.22,
+            "1": 0.34,
             "2": 0.25,
             "M": 0.19
           },
@@ -250,7 +306,20 @@
             "M": 0.1
           }
         },
-        "laeGoles": null,
+        "laeGoles": {
+          "local": {
+            "0": 0.06,
+            "1": 0.47,
+            "2": 0.4,
+            "M": 0.07
+          },
+          "visitante": {
+            "0": 0.09,
+            "1": 0.42,
+            "2": 0.36,
+            "M": 0.13
+          }
+        },
         "league": "primera",
         "fixtureId": "fd_564788",
         "home": "Athletic Club",
