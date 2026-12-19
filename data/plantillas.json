@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T11:57:02.667Z",
+  "actualizado": "2026-12-19T20:15:04.685Z",
   "avisos": [],
   "equipos": [
     {
@@ -1927,7 +1927,7 @@
     {
       "league": "primera",
       "team": "Barcelona",
-      "partidos": 17,
+      "partidos": 18,
       "players": [
         {
           "name": "Joan García",
@@ -1945,9 +1945,9 @@
           "alias": "Joan García",
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 7.56,
-          "importancia": 0.94
+          "importancia": 0.89
         },
         {
           "name": "Dominik Livakovic",
@@ -2045,9 +2045,9 @@
           "alias": "Gerard Martín",
           "status": "ok",
           "motivo": null,
-          "titular": 0.76,
+          "titular": 0.72,
           "rendimiento": 5.29,
-          "importancia": 0.72
+          "importancia": 0.68
         },
         {
           "name": "Pau Cubarsí",
@@ -2065,9 +2065,9 @@
           "alias": "Cubarsí",
           "status": "ok",
           "motivo": null,
-          "titular": 0.76,
+          "titular": 0.72,
           "rendimiento": 4.29,
-          "importancia": 0.67
+          "importancia": 0.63
         },
         {
           "name": "Eric García",
@@ -2085,9 +2085,9 @@
           "alias": "Eric",
           "status": "ok",
           "motivo": null,
-          "titular": 0.71,
+          "titular": 0.67,
           "rendimiento": 5.07,
-          "importancia": 0.66
+          "importancia": 0.62
         },
         {
           "name": "Xavi Espart",
@@ -2105,9 +2105,9 @@
           "alias": "Xavi Espart",
           "status": "ok",
           "motivo": null,
-          "titular": 0.47,
+          "titular": 0.44,
           "rendimiento": 6.2,
-          "importancia": 0.47
+          "importancia": 0.44
         },
         {
           "name": "João Cancelo",
@@ -2125,9 +2125,9 @@
           "alias": "Cancelo",
           "status": "ok",
           "motivo": null,
-          "titular": 0.47,
+          "titular": 0.44,
           "rendimiento": 3.53,
-          "importancia": 0.39
+          "importancia": 0.36
         },
         {
           "name": "Jules Koundé",
@@ -2145,9 +2145,9 @@
           "alias": "Kounde",
           "status": "ok",
           "motivo": null,
-          "titular": 0.35,
+          "titular": 0.33,
           "rendimiento": 4.36,
-          "importancia": 0.31
+          "importancia": 0.29
         },
         {
           "name": "Andreas Christensen",
@@ -2165,9 +2165,9 @@
           "alias": "Christensen",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.24,
+          "titular": 0.22,
           "rendimiento": 3.1,
-          "importancia": 0.19
+          "importancia": 0.18
         },
         {
           "name": "Álex Campos",
@@ -2265,9 +2265,9 @@
           "alias": "Fermín",
           "status": "ok",
           "motivo": null,
-          "titular": 0.71,
+          "titular": 0.67,
           "rendimiento": 9.33,
-          "importancia": 0.71
+          "importancia": 0.67
         },
         {
           "name": "Pedri",
@@ -2285,9 +2285,9 @@
           "alias": "Pedri",
           "status": "ok",
           "motivo": null,
-          "titular": 0.76,
+          "titular": 0.72,
           "rendimiento": 6.19,
-          "importancia": 0.66
+          "importancia": 0.62
         },
         {
           "name": "Rodri",
@@ -2305,9 +2305,9 @@
           "alias": "Rodri",
           "status": "ok",
           "motivo": null,
-          "titular": 0.65,
+          "titular": 0.61,
           "rendimiento": 6.07,
-          "importancia": 0.56
+          "importancia": 0.52
         },
         {
           "name": "Dani Olmo",
@@ -2325,9 +2325,9 @@
           "alias": "Olmo",
           "status": "ok",
           "motivo": null,
-          "titular": 0.35,
+          "titular": 0.33,
           "rendimiento": 6.14,
-          "importancia": 0.3
+          "importancia": 0.28
         },
         {
           "name": "Marc Bernal",
@@ -2345,9 +2345,9 @@
           "alias": "Marc Bernal",
           "status": "ok",
           "motivo": null,
-          "titular": 0.29,
+          "titular": 0.28,
           "rendimiento": 3.07,
-          "importancia": 0.21
+          "importancia": 0.2
         },
         {
           "name": "Frenkie de Jong",
@@ -2365,9 +2365,9 @@
           "alias": "F. De Jong",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.18,
+          "titular": 0.17,
           "rendimiento": 3,
-          "importancia": 0.13
+          "importancia": 0.12
         },
         {
           "name": "Gavi",
@@ -2385,7 +2385,7 @@
           "alias": "Gavi",
           "status": "ok",
           "motivo": null,
-          "titular": 0.18,
+          "titular": 0.17,
           "rendimiento": 2.2,
           "importancia": 0.12
         },
@@ -2405,7 +2405,7 @@
           "alias": "Brian Fariñas",
           "status": "ok",
           "motivo": null,
-          "titular": 0.12,
+          "titular": 0.11,
           "rendimiento": 0.58,
           "importancia": 0.07
         },
@@ -2465,9 +2465,9 @@
           "alias": "Lamine Yamal",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.88,
+          "titular": 0.83,
           "rendimiento": 13.33,
-          "importancia": 0.88
+          "importancia": 0.83
         },
         {
           "name": "Raphinha",
@@ -2485,9 +2485,9 @@
           "alias": "Raphinha",
           "status": "ok",
           "motivo": null,
-          "titular": 0.82,
+          "titular": 0.78,
           "rendimiento": 13.38,
-          "importancia": 0.82
+          "importancia": 0.78
         },
         {
           "name": "Anthony Gordon",
@@ -2505,9 +2505,9 @@
           "alias": "Gordon",
           "status": "ok",
           "motivo": null,
-          "titular": 0.71,
+          "titular": 0.67,
           "rendimiento": 5.88,
-          "importancia": 0.55
+          "importancia": 0.52
         },
         {
           "name": "Karim Adeyemi",
@@ -2525,9 +2525,9 @@
           "alias": "Adeyemi",
           "status": "ok",
           "motivo": null,
-          "titular": 0.41,
+          "titular": 0.39,
           "rendimiento": 5.71,
-          "importancia": 0.32
+          "importancia": 0.3
         },
         {
           "name": "Gabriel Jesus",
@@ -2545,9 +2545,9 @@
           "alias": "Gabriel Jesus",
           "status": "ok",
           "motivo": null,
-          "titular": 0.18,
+          "titular": 0.17,
           "rendimiento": 4.14,
-          "importancia": 0.13
+          "importancia": 0.12
         },
         {
           "name": "Roony Bardghji",
@@ -3214,13 +3214,13 @@
           "assists": 0,
           "yc": 0,
           "rc": 0,
-          "fantasyStatus": "ok",
+          "fantasyStatus": "injured",
           "fantasyPts": 7,
           "fantasyAvg": 1,
           "valor": 1692899,
           "alias": "B. Iglesias",
-          "status": "ok",
-          "motivo": null,
+          "status": "baja",
+          "motivo": "Lesionado",
           "titular": 0,
           "rendimiento": 1,
           "importancia": 0
@@ -4702,7 +4702,7 @@
     {
       "league": "primera",
       "team": "Espanyol",
-      "partidos": 16,
+      "partidos": 17,
       "players": [
         {
           "name": "Ángel Fortuño",
@@ -4714,15 +4714,15 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 87,
-          "fantasyAvg": 5.4375,
+          "fantasyPts": 100,
+          "fantasyAvg": 5.882352941176471,
           "valor": 8091436,
           "alias": "A. Fortuño",
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
-          "rendimiento": 5.44,
-          "importancia": 0.56
+          "titular": 0.53,
+          "rendimiento": 5.88,
+          "importancia": 0.53
         },
         {
           "name": "Marko Dmitrovic",
@@ -4735,14 +4735,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 48,
-          "fantasyAvg": 3,
+          "fantasyAvg": 2.823529411764706,
           "valor": 6974642,
           "alias": "Dmitrovic",
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 3,
-          "importancia": 0.36
+          "titular": 0.41,
+          "rendimiento": 2.82,
+          "importancia": 0.32
         },
         {
           "name": "Llorenç Serred",
@@ -4774,15 +4774,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 73,
-          "fantasyAvg": 5.615384615384615,
+          "fantasyPts": 75,
+          "fantasyAvg": 5.357142857142857,
           "valor": 28855155,
           "alias": "Cabrera",
           "status": "ok",
           "motivo": null,
-          "titular": 0.69,
-          "rendimiento": 5.62,
-          "importancia": 0.69
+          "titular": 0.65,
+          "rendimiento": 5.36,
+          "importancia": 0.64
         },
         {
           "name": "Roger Hinojo",
@@ -4794,15 +4794,15 @@
           "yc": 5,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 38,
-          "fantasyAvg": 2.923076923076923,
+          "fantasyPts": 46,
+          "fantasyAvg": 3.2857142857142856,
           "valor": 1002840,
           "alias": "Hinojo",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 2.92,
-          "importancia": 0.61
+          "titular": 0.71,
+          "rendimiento": 3.29,
+          "importancia": 0.6
         },
         {
           "name": "Omar El Hilali",
@@ -4815,9 +4815,9 @@
           "rc": 2,
           "status": "ok",
           "motivo": null,
-          "titular": 0.88,
+          "titular": 0.82,
           "rendimiento": 0,
-          "importancia": 0.53
+          "importancia": 0.49
         },
         {
           "name": "Clemens Riedel",
@@ -4829,15 +4829,15 @@
           "yc": 5,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 59,
-          "fantasyAvg": 4.214285714285714,
+          "fantasyPts": 66,
+          "fantasyAvg": 4.4,
           "valor": 3428653,
           "alias": "Riedel",
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
-          "rendimiento": 4.21,
-          "importancia": 0.5
+          "titular": 0.53,
+          "rendimiento": 4.4,
+          "importancia": 0.49
         },
         {
           "name": "Quilindschy Hartman",
@@ -4849,15 +4849,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 34,
-          "fantasyAvg": 2.125,
+          "fantasyPts": 44,
+          "fantasyAvg": 2.588235294117647,
           "valor": 1311829,
           "alias": "Q. Hartman",
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 2.13,
-          "importancia": 0.33
+          "titular": 0.41,
+          "rendimiento": 2.59,
+          "importancia": 0.32
         },
         {
           "name": "Vanja Drkusic",
@@ -4869,15 +4869,15 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 42,
-          "fantasyAvg": 2.8,
+          "fantasyPts": 48,
+          "fantasyAvg": 3,
           "valor": 885671,
           "alias": "Vanja Drkusic",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 2.8,
-          "importancia": 0.3
+          "titular": 0.35,
+          "rendimiento": 3,
+          "importancia": 0.29
         },
         {
           "name": "Unai Núñez",
@@ -4890,14 +4890,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 27,
-          "fantasyAvg": 1.6875,
+          "fantasyAvg": 1.588235294117647,
           "valor": 1453542,
           "alias": "Nuñez",
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
-          "rendimiento": 1.69,
-          "importancia": 0.22
+          "titular": 0.29,
+          "rendimiento": 1.59,
+          "importancia": 0.21
         },
         {
           "name": "José Ángel López",
@@ -4964,13 +4964,13 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 74,
-          "fantasyAvg": 5.285714285714286,
+          "fantasyPts": 82,
+          "fantasyAvg": 5.466666666666667,
           "valor": 28546015,
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 5.29,
+          "rendimiento": 5.47,
           "importancia": 0
         },
         {
@@ -5001,16 +5001,16 @@
           "assists": 0,
           "yc": 4,
           "rc": 0,
-          "fantasyStatus": "ok",
-          "fantasyPts": 84,
-          "fantasyAvg": 5.6,
+          "fantasyStatus": "doubtful",
+          "fantasyPts": 94,
+          "fantasyAvg": 5.875,
           "valor": 44632194,
           "alias": "Edu Expósito",
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.81,
-          "rendimiento": 5.6,
-          "importancia": 0.81
+          "status": "duda",
+          "motivo": "Duda",
+          "titular": 0.76,
+          "rendimiento": 5.88,
+          "importancia": 0.76
         },
         {
           "name": "Javi Hernandez",
@@ -5022,15 +5022,15 @@
           "yc": 3,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 80,
-          "fantasyAvg": 5.333333333333333,
+          "fantasyPts": 88,
+          "fantasyAvg": 5.5,
           "valor": 25535178,
           "alias": "Javi Hernández",
           "status": "ok",
           "motivo": null,
-          "titular": 0.81,
-          "rendimiento": 5.33,
-          "importancia": 0.79
+          "titular": 0.76,
+          "rendimiento": 5.5,
+          "importancia": 0.74
         },
         {
           "name": "Cala",
@@ -5048,9 +5048,9 @@
           "alias": "Cala",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.44,
+          "titular": 0.41,
           "rendimiento": 2.45,
-          "importancia": 0.34
+          "importancia": 0.31
         },
         {
           "name": "Pol Lozano",
@@ -5062,15 +5062,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 34,
-          "fantasyAvg": 2.125,
+          "fantasyPts": 41,
+          "fantasyAvg": 2.411764705882353,
           "valor": 819573,
           "alias": "Pol Lozano",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 2.13,
-          "importancia": 0.29
+          "titular": 0.35,
+          "rendimiento": 2.41,
+          "importancia": 0.27
         },
         {
           "name": "Urko Gonzalez",
@@ -5082,15 +5082,15 @@
           "yc": 3,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 18,
-          "fantasyAvg": 1.6363636363636365,
+          "fantasyPts": 19,
+          "fantasyAvg": 1.5833333333333333,
           "valor": 868049,
           "alias": "Urko",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 1.64,
-          "importancia": 0.27
+          "titular": 0.35,
+          "rendimiento": 1.58,
+          "importancia": 0.25
         },
         {
           "name": "Rafael Bauza",
@@ -5103,14 +5103,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 18,
-          "fantasyAvg": 1.2,
+          "fantasyAvg": 1.125,
           "valor": 703958,
           "alias": "Bauza",
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
-          "rendimiento": 1.2,
-          "importancia": 0.17
+          "titular": 0.24,
+          "rendimiento": 1.13,
+          "importancia": 0.16
         },
         {
           "name": "Pere Milla",
@@ -5122,15 +5122,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 27,
-          "fantasyAvg": 1.6875,
+          "fantasyPts": 29,
+          "fantasyAvg": 1.7058823529411764,
           "valor": 843787,
           "alias": "Pere Milla",
           "status": "ok",
           "motivo": null,
-          "titular": 0.19,
-          "rendimiento": 1.69,
-          "importancia": 0.14
+          "titular": 0.18,
+          "rendimiento": 1.71,
+          "importancia": 0.13
         },
         {
           "name": "Gabriel Moscardo",
@@ -5148,9 +5148,9 @@
           "alias": "Moscardo",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.19,
+          "titular": 0.18,
           "rendimiento": 0.87,
-          "importancia": 0.13
+          "importancia": 0.12
         },
         {
           "name": "Jan Peries",
@@ -5181,15 +5181,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 94,
-          "fantasyAvg": 5.875,
+          "fantasyPts": 105,
+          "fantasyAvg": 6.176470588235294,
           "valor": 56275956,
           "alias": "Roberto",
           "status": "ok",
           "motivo": null,
-          "titular": 1,
-          "rendimiento": 5.88,
-          "importancia": 1
+          "titular": 0.94,
+          "rendimiento": 6.18,
+          "importancia": 0.94
         },
         {
           "name": "Tyrhys Dolan",
@@ -5202,14 +5202,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 54,
-          "fantasyAvg": 3.375,
+          "fantasyAvg": 3.176470588235294,
           "valor": 4769822,
           "alias": "Dolan",
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
-          "rendimiento": 3.38,
-          "importancia": 0.41
+          "titular": 0.47,
+          "rendimiento": 3.18,
+          "importancia": 0.38
         },
         {
           "name": "Bryan Zaragoza",
@@ -5221,15 +5221,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 50,
-          "fantasyAvg": 3.8461538461538463,
+          "fantasyPts": 64,
+          "fantasyAvg": 4.571428571428571,
           "valor": 7325242,
           "alias": "Bryan",
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 3.85,
-          "importancia": 0.38
+          "titular": 0.41,
+          "rendimiento": 4.57,
+          "importancia": 0.37
         },
         {
           "name": "Alejandro Santiago",
@@ -5241,15 +5241,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 25,
-          "fantasyAvg": 5,
+          "fantasyPts": 27,
+          "fantasyAvg": 4.5,
           "valor": 1398983,
           "alias": "A. Santiago",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 5,
-          "importancia": 0.36
+          "titular": 0.35,
+          "rendimiento": 4.5,
+          "importancia": 0.31
         },
         {
           "name": "Marcos Fernández",
@@ -5262,14 +5262,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 36,
-          "fantasyAvg": 2.25,
+          "fantasyAvg": 2.1176470588235294,
           "valor": 786343,
           "alias": "Marcos",
           "status": "ok",
           "motivo": null,
-          "titular": 0.13,
-          "rendimiento": 2.25,
-          "importancia": 0.1
+          "titular": 0.12,
+          "rendimiento": 2.12,
+          "importancia": 0.09
         },
         {
           "name": "Javier Puado",
@@ -5282,13 +5282,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 7,
-          "fantasyAvg": 0.7777777777777778,
+          "fantasyAvg": 0.7,
           "valor": 1047348,
           "alias": "Puado",
           "status": "ok",
           "motivo": null,
           "titular": 0.06,
-          "rendimiento": 0.78,
+          "rendimiento": 0.7,
           "importancia": 0.04
         },
         {
@@ -5317,13 +5317,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 10,
-          "fantasyAvg": 1.1111111111111112,
+          "fantasyAvg": 1,
           "valor": 705592,
           "alias": "Jofre",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 1.11,
+          "rendimiento": 1,
           "importancia": 0
         },
         {
@@ -6785,13 +6785,13 @@
           "assists": 0,
           "yc": 2,
           "rc": 0,
-          "fantasyStatus": "doubtful",
+          "fantasyStatus": "ok",
           "fantasyPts": 65,
           "fantasyAvg": 4.0625,
           "valor": 5002519,
           "alias": "I. Romero",
-          "status": "duda",
-          "motivo": "Duda",
+          "status": "ok",
+          "motivo": null,
           "titular": 0.88,
           "rendimiento": 4.06,
           "importancia": 0.88
@@ -7082,13 +7082,13 @@
           "assists": 0,
           "yc": 1,
           "rc": 0,
-          "fantasyStatus": "doubtful",
+          "fantasyStatus": "injured",
           "fantasyPts": 25,
           "fantasyAvg": 1.7857142857142858,
           "valor": 718316,
           "alias": "Salinas",
-          "status": "duda",
-          "motivo": "Duda",
+          "status": "baja",
+          "motivo": "Lesionado",
           "titular": 0.44,
           "rendimiento": 1.79,
           "importancia": 0.35
@@ -7648,7 +7648,7 @@
     {
       "league": "primera",
       "team": "Osasuna",
-      "partidos": 16,
+      "partidos": 17,
       "players": [
         {
           "name": "Sergio Herrera",
@@ -7660,15 +7660,15 @@
           "yc": 3,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 53,
-          "fantasyAvg": 3.3125,
+          "fantasyPts": 51,
+          "fantasyAvg": 3,
           "valor": 7185163,
           "alias": "Sergio Herrera",
           "status": "ok",
           "motivo": null,
-          "titular": 0.63,
-          "rendimiento": 3.31,
-          "importancia": 0.63
+          "titular": 0.59,
+          "rendimiento": 3,
+          "importancia": 0.59
         },
         {
           "name": "Aitor Fernández",
@@ -7681,9 +7681,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
+          "titular": 0.35,
           "rendimiento": 0,
-          "importancia": 0.23
+          "importancia": 0.21
         },
         {
           "name": "Rafa Fernández",
@@ -7768,15 +7768,15 @@
           "yc": 3,
           "rc": 1,
           "fantasyStatus": "ok",
-          "fantasyPts": 68,
-          "fantasyAvg": 4.533333333333333,
+          "fantasyPts": 67,
+          "fantasyAvg": 4.1875,
           "valor": 18742870,
           "alias": "Catena",
           "status": "ok",
           "motivo": null,
-          "titular": 0.88,
-          "rendimiento": 4.53,
-          "importancia": 0.85
+          "titular": 0.82,
+          "rendimiento": 4.19,
+          "importancia": 0.82
         },
         {
           "name": "Abel Bretones",
@@ -7789,14 +7789,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 32,
-          "fantasyAvg": 2.6666666666666665,
+          "fantasyAvg": 2.4615384615384617,
           "valor": 1873905,
           "alias": "Abel Bretones",
           "status": "ok",
           "motivo": null,
-          "titular": 0.63,
-          "rendimiento": 2.67,
-          "importancia": 0.52
+          "titular": 0.59,
+          "rendimiento": 2.46,
+          "importancia": 0.49
         },
         {
           "name": "Enzo Boyomo",
@@ -7807,16 +7807,16 @@
           "assists": 0,
           "yc": 0,
           "rc": 0,
-          "fantasyStatus": "ok",
-          "fantasyPts": 44,
-          "fantasyAvg": 2.75,
+          "fantasyStatus": "suspended",
+          "fantasyPts": 40,
+          "fantasyAvg": 2.3529411764705883,
           "valor": 6481978,
           "alias": "Boyomo",
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.63,
-          "rendimiento": 2.75,
-          "importancia": 0.52
+          "status": "baja",
+          "motivo": "Sancionado",
+          "titular": 0.59,
+          "rendimiento": 2.35,
+          "importancia": 0.49
         },
         {
           "name": "Valentin Rosier",
@@ -7828,15 +7828,15 @@
           "yc": 4,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 44,
-          "fantasyAvg": 4.888888888888889,
+          "fantasyPts": 42,
+          "fantasyAvg": 4.2,
           "valor": 2591971,
           "alias": "V. Rosier",
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
-          "rendimiento": 4.89,
-          "importancia": 0.5
+          "titular": 0.47,
+          "rendimiento": 4.2,
+          "importancia": 0.47
         },
         {
           "name": "Iñigo Arguibide",
@@ -7849,14 +7849,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 17,
-          "fantasyAvg": 1.0625,
+          "fantasyAvg": 1,
           "valor": 833158,
           "alias": "Arguibide",
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
-          "rendimiento": 1.06,
-          "importancia": 0.34
+          "titular": 0.47,
+          "rendimiento": 1,
+          "importancia": 0.33
         },
         {
           "name": "Diego Rico",
@@ -7868,15 +7868,15 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 15,
-          "fantasyAvg": 0.9375,
+          "fantasyPts": 12,
+          "fantasyAvg": 0.7058823529411765,
           "valor": 771488,
           "alias": "Diego Rico",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 0.94,
-          "importancia": 0.26
+          "titular": 0.35,
+          "rendimiento": 0.71,
+          "importancia": 0.23
         },
         {
           "name": "Jorge Herrando",
@@ -7889,14 +7889,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 15,
-          "fantasyAvg": 2.142857142857143,
+          "fantasyAvg": 1.875,
           "valor": 724048,
           "alias": "Herrando",
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
-          "rendimiento": 2.14,
-          "importancia": 0.24
+          "titular": 0.29,
+          "rendimiento": 1.88,
+          "importancia": 0.23
         },
         {
           "name": "Unai Santos",
@@ -7914,7 +7914,7 @@
           "alias": "Santos",
           "status": "ok",
           "motivo": null,
-          "titular": 0.19,
+          "titular": 0.18,
           "rendimiento": 0,
           "importancia": 0.11
         },
@@ -7934,9 +7934,9 @@
           "alias": "Rockson",
           "status": "ok",
           "motivo": null,
-          "titular": 0.13,
+          "titular": 0.12,
           "rendimiento": 0,
-          "importancia": 0.08
+          "importancia": 0.07
         },
         {
           "name": "Jon Moncayola",
@@ -7948,15 +7948,15 @@
           "yc": 5,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 54,
-          "fantasyAvg": 3.375,
+          "fantasyPts": 52,
+          "fantasyAvg": 3.0588235294117645,
           "valor": 3842697,
           "alias": "Moncayola",
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
-          "rendimiento": 3.38,
-          "importancia": 0.8
+          "titular": 0.88,
+          "rendimiento": 3.06,
+          "importancia": 0.73
         },
         {
           "name": "Rubén García",
@@ -7968,15 +7968,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 76,
-          "fantasyAvg": 4.75,
+          "fantasyPts": 77,
+          "fantasyAvg": 4.529411764705882,
           "valor": 22168162,
           "alias": "Rubén García",
           "status": "ok",
           "motivo": null,
-          "titular": 0.69,
-          "rendimiento": 4.75,
-          "importancia": 0.66
+          "titular": 0.65,
+          "rendimiento": 4.53,
+          "importancia": 0.61
         },
         {
           "name": "Aimar Oroz",
@@ -7988,35 +7988,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 38,
-          "fantasyAvg": 5.428571428571429,
+          "fantasyPts": 42,
+          "fantasyAvg": 5.25,
           "valor": 4087218,
           "alias": "Aimar",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 5.43,
-          "importancia": 0.38
-        },
-        {
-          "name": "Iker Muñoz",
-          "pos": "MED",
-          "apps": 13,
-          "starts": 7,
-          "goals": 0,
-          "assists": 0,
-          "yc": 2,
-          "rc": 0,
-          "fantasyStatus": "ok",
-          "fantasyPts": 31,
-          "fantasyAvg": 1.9375,
-          "valor": 766801,
-          "alias": "Iker Muñoz",
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 1.94,
-          "importancia": 0.33
+          "titular": 0.35,
+          "rendimiento": 5.25,
+          "importancia": 0.35
         },
         {
           "name": "Lucas Torró",
@@ -8029,14 +8009,34 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 27,
-          "fantasyAvg": 1.6875,
+          "fantasyAvg": 1.588235294117647,
           "valor": 725322,
           "alias": "Torró",
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 1.69,
-          "importancia": 0.32
+          "titular": 0.41,
+          "rendimiento": 1.59,
+          "importancia": 0.3
+        },
+        {
+          "name": "Iker Muñoz",
+          "pos": "MED",
+          "apps": 13,
+          "starts": 7,
+          "goals": 0,
+          "assists": 0,
+          "yc": 2,
+          "rc": 0,
+          "fantasyStatus": "ok",
+          "fantasyPts": 31,
+          "fantasyAvg": 1.8235294117647058,
+          "valor": 766801,
+          "alias": "Iker Muñoz",
+          "status": "ok",
+          "motivo": null,
+          "titular": 0.41,
+          "rendimiento": 1.82,
+          "importancia": 0.3
         },
         {
           "name": "Asier Osambela",
@@ -8049,14 +8049,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 29,
-          "fantasyAvg": 1.8125,
+          "fantasyAvg": 1.7058823529411764,
           "valor": 702645,
           "alias": "A. Osambela",
           "status": "ok",
           "motivo": null,
-          "titular": 0.19,
-          "rendimiento": 1.81,
-          "importancia": 0.14
+          "titular": 0.18,
+          "rendimiento": 1.71,
+          "importancia": 0.13
         },
         {
           "name": "Mauro Echegoyen",
@@ -8069,7 +8069,7 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 1,
-          "fantasyAvg": 0.0625,
+          "fantasyAvg": 0.058823529411764705,
           "valor": 702233,
           "alias": "Mauro",
           "status": "ok",
@@ -8088,15 +8088,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 112,
-          "fantasyAvg": 7,
+          "fantasyPts": 110,
+          "fantasyAvg": 6.470588235294118,
           "valor": 64881340,
           "alias": "Budimir",
           "status": "ok",
           "motivo": null,
-          "titular": 0.88,
-          "rendimiento": 7,
-          "importancia": 0.88
+          "titular": 0.82,
+          "rendimiento": 6.47,
+          "importancia": 0.82
         },
         {
           "name": "Moi Gómez",
@@ -8108,15 +8108,35 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 67,
-          "fantasyAvg": 6.090909090909091,
+          "fantasyPts": 66,
+          "fantasyAvg": 5.5,
           "valor": 6963164,
           "alias": "Moi Gómez",
           "status": "ok",
           "motivo": null,
-          "titular": 0.63,
-          "rendimiento": 6.09,
-          "importancia": 0.6
+          "titular": 0.59,
+          "rendimiento": 5.5,
+          "importancia": 0.55
+        },
+        {
+          "name": "Raúl García",
+          "pos": "DEL",
+          "apps": 16,
+          "starts": 5,
+          "goals": 1,
+          "assists": 1,
+          "yc": 2,
+          "rc": 0,
+          "fantasyStatus": "ok",
+          "fantasyPts": 77,
+          "fantasyAvg": 4.529411764705882,
+          "valor": 22168162,
+          "alias": "Rubén García",
+          "status": "ok",
+          "motivo": null,
+          "titular": 0.29,
+          "rendimiento": 4.53,
+          "importancia": 0.26
         },
         {
           "name": "Raúl Moro",
@@ -8129,14 +8149,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 37,
-          "fantasyAvg": 2.3125,
+          "fantasyAvg": 2.176470588235294,
           "valor": 751536,
           "alias": "Raúl",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 2.31,
-          "importancia": 0.28
+          "titular": 0.35,
+          "rendimiento": 2.18,
+          "importancia": 0.26
         },
         {
           "name": "Jonathan Dubasin",
@@ -8149,34 +8169,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 37,
-          "fantasyAvg": 2.3125,
+          "fantasyAvg": 2.176470588235294,
           "valor": 1178741,
           "alias": "Dubasin",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 2.31,
-          "importancia": 0.28
-        },
-        {
-          "name": "Raúl García",
-          "pos": "DEL",
-          "apps": 16,
-          "starts": 5,
-          "goals": 1,
-          "assists": 1,
-          "yc": 2,
-          "rc": 0,
-          "fantasyStatus": "ok",
-          "fantasyPts": 76,
-          "fantasyAvg": 4.75,
-          "valor": 22168162,
-          "alias": "Rubén García",
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.31,
-          "rendimiento": 4.75,
-          "importancia": 0.27
+          "titular": 0.35,
+          "rendimiento": 2.18,
+          "importancia": 0.26
         },
         {
           "name": "Enrique Barja",
@@ -8189,9 +8189,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
+          "titular": 0.24,
           "rendimiento": 0,
-          "importancia": 0.15
+          "importancia": 0.14
         },
         {
           "name": "Romain Del Castillo",
@@ -8234,12 +8234,12 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 29,
-          "fantasyAvg": 1.9333333333333333,
+          "fantasyAvg": 1.8125,
           "valor": 730085,
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 1.93,
+          "rendimiento": 1.81,
           "importancia": 0
         },
         {
@@ -8285,7 +8285,7 @@
     {
       "league": "primera",
       "team": "Racing Santander",
-      "partidos": 16,
+      "partidos": 17,
       "players": [
         {
           "name": "Julen Agirrezabala",
@@ -8297,15 +8297,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 91,
-          "fantasyAvg": 5.6875,
+          "fantasyPts": 94,
+          "fantasyAvg": 5.529411764705882,
           "valor": 15532724,
           "alias": "Agirrezabala",
           "status": "ok",
           "motivo": null,
-          "titular": 1,
-          "rendimiento": 5.69,
-          "importancia": 1
+          "titular": 0.94,
+          "rendimiento": 5.53,
+          "importancia": 0.94
         },
         {
           "name": "Laro Gómez",
@@ -8357,15 +8357,15 @@
           "yc": 5,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 42,
-          "fantasyAvg": 2.8,
+          "fantasyPts": 39,
+          "fantasyAvg": 2.4375,
           "valor": 1947183,
           "alias": "Jorge Salinas",
           "status": "ok",
           "motivo": null,
-          "titular": 0.88,
-          "rendimiento": 2.8,
-          "importancia": 0.81
+          "titular": 0.82,
+          "rendimiento": 2.44,
+          "importancia": 0.72
         },
         {
           "name": "Pablo Ramon",
@@ -8383,9 +8383,9 @@
           "alias": "Pablo Ramón",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.75,
+          "titular": 0.71,
           "rendimiento": 3.47,
-          "importancia": 0.75
+          "importancia": 0.71
         },
         {
           "name": "Jeanuël Belocian",
@@ -8397,15 +8397,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 44,
-          "fantasyAvg": 3.3846153846153846,
+          "fantasyPts": 43,
+          "fantasyAvg": 3.0714285714285716,
           "valor": 1168632,
           "alias": "Belocian",
           "status": "ok",
           "motivo": null,
-          "titular": 0.63,
-          "rendimiento": 3.38,
-          "importancia": 0.62
+          "titular": 0.59,
+          "rendimiento": 3.07,
+          "importancia": 0.56
         },
         {
           "name": "Alvaro Mantilla",
@@ -8423,9 +8423,9 @@
           "alias": "Mantilla",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.63,
+          "titular": 0.59,
           "rendimiento": 0.91,
-          "importancia": 0.44
+          "importancia": 0.42
         },
         {
           "name": "Pedro Felipe",
@@ -8437,15 +8437,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 23,
-          "fantasyAvg": 1.7692307692307692,
+          "fantasyPts": 20,
+          "fantasyAvg": 1.4285714285714286,
           "valor": 715945,
           "alias": "Pedro Felipe",
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 1.77,
-          "importancia": 0.35
+          "titular": 0.41,
+          "rendimiento": 1.43,
+          "importancia": 0.31
         },
         {
           "name": "Manu",
@@ -8458,14 +8458,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 8,
-          "fantasyAvg": 0.5714285714285714,
+          "fantasyAvg": 0.5333333333333333,
           "valor": 748061,
           "alias": "Manu Hernando",
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
-          "rendimiento": 0.57,
-          "importancia": 0.17
+          "titular": 0.24,
+          "rendimiento": 0.53,
+          "importancia": 0.16
         },
         {
           "name": "Facundo González",
@@ -8478,9 +8478,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
+          "titular": 0.24,
           "rendimiento": 0,
-          "importancia": 0.15
+          "importancia": 0.14
         },
         {
           "name": "Aarón Martín",
@@ -8492,15 +8492,15 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 15,
-          "fantasyAvg": 1.1538461538461537,
+          "fantasyPts": 14,
+          "fantasyAvg": 1,
           "valor": 751152,
           "alias": "Aaron",
           "status": "ok",
           "motivo": null,
-          "titular": 0.19,
-          "rendimiento": 1.15,
-          "importancia": 0.14
+          "titular": 0.18,
+          "rendimiento": 1,
+          "importancia": 0.13
         },
         {
           "name": "Héctor Mejía",
@@ -8547,13 +8547,13 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 7,
-          "fantasyAvg": 0.4375,
+          "fantasyPts": 6,
+          "fantasyAvg": 0.35294117647058826,
           "valor": 723567,
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0.44,
+          "rendimiento": 0.35,
           "importancia": 0
         },
         {
@@ -8567,14 +8567,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 70,
-          "fantasyAvg": 4.375,
+          "fantasyAvg": 4.117647058823529,
           "valor": 17283216,
           "alias": "Canales",
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
-          "rendimiento": 4.38,
-          "importancia": 0.94
+          "titular": 0.88,
+          "rendimiento": 4.12,
+          "importancia": 0.88
         },
         {
           "name": "Iván Martín",
@@ -8587,14 +8587,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 45,
-          "fantasyAvg": 3,
+          "fantasyAvg": 2.8125,
           "valor": 3260549,
           "alias": "Iván Martín",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 3,
-          "importancia": 0.66
+          "titular": 0.71,
+          "rendimiento": 2.81,
+          "importancia": 0.62
         },
         {
           "name": "Matteo Prati",
@@ -8607,14 +8607,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 31,
-          "fantasyAvg": 2.2142857142857144,
+          "fantasyAvg": 2.066666666666667,
           "valor": 797813,
           "alias": "Matteo Prati",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 2.21,
-          "importancia": 0.6
+          "titular": 0.71,
+          "rendimiento": 2.07,
+          "importancia": 0.57
         },
         {
           "name": "André Almeida",
@@ -8626,15 +8626,15 @@
           "yc": 0,
           "rc": 1,
           "fantasyStatus": "ok",
-          "fantasyPts": 38,
-          "fantasyAvg": 2.7142857142857144,
+          "fantasyPts": 39,
+          "fantasyAvg": 2.6,
           "valor": 720052,
           "alias": "Almeida",
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
-          "rendimiento": 2.71,
-          "importancia": 0.21
+          "titular": 0.24,
+          "rendimiento": 2.6,
+          "importancia": 0.2
         },
         {
           "name": "Íñigo Sainz",
@@ -8647,13 +8647,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 8,
-          "fantasyAvg": 0.5,
+          "fantasyAvg": 0.47058823529411764,
           "valor": 702977,
           "alias": "Iñigo",
           "status": "ok",
           "motivo": null,
           "titular": 0.06,
-          "rendimiento": 0.5,
+          "rendimiento": 0.47,
           "importancia": 0.04
         },
         {
@@ -8781,12 +8781,12 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 6,
-          "fantasyAvg": 1,
+          "fantasyAvg": 0.8571428571428571,
           "valor": 707908,
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 1,
+          "rendimiento": 0.86,
           "importancia": 0
         },
         {
@@ -8799,15 +8799,15 @@
           "yc": 4,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 119,
-          "fantasyAvg": 7.4375,
+          "fantasyPts": 122,
+          "fantasyAvg": 7.176470588235294,
           "valor": 100613908,
           "alias": "Y. Zabiri",
           "status": "ok",
           "motivo": null,
-          "titular": 0.81,
-          "rendimiento": 7.44,
-          "importancia": 0.81
+          "titular": 0.76,
+          "rendimiento": 7.18,
+          "importancia": 0.76
         },
         {
           "name": "Iñigo Vicente",
@@ -8820,14 +8820,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 8,
-          "fantasyAvg": 0.5,
+          "fantasyAvg": 0.47058823529411764,
           "valor": 702977,
           "alias": "Iñigo",
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
-          "rendimiento": 0.5,
-          "importancia": 0.59
+          "titular": 0.88,
+          "rendimiento": 0.47,
+          "importancia": 0.55
         },
         {
           "name": "Iker Luque",
@@ -8839,15 +8839,15 @@
           "yc": 3,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 34,
-          "fantasyAvg": 2.8333333333333335,
+          "fantasyPts": 35,
+          "fantasyAvg": 2.6923076923076925,
           "valor": 942298,
           "alias": "Iker Luque",
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 2.83,
-          "importancia": 0.33
+          "titular": 0.41,
+          "rendimiento": 2.69,
+          "importancia": 0.31
         },
         {
           "name": "Andrés Martín",
@@ -8865,7 +8865,7 @@
           "alias": "Andrés Martín",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.25,
+          "titular": 0.24,
           "rendimiento": 4.67,
           "importancia": 0.21
         },
@@ -8885,7 +8885,7 @@
           "alias": "Pablo García",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.19,
+          "titular": 0.18,
           "rendimiento": 3.71,
           "importancia": 0.15
         },
@@ -8899,13 +8899,13 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 16,
+          "fantasyPts": 17,
           "fantasyAvg": 1,
           "valor": 793668,
           "alias": "Villalibre",
           "status": "ok",
           "motivo": null,
-          "titular": 0.19,
+          "titular": 0.18,
           "rendimiento": 1,
           "importancia": 0.12
         },
@@ -8919,14 +8919,14 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 3,
-          "fantasyAvg": 0.1875,
+          "fantasyPts": 4,
+          "fantasyAvg": 0.23529411764705882,
           "valor": 703194,
           "alias": "Arana",
           "status": "ok",
           "motivo": null,
           "titular": 0.06,
-          "rendimiento": 0.19,
+          "rendimiento": 0.24,
           "importancia": 0.04
         },
         {
@@ -8940,13 +8940,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 7,
-          "fantasyAvg": 0.5,
+          "fantasyAvg": 0.4666666666666667,
           "valor": 710856,
           "alias": "Guliashvili",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0.5,
+          "rendimiento": 0.47,
           "importancia": 0
         },
         {
@@ -11197,7 +11197,7 @@
     {
       "league": "primera",
       "team": "Real Sociedad",
-      "partidos": 17,
+      "partidos": 18,
       "players": [
         {
           "name": "Álex Remiro",
@@ -11215,9 +11215,9 @@
           "alias": "Remiro",
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 4.53,
-          "importancia": 0.94
+          "importancia": 0.89
         },
         {
           "name": "Unai Marrero",
@@ -11295,9 +11295,9 @@
           "alias": "Jon Martin",
           "status": "ok",
           "motivo": null,
-          "titular": 0.82,
+          "titular": 0.78,
           "rendimiento": 3.63,
-          "importancia": 0.82
+          "importancia": 0.78
         },
         {
           "name": "Jon Aramburu",
@@ -11315,9 +11315,9 @@
           "alias": "Aramburu",
           "status": "ok",
           "motivo": null,
-          "titular": 0.71,
+          "titular": 0.67,
           "rendimiento": 2.79,
-          "importancia": 0.64
+          "importancia": 0.61
         },
         {
           "name": "Mamadou Sarr",
@@ -11335,9 +11335,9 @@
           "alias": "M. Sarr",
           "status": "ok",
           "motivo": null,
-          "titular": 0.59,
+          "titular": 0.56,
           "rendimiento": 1.54,
-          "importancia": 0.45
+          "importancia": 0.43
         },
         {
           "name": "Igor Zubeldia",
@@ -11355,9 +11355,9 @@
           "alias": "Zubeldia",
           "status": "ok",
           "motivo": null,
-          "titular": 0.41,
+          "titular": 0.39,
           "rendimiento": 1.69,
-          "importancia": 0.32
+          "importancia": 0.31
         },
         {
           "name": "Aihen Muñoz",
@@ -11375,9 +11375,9 @@
           "alias": "Aihen",
           "status": "ok",
           "motivo": null,
-          "titular": 0.24,
+          "titular": 0.22,
           "rendimiento": 1.18,
-          "importancia": 0.18
+          "importancia": 0.16
         },
         {
           "name": "Héctor Fort",
@@ -11395,9 +11395,9 @@
           "alias": "Hector Fort",
           "status": "ok",
           "motivo": null,
-          "titular": 0.24,
+          "titular": 0.22,
           "rendimiento": 1.36,
-          "importancia": 0.18
+          "importancia": 0.16
         },
         {
           "name": "Luken Beitia",
@@ -11415,7 +11415,7 @@
           "alias": "Beitia",
           "status": "ok",
           "motivo": null,
-          "titular": 0.18,
+          "titular": 0.17,
           "rendimiento": 0.2,
           "importancia": 0.11
         },
@@ -11510,9 +11510,9 @@
           "alias": "Sucic",
           "status": "ok",
           "motivo": null,
-          "titular": 0.82,
+          "titular": 0.78,
           "rendimiento": 5.12,
-          "importancia": 0.8
+          "importancia": 0.76
         },
         {
           "name": "Carlos Soler",
@@ -11530,9 +11530,9 @@
           "alias": "C. Soler",
           "status": "ok",
           "motivo": null,
-          "titular": 0.76,
+          "titular": 0.72,
           "rendimiento": 5.41,
-          "importancia": 0.76
+          "importancia": 0.72
         },
         {
           "name": "Beñat Turrientes",
@@ -11550,24 +11550,9 @@
           "alias": "Turrientes",
           "status": "ok",
           "motivo": null,
-          "titular": 0.41,
+          "titular": 0.39,
           "rendimiento": 2.35,
-          "importancia": 0.32
-        },
-        {
-          "name": "Jon Gorrotxategi",
-          "pos": "MED",
-          "apps": 13,
-          "starts": 8,
-          "goals": 0,
-          "assists": 1,
-          "yc": 1,
-          "rc": 0,
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.47,
-          "rendimiento": 0,
-          "importancia": 0.28
+          "importancia": 0.3
         },
         {
           "name": "Yangel Herrera",
@@ -11585,9 +11570,24 @@
           "alias": "Herrera",
           "status": "ok",
           "motivo": null,
-          "titular": 0.35,
+          "titular": 0.33,
           "rendimiento": 2.42,
-          "importancia": 0.27
+          "importancia": 0.26
+        },
+        {
+          "name": "Jon Gorrotxategi",
+          "pos": "MED",
+          "apps": 13,
+          "starts": 8,
+          "goals": 0,
+          "assists": 1,
+          "yc": 1,
+          "rc": 0,
+          "status": "ok",
+          "motivo": null,
+          "titular": 0.44,
+          "rendimiento": 0,
+          "importancia": 0.26
         },
         {
           "name": "Pablo Marín",
@@ -11605,7 +11605,7 @@
           "alias": "Marín",
           "status": "ok",
           "motivo": null,
-          "titular": 0.18,
+          "titular": 0.17,
           "rendimiento": 0.44,
           "importancia": 0.11
         },
@@ -11704,9 +11704,9 @@
           "alias": "Oyarzabal",
           "status": "ok",
           "motivo": null,
-          "titular": 0.76,
+          "titular": 0.72,
           "rendimiento": 5.81,
-          "importancia": 0.76
+          "importancia": 0.72
         },
         {
           "name": "Sergio Gómez",
@@ -11724,9 +11724,9 @@
           "alias": "Sergio Gómez",
           "status": "ok",
           "motivo": null,
-          "titular": 0.76,
+          "titular": 0.72,
           "rendimiento": 2.82,
-          "importancia": 0.6
+          "importancia": 0.57
         },
         {
           "name": "Gonçalo Guedes",
@@ -11744,9 +11744,9 @@
           "alias": "Guedes",
           "status": "ok",
           "motivo": null,
-          "titular": 0.53,
+          "titular": 0.5,
           "rendimiento": 4,
-          "importancia": 0.46
+          "importancia": 0.44
         },
         {
           "name": "Orri Óskarsson",
@@ -11764,9 +11764,9 @@
           "alias": "Oskarsson",
           "status": "ok",
           "motivo": null,
-          "titular": 0.53,
+          "titular": 0.5,
           "rendimiento": 3.67,
-          "importancia": 0.45
+          "importancia": 0.43
         },
         {
           "name": "Ander Barrenetxea",
@@ -11784,9 +11784,9 @@
           "alias": "Barrenetxea",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.47,
+          "titular": 0.44,
           "rendimiento": 4.83,
-          "importancia": 0.44
+          "importancia": 0.41
         },
         {
           "name": "Takefusa Kubo",
@@ -11804,9 +11804,9 @@
           "alias": "Kubo",
           "status": "ok",
           "motivo": null,
-          "titular": 0.41,
+          "titular": 0.39,
           "rendimiento": 2.71,
-          "importancia": 0.32
+          "importancia": 0.31
         },
         {
           "name": "Job Ochieng",
@@ -11824,9 +11824,9 @@
           "alias": "Ochieng",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.29,
+          "titular": 0.28,
           "rendimiento": 2.12,
-          "importancia": 0.22
+          "importancia": 0.21
         },
         {
           "name": "Daniel Díaz",
@@ -11893,7 +11893,7 @@
     {
       "league": "primera",
       "team": "Sevilla",
-      "partidos": 16,
+      "partidos": 17,
       "players": [
         {
           "name": "Odisseas Vlachodimos",
@@ -11905,15 +11905,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 96,
-          "fantasyAvg": 6,
+          "fantasyPts": 107,
+          "fantasyAvg": 6.294117647058823,
           "valor": 16468991,
           "alias": "Vlachodimos",
           "status": "ok",
           "motivo": null,
-          "titular": 1,
-          "rendimiento": 6,
-          "importancia": 1
+          "titular": 0.94,
+          "rendimiento": 6.29,
+          "importancia": 0.94
         },
         {
           "name": "Rafael Romero",
@@ -11965,15 +11965,15 @@
           "yc": 4,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 79,
-          "fantasyAvg": 4.9375,
+          "fantasyPts": 88,
+          "fantasyAvg": 5.176470588235294,
           "valor": 32107972,
           "alias": "Juan Iglesias",
           "status": "ok",
           "motivo": null,
-          "titular": 1,
-          "rendimiento": 4.94,
-          "importancia": 0.9
+          "titular": 0.94,
+          "rendimiento": 5.18,
+          "importancia": 0.86
         },
         {
           "name": "Gabriel Suazo",
@@ -11985,15 +11985,15 @@
           "yc": 4,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 75,
-          "fantasyAvg": 4.6875,
+          "fantasyPts": 84,
+          "fantasyAvg": 4.9411764705882355,
           "valor": 14704608,
           "alias": "Suazo",
           "status": "ok",
           "motivo": null,
-          "titular": 1,
-          "rendimiento": 4.69,
-          "importancia": 0.89
+          "titular": 0.94,
+          "rendimiento": 4.94,
+          "importancia": 0.84
         },
         {
           "name": "Andrés Castrín",
@@ -12005,15 +12005,15 @@
           "yc": 4,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 71,
-          "fantasyAvg": 4.4375,
+          "fantasyPts": 84,
+          "fantasyAvg": 4.9411764705882355,
           "valor": 12500293,
           "alias": "A. Castrín",
           "status": "ok",
           "motivo": null,
-          "titular": 0.81,
-          "rendimiento": 4.44,
-          "importancia": 0.7
+          "titular": 0.76,
+          "rendimiento": 4.94,
+          "importancia": 0.68
         },
         {
           "name": "Enrique Salas",
@@ -12026,9 +12026,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.88,
+          "titular": 0.82,
           "rendimiento": 0,
-          "importancia": 0.53
+          "importancia": 0.49
         },
         {
           "name": "Arouna Sangante",
@@ -12041,14 +12041,14 @@
           "rc": 1,
           "fantasyStatus": "ok",
           "fantasyPts": 18,
-          "fantasyAvg": 1.2857142857142858,
+          "fantasyAvg": 1.2,
           "valor": 1037478,
           "alias": "Sangante",
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
-          "rendimiento": 1.29,
-          "importancia": 0.21
+          "titular": 0.29,
+          "rendimiento": 1.2,
+          "importancia": 0.19
         },
         {
           "name": "Julio Díaz",
@@ -12061,13 +12061,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 6,
-          "fantasyAvg": 0.375,
+          "fantasyAvg": 0.35294117647058826,
           "valor": 701224,
           "alias": "Julio Díaz",
           "status": "ok",
           "motivo": null,
           "titular": 0.06,
-          "rendimiento": 0.38,
+          "rendimiento": 0.35,
           "importancia": 0.04
         },
         {
@@ -12170,13 +12170,13 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 92,
-          "fantasyAvg": 6.571428571428571,
+          "fantasyPts": 100,
+          "fantasyAvg": 6.666666666666667,
           "valor": 65661379,
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 6.57,
+          "rendimiento": 6.67,
           "importancia": 0
         },
         {
@@ -12208,15 +12208,15 @@
           "yc": 4,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 78,
-          "fantasyAvg": 4.875,
+          "fantasyPts": 83,
+          "fantasyAvg": 4.882352941176471,
           "valor": 36556180,
           "alias": "Agoumé",
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.94,
           "rendimiento": 4.88,
-          "importancia": 0.89
+          "importancia": 0.83
         },
         {
           "name": "Youssouf Fofana",
@@ -12228,15 +12228,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 86,
-          "fantasyAvg": 6.615384615384615,
+          "fantasyPts": 97,
+          "fantasyAvg": 6.928571428571429,
           "valor": 51616664,
           "alias": "Fofana",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 6.62,
-          "importancia": 0.75
+          "titular": 0.71,
+          "rendimiento": 6.93,
+          "importancia": 0.71
         },
         {
           "name": "Jon Guridi",
@@ -12248,15 +12248,15 @@
           "yc": 3,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 34,
-          "fantasyAvg": 2.4285714285714284,
+          "fantasyPts": 48,
+          "fantasyAvg": 3.2,
           "valor": 1243013,
           "alias": "Guridi",
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 2.43,
-          "importancia": 0.33
+          "titular": 0.41,
+          "rendimiento": 3.2,
+          "importancia": 0.32
         },
         {
           "name": "Rubén Vargas",
@@ -12268,15 +12268,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 41,
-          "fantasyAvg": 4.1,
+          "fantasyPts": 52,
+          "fantasyAvg": 4.7272727272727275,
           "valor": 4968320,
           "alias": "Vargas",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 4.1,
-          "importancia": 0.32
+          "titular": 0.35,
+          "rendimiento": 4.73,
+          "importancia": 0.31
         },
         {
           "name": "Giorgi Kochorashvili",
@@ -12288,15 +12288,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 42,
-          "fantasyAvg": 3.230769230769231,
+          "fantasyPts": 56,
+          "fantasyAvg": 4,
           "valor": 1749380,
           "alias": "Kochorashvili",
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
-          "rendimiento": 3.23,
-          "importancia": 0.25
+          "titular": 0.29,
+          "rendimiento": 4,
+          "importancia": 0.24
         },
         {
           "name": "Nico Guillén",
@@ -12328,14 +12328,14 @@
           "yc": 0,
           "rc": 1,
           "fantasyStatus": "ok",
-          "fantasyPts": 11,
-          "fantasyAvg": 0.7333333333333333,
+          "fantasyPts": 13,
+          "fantasyAvg": 0.8125,
           "valor": 703367,
           "alias": "Manu Bueno",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0.73,
+          "rendimiento": 0.81,
           "importancia": 0
         },
         {
@@ -12398,35 +12398,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 89,
-          "fantasyAvg": 6.846153846153846,
+          "fantasyPts": 95,
+          "fantasyAvg": 6.785714285714286,
           "valor": 26957661,
           "alias": "Félix Correia",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 6.85,
-          "importancia": 0.75
-        },
-        {
-          "name": "Lucas Stassin",
-          "pos": "DEL",
-          "apps": 11,
-          "starts": 9,
-          "goals": 1,
-          "assists": 2,
-          "yc": 0,
-          "rc": 0,
-          "fantasyStatus": "ok",
-          "fantasyPts": 43,
-          "fantasyAvg": 4.3,
-          "valor": 3446421,
-          "alias": "Stassin",
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.56,
-          "rendimiento": 4.3,
-          "importancia": 0.48
+          "titular": 0.71,
+          "rendimiento": 6.79,
+          "importancia": 0.71
         },
         {
           "name": "Miguel Sierra",
@@ -12444,9 +12424,29 @@
           "alias": "Miguel Sierra",
           "status": "duda",
           "motivo": "Duda",
-          "titular": 0.5,
+          "titular": 0.47,
           "rendimiento": 6.13,
-          "importancia": 0.48
+          "importancia": 0.45
+        },
+        {
+          "name": "Lucas Stassin",
+          "pos": "DEL",
+          "apps": 11,
+          "starts": 9,
+          "goals": 1,
+          "assists": 2,
+          "yc": 0,
+          "rc": 0,
+          "fantasyStatus": "ok",
+          "fantasyPts": 43,
+          "fantasyAvg": 3.909090909090909,
+          "valor": 3446421,
+          "alias": "Stassin",
+          "status": "ok",
+          "motivo": null,
+          "titular": 0.53,
+          "rendimiento": 3.91,
+          "importancia": 0.44
         },
         {
           "name": "Robbie Ure",
@@ -12458,15 +12458,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 35,
-          "fantasyAvg": 2.1875,
+          "fantasyPts": 44,
+          "fantasyAvg": 2.588235294117647,
           "valor": 2518064,
           "alias": "Robbie Ure",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 2.19,
-          "importancia": 0.28
+          "titular": 0.35,
+          "rendimiento": 2.59,
+          "importancia": 0.26
         },
         {
           "name": "Isaac Romero",
@@ -12478,15 +12478,15 @@
           "yc": 5,
           "rc": 1,
           "fantasyStatus": "ok",
-          "fantasyPts": 61,
-          "fantasyAvg": 4.066666666666666,
+          "fantasyPts": 63,
+          "fantasyAvg": 3.9375,
           "valor": 2402969,
           "alias": "Isaac",
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
-          "rendimiento": 4.07,
-          "importancia": 0.26
+          "titular": 0.29,
+          "rendimiento": 3.94,
+          "importancia": 0.24
         },
         {
           "name": "Chidera Ejuke",
@@ -12498,14 +12498,14 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 59,
-          "fantasyAvg": 3.6875,
+          "fantasyPts": 67,
+          "fantasyAvg": 3.9411764705882355,
           "valor": 2051263,
           "alias": "Ejuke",
           "status": "ok",
           "motivo": null,
-          "titular": 0.19,
-          "rendimiento": 3.69,
+          "titular": 0.18,
+          "rendimiento": 3.94,
           "importancia": 0.15
         },
         {
@@ -12524,9 +12524,9 @@
           "alias": "Peque",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.19,
+          "titular": 0.18,
           "rendimiento": 2.2,
-          "importancia": 0.14
+          "importancia": 0.13
         },
         {
           "name": "Alfonso González",
@@ -12574,7 +12574,7 @@
           "importancia": 0
         },
         {
-          "name": "Marc Scuri Martí",
+          "name": "Marc Scuri",
           "pos": "DEL",
           "apps": 0,
           "starts": 0,
@@ -12583,14 +12583,14 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "out_of_league",
-          "fantasyPts": 0,
-          "fantasyAvg": 0,
+          "fantasyPts": 7,
+          "fantasyAvg": 1.75,
           "valor": 900000,
           "alias": "Scuri",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0,
+          "rendimiento": 1.75,
           "importancia": 0
         },
         {
@@ -12656,7 +12656,7 @@
     {
       "league": "primera",
       "team": "Valencia",
-      "partidos": 16,
+      "partidos": 17,
       "players": [
         {
           "name": "Stole Dimitrievski",
@@ -12668,15 +12668,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 104,
-          "fantasyAvg": 6.5,
+          "fantasyPts": 110,
+          "fantasyAvg": 6.470588235294118,
           "valor": 16177002,
           "alias": "Dimitrievski",
           "status": "ok",
           "motivo": null,
-          "titular": 1,
-          "rendimiento": 6.5,
-          "importancia": 1
+          "titular": 0.94,
+          "rendimiento": 6.47,
+          "importancia": 0.94
         },
         {
           "name": "Cristian Rivero",
@@ -12743,14 +12743,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 70,
-          "fantasyAvg": 5,
+          "fantasyAvg": 4.666666666666667,
           "valor": 12863488,
           "alias": "Tárrega",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 5,
-          "importancia": 0.67
+          "titular": 0.71,
+          "rendimiento": 4.67,
+          "importancia": 0.66
         },
         {
           "name": "José Gayà",
@@ -12762,14 +12762,14 @@
           "yc": 1,
           "rc": 1,
           "fantasyStatus": "ok",
-          "fantasyPts": 49,
-          "fantasyAvg": 3.2666666666666666,
+          "fantasyPts": 51,
+          "fantasyAvg": 3.1875,
           "valor": 4430353,
           "alias": "Gayá",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 3.27,
+          "titular": 0.71,
+          "rendimiento": 3.19,
           "importancia": 0.59
         },
         {
@@ -12783,14 +12783,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 42,
-          "fantasyAvg": 2.8,
+          "fantasyAvg": 2.625,
           "valor": 2177370,
           "alias": "Maffeo",
           "status": "ok",
           "motivo": null,
-          "titular": 0.69,
-          "rendimiento": 2.8,
-          "importancia": 0.53
+          "titular": 0.65,
+          "rendimiento": 2.63,
+          "importancia": 0.51
         },
         {
           "name": "Arnau Martínez",
@@ -12802,15 +12802,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 37,
-          "fantasyAvg": 2.642857142857143,
+          "fantasyPts": 39,
+          "fantasyAvg": 2.6,
           "valor": 1941603,
           "alias": "Arnau",
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
-          "rendimiento": 2.64,
-          "importancia": 0.38
+          "titular": 0.47,
+          "rendimiento": 2.6,
+          "importancia": 0.37
         },
         {
           "name": "Justin de Haas",
@@ -12823,9 +12823,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.41,
           "rendimiento": 0,
-          "importancia": 0.26
+          "importancia": 0.25
         },
         {
           "name": "Copete",
@@ -12838,14 +12838,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 34,
-          "fantasyAvg": 6.8,
+          "fantasyAvg": 5.666666666666667,
           "valor": 1797329,
           "alias": "Copete",
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
-          "rendimiento": 6.8,
-          "importancia": 0.25
+          "titular": 0.24,
+          "rendimiento": 5.67,
+          "importancia": 0.24
         },
         {
           "name": "Jesús Vázquez",
@@ -12857,14 +12857,14 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "doubtful",
-          "fantasyPts": 18,
-          "fantasyAvg": 1.5,
+          "fantasyPts": 19,
+          "fantasyAvg": 1.4615384615384615,
           "valor": 732425,
           "alias": "J. Vázquez",
           "status": "duda",
           "motivo": "Duda",
-          "titular": 0.25,
-          "rendimiento": 1.5,
+          "titular": 0.24,
+          "rendimiento": 1.46,
           "importancia": 0.17
         },
         {
@@ -12878,14 +12878,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 15,
-          "fantasyAvg": 1.1538461538461537,
+          "fantasyAvg": 1.0714285714285714,
           "valor": 775317,
           "alias": "Diakhaby",
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
-          "rendimiento": 1.15,
-          "importancia": 0.17
+          "titular": 0.24,
+          "rendimiento": 1.07,
+          "importancia": 0.16
         },
         {
           "name": "Dimitri Foulquier",
@@ -12898,13 +12898,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 2,
-          "fantasyAvg": 0.4,
+          "fantasyAvg": 0.3333333333333333,
           "valor": 712818,
           "alias": "Foulquier",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0.4,
+          "rendimiento": 0.33,
           "importancia": 0
         },
         {
@@ -12993,12 +12993,12 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 32,
-          "fantasyAvg": 2.4615384615384617,
+          "fantasyAvg": 2.2857142857142856,
           "valor": 2054806,
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 2.46,
+          "rendimiento": 2.29,
           "importancia": 0
         },
         {
@@ -13011,15 +13011,15 @@
           "yc": 3,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 89,
-          "fantasyAvg": 5.5625,
+          "fantasyPts": 92,
+          "fantasyAvg": 5.411764705882353,
           "valor": 25053112,
           "alias": "Javi Guerra",
           "status": "ok",
           "motivo": null,
-          "titular": 1,
-          "rendimiento": 5.56,
-          "importancia": 0.98
+          "titular": 0.94,
+          "rendimiento": 5.41,
+          "importancia": 0.93
         },
         {
           "name": "Pepelu",
@@ -13031,15 +13031,15 @@
           "yc": 4,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 93,
-          "fantasyAvg": 5.8125,
+          "fantasyPts": 94,
+          "fantasyAvg": 5.529411764705882,
           "valor": 82494915,
           "alias": "Pepelu",
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
-          "rendimiento": 5.81,
-          "importancia": 0.94
+          "titular": 0.88,
+          "rendimiento": 5.53,
+          "importancia": 0.88
         },
         {
           "name": "Guido Rodríguez",
@@ -13051,15 +13051,15 @@
           "yc": 6,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 54,
-          "fantasyAvg": 4.5,
+          "fantasyPts": 56,
+          "fantasyAvg": 4.3076923076923075,
           "valor": 7684260,
           "alias": "Guido Rodríguez",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 4.5,
-          "importancia": 0.68
+          "titular": 0.71,
+          "rendimiento": 4.31,
+          "importancia": 0.65
         },
         {
           "name": "Filip Ugrinic",
@@ -13071,15 +13071,15 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 39,
-          "fantasyAvg": 2.4375,
+          "fantasyPts": 44,
+          "fantasyAvg": 2.588235294117647,
           "valor": 871605,
           "alias": "Ugrinic",
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
-          "rendimiento": 2.44,
-          "importancia": 0.43
+          "titular": 0.53,
+          "rendimiento": 2.59,
+          "importancia": 0.42
         },
         {
           "name": "Aaron Mayol",
@@ -13092,14 +13092,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 28,
-          "fantasyAvg": 2.1538461538461537,
+          "fantasyAvg": 2,
           "valor": 740849,
           "alias": "Mayol",
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
-          "rendimiento": 2.15,
-          "importancia": 0.19
+          "titular": 0.24,
+          "rendimiento": 2,
+          "importancia": 0.18
         },
         {
           "name": "Ryunosuke Sato",
@@ -13117,9 +13117,9 @@
           "alias": "Sato",
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
+          "titular": 0.24,
           "rendimiento": 0.5,
-          "importancia": 0.16
+          "importancia": 0.15
         },
         {
           "name": "Aliou Dieng",
@@ -13137,9 +13137,9 @@
           "alias": "Dieng",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.13,
+          "titular": 0.12,
           "rendimiento": 1,
-          "importancia": 0.09
+          "importancia": 0.08
         },
         {
           "name": "Harvey Elliott",
@@ -13151,14 +13151,14 @@
           "yc": 0,
           "rc": 1,
           "fantasyStatus": "ok",
-          "fantasyPts": 8,
-          "fantasyAvg": 0.6666666666666666,
+          "fantasyPts": 10,
+          "fantasyAvg": 0.7692307692307693,
           "valor": 1289296,
           "alias": "Harvey Elliott",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0.67,
+          "rendimiento": 0.77,
           "importancia": 0
         },
         {
@@ -13220,15 +13220,15 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 74,
-          "fantasyAvg": 4.933333333333334,
+          "fantasyPts": 76,
+          "fantasyAvg": 4.75,
           "valor": 4789089,
           "alias": "Danjuma",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 4.93,
-          "importancia": 0.75
+          "titular": 0.71,
+          "rendimiento": 4.75,
+          "importancia": 0.71
         },
         {
           "name": "Luis Rioja",
@@ -13241,14 +13241,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 51,
-          "fantasyAvg": 4.25,
+          "fantasyAvg": 3.923076923076923,
           "valor": 3396544,
           "alias": "Rioja",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 4.25,
-          "importancia": 0.36
+          "titular": 0.35,
+          "rendimiento": 3.92,
+          "importancia": 0.33
         },
         {
           "name": "Umar Sadiq",
@@ -13260,15 +13260,15 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 37,
-          "fantasyAvg": 4.111111111111111,
+          "fantasyPts": 38,
+          "fantasyAvg": 3.8,
           "valor": 1204133,
           "alias": "Sadiq",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 4.11,
-          "importancia": 0.35
+          "titular": 0.35,
+          "rendimiento": 3.8,
+          "importancia": 0.32
         },
         {
           "name": "Hugo Duro",
@@ -13286,9 +13286,9 @@
           "alias": "Hugo Duro",
           "status": "baja",
           "motivo": "Sancionado",
-          "titular": 0.31,
+          "titular": 0.29,
           "rendimiento": 1.88,
-          "importancia": 0.23
+          "importancia": 0.22
         },
         {
           "name": "Dani Raba",
@@ -13301,13 +13301,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 27,
-          "fantasyAvg": 1.6875,
+          "fantasyAvg": 1.588235294117647,
           "valor": 729121,
           "alias": "Raba",
           "status": "ok",
           "motivo": null,
-          "titular": 0.25,
-          "rendimiento": 1.69,
+          "titular": 0.24,
+          "rendimiento": 1.59,
           "importancia": 0.18
         },
         {
@@ -13320,14 +13320,14 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 36,
-          "fantasyAvg": 2.5714285714285716,
+          "fantasyPts": 38,
+          "fantasyAvg": 2.533333333333333,
           "valor": 737809,
           "alias": "Otorbi",
           "status": "ok",
           "motivo": null,
-          "titular": 0.19,
-          "rendimiento": 2.57,
+          "titular": 0.18,
+          "rendimiento": 2.53,
           "importancia": 0.15
         },
         {
@@ -13376,13 +13376,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 3,
-          "fantasyAvg": 0.23076923076923078,
+          "fantasyAvg": 0.21428571428571427,
           "valor": 705224,
           "alias": "Aimar Blázquez",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0.23,
+          "rendimiento": 0.21,
           "importancia": 0
         },
         {
@@ -13409,7 +13409,7 @@
     {
       "league": "primera",
       "team": "Villarreal",
-      "partidos": 16,
+      "partidos": 17,
       "players": [
         {
           "name": "Péter Gulácsi",
@@ -13422,14 +13422,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 71,
-          "fantasyAvg": 4.4375,
+          "fantasyAvg": 4.176470588235294,
           "valor": 13021176,
           "alias": "Gulácsi",
           "status": "ok",
           "motivo": null,
-          "titular": 0.69,
-          "rendimiento": 4.44,
-          "importancia": 0.69
+          "titular": 0.65,
+          "rendimiento": 4.18,
+          "importancia": 0.65
         },
         {
           "name": "Luiz Júnior",
@@ -13442,9 +13442,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
+          "titular": 0.29,
           "rendimiento": 0,
-          "importancia": 0.19
+          "importancia": 0.17
         },
         {
           "name": "Rubén Gómez",
@@ -13491,13 +13491,13 @@
           "yc": 0,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 22,
-          "fantasyAvg": 1.375,
+          "fantasyPts": 24,
+          "fantasyAvg": 1.411764705882353,
           "valor": 2892564,
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 1.38,
+          "rendimiento": 1.41,
           "importancia": 0
         },
         {
@@ -13516,9 +13516,9 @@
           "alias": "Renato Veiga",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.81,
+          "titular": 0.76,
           "rendimiento": 3.43,
-          "importancia": 0.72
+          "importancia": 0.69
         },
         {
           "name": "Alex Freeman",
@@ -13531,14 +13531,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 77,
-          "fantasyAvg": 4.8125,
+          "fantasyAvg": 4.529411764705882,
           "valor": 16008838,
           "alias": "Freeman",
           "status": "ok",
           "motivo": null,
-          "titular": 0.63,
-          "rendimiento": 4.81,
-          "importancia": 0.63
+          "titular": 0.59,
+          "rendimiento": 4.53,
+          "importancia": 0.59
         },
         {
           "name": "Carlos Romero",
@@ -13550,15 +13550,15 @@
           "yc": 2,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 51,
-          "fantasyAvg": 3.642857142857143,
+          "fantasyPts": 57,
+          "fantasyAvg": 3.8,
           "valor": 9606736,
           "alias": "C. Romero",
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
-          "rendimiento": 3.64,
-          "importancia": 0.51
+          "titular": 0.53,
+          "rendimiento": 3.8,
+          "importancia": 0.5
         },
         {
           "name": "Santiago Mouriño",
@@ -13570,15 +13570,35 @@
           "yc": 3,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 45,
-          "fantasyAvg": 2.8125,
+          "fantasyPts": 46,
+          "fantasyAvg": 2.7058823529411766,
           "valor": 4770419,
           "alias": "Mouriño",
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
-          "rendimiento": 2.81,
-          "importancia": 0.47
+          "titular": 0.53,
+          "rendimiento": 2.71,
+          "importancia": 0.44
+        },
+        {
+          "name": "Sergi Cardona",
+          "pos": "DEF",
+          "apps": 11,
+          "starts": 7,
+          "goals": 0,
+          "assists": 1,
+          "yc": 2,
+          "rc": 0,
+          "fantasyStatus": "ok",
+          "fantasyPts": 42,
+          "fantasyAvg": 2.4705882352941178,
+          "valor": 1396639,
+          "alias": "Cardona",
+          "status": "ok",
+          "motivo": null,
+          "titular": 0.41,
+          "rendimiento": 2.47,
+          "importancia": 0.34
         },
         {
           "name": "Juan Foyth",
@@ -13591,34 +13611,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 32,
-          "fantasyAvg": 4,
+          "fantasyAvg": 3.5555555555555554,
           "valor": 4224803,
           "alias": "Foyth",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 4,
-          "importancia": 0.35
-        },
-        {
-          "name": "Sergi Cardona",
-          "pos": "DEF",
-          "apps": 11,
-          "starts": 7,
-          "goals": 0,
-          "assists": 1,
-          "yc": 2,
-          "rc": 0,
-          "fantasyStatus": "ok",
-          "fantasyPts": 38,
-          "fantasyAvg": 2.375,
-          "valor": 1396639,
-          "alias": "Cardona",
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 2.38,
-          "importancia": 0.35
+          "titular": 0.35,
+          "rendimiento": 3.56,
+          "importancia": 0.32
         },
         {
           "name": "Logan Costa",
@@ -13630,15 +13630,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 44,
-          "fantasyAvg": 2.75,
+          "fantasyPts": 43,
+          "fantasyAvg": 2.5294117647058822,
           "valor": 1741164,
           "alias": "Costa",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 2.75,
-          "importancia": 0.31
+          "titular": 0.35,
+          "rendimiento": 2.53,
+          "importancia": 0.29
         },
         {
           "name": "Pau Navarro",
@@ -13651,14 +13651,14 @@
           "rc": 1,
           "fantasyStatus": "ok",
           "fantasyPts": 15,
-          "fantasyAvg": 1,
+          "fantasyAvg": 0.9375,
           "valor": 1064636,
           "alias": "Pau Navarro",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 1,
-          "importancia": 0.26
+          "titular": 0.35,
+          "rendimiento": 0.94,
+          "importancia": 0.24
         },
         {
           "name": "César Bonafé Ceita",
@@ -13691,14 +13691,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 114,
-          "fantasyAvg": 7.125,
+          "fantasyAvg": 6.705882352941177,
           "valor": 77159548,
           "alias": "Moleiro",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 7.13,
-          "importancia": 0.75
+          "titular": 0.71,
+          "rendimiento": 6.71,
+          "importancia": 0.71
         },
         {
           "name": "Pape Gueye",
@@ -13711,14 +13711,14 @@
           "rc": 1,
           "fantasyStatus": "ok",
           "fantasyPts": 75,
-          "fantasyAvg": 5,
+          "fantasyAvg": 4.6875,
           "valor": 23944862,
           "alias": "Gueye",
           "status": "ok",
           "motivo": null,
-          "titular": 0.75,
-          "rendimiento": 5,
-          "importancia": 0.66
+          "titular": 0.71,
+          "rendimiento": 4.69,
+          "importancia": 0.62
         },
         {
           "name": "Santi Comesaña",
@@ -13729,16 +13729,16 @@
           "assists": 1,
           "yc": 4,
           "rc": 0,
-          "fantasyStatus": "ok",
-          "fantasyPts": 45,
-          "fantasyAvg": 3,
+          "fantasyStatus": "suspended",
+          "fantasyPts": 44,
+          "fantasyAvg": 2.75,
           "valor": 4493096,
           "alias": "Comesaña",
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.69,
-          "rendimiento": 3,
-          "importancia": 0.53
+          "status": "baja",
+          "motivo": "Sancionado",
+          "titular": 0.65,
+          "rendimiento": 2.75,
+          "importancia": 0.5
         },
         {
           "name": "Carlos Macià",
@@ -13751,14 +13751,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 43,
-          "fantasyAvg": 2.6875,
+          "fantasyAvg": 2.5294117647058822,
           "valor": 900108,
           "alias": "Carlos Macià",
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
-          "rendimiento": 2.69,
-          "importancia": 0.33
+          "titular": 0.41,
+          "rendimiento": 2.53,
+          "importancia": 0.31
         },
         {
           "name": "Nathan Saliba",
@@ -13776,7 +13776,7 @@
           "alias": "Saliba",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.19,
+          "titular": 0.18,
           "rendimiento": 2.86,
           "importancia": 0.14
         },
@@ -13811,13 +13811,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 1,
-          "fantasyAvg": 0.16666666666666666,
+          "fantasyAvg": 0.14285714285714285,
           "valor": 704693,
           "alias": "Cheikh Thiam",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0.17,
+          "rendimiento": 0.14,
           "importancia": 0
         },
         {
@@ -13865,15 +13865,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 103,
-          "fantasyAvg": 6.4375,
+          "fantasyPts": 112,
+          "fantasyAvg": 6.588235294117647,
           "valor": 60818148,
           "alias": "Mikautadze",
           "status": "ok",
           "motivo": null,
-          "titular": 0.63,
-          "rendimiento": 6.44,
-          "importancia": 0.63
+          "titular": 0.59,
+          "rendimiento": 6.59,
+          "importancia": 0.59
         },
         {
           "name": "Tajon Buchanan",
@@ -13891,9 +13891,9 @@
           "alias": "Buchanan",
           "status": "baja",
           "motivo": "Lesionado",
-          "titular": 0.63,
+          "titular": 0.59,
           "rendimiento": 3.92,
-          "importancia": 0.53
+          "importancia": 0.49
         },
         {
           "name": "Ayoze Pérez",
@@ -13906,14 +13906,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 69,
-          "fantasyAvg": 4.3125,
+          "fantasyAvg": 4.0588235294117645,
           "valor": 17014860,
           "alias": "Ayoze",
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
-          "rendimiento": 4.31,
-          "importancia": 0.43
+          "titular": 0.47,
+          "rendimiento": 4.06,
+          "importancia": 0.4
         },
         {
           "name": "Nicolas Pépé",
@@ -13925,15 +13925,15 @@
           "yc": 1,
           "rc": 0,
           "fantasyStatus": "ok",
-          "fantasyPts": 67,
-          "fantasyAvg": 5.153846153846154,
+          "fantasyPts": 70,
+          "fantasyAvg": 5,
           "valor": 21500863,
           "alias": "Pepe",
           "status": "ok",
           "motivo": null,
-          "titular": 0.38,
-          "rendimiento": 5.15,
-          "importancia": 0.35
+          "titular": 0.35,
+          "rendimiento": 5,
+          "importancia": 0.32
         },
         {
           "name": "Ilias Akhomach",
@@ -13951,9 +13951,9 @@
           "alias": "I. Akhomach",
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
+          "titular": 0.29,
           "rendimiento": 4.45,
-          "importancia": 0.27
+          "importancia": 0.25
         },
         {
           "name": "Gerard Moreno",
@@ -13966,14 +13966,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 53,
-          "fantasyAvg": 3.7857142857142856,
+          "fantasyAvg": 3.533333333333333,
           "valor": 7477412,
           "alias": "Gerard",
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
-          "rendimiento": 3.79,
-          "importancia": 0.26
+          "titular": 0.29,
+          "rendimiento": 3.53,
+          "importancia": 0.24
         },
         {
           "name": "Tani Oluwaseyi",
@@ -13986,14 +13986,14 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 33,
-          "fantasyAvg": 2.2,
+          "fantasyAvg": 2.0625,
           "valor": 977079,
           "alias": "Oluwaseyi",
           "status": "ok",
           "motivo": null,
-          "titular": 0.31,
-          "rendimiento": 2.2,
-          "importancia": 0.23
+          "titular": 0.29,
+          "rendimiento": 2.06,
+          "importancia": 0.21
         },
         {
           "name": "Joselillo",
@@ -14041,13 +14041,13 @@
           "rc": 0,
           "fantasyStatus": "ok",
           "fantasyPts": 2,
-          "fantasyAvg": 0.2857142857142857,
+          "fantasyAvg": 0.25,
           "valor": 708708,
           "alias": "Nizar El Jmili",
           "status": "ok",
           "motivo": null,
           "titular": 0,
-          "rendimiento": 0.29,
+          "rendimiento": 0.25,
           "importancia": 0
         }
       ]
@@ -15089,7 +15089,7 @@
     {
       "league": "segunda",
       "team": "Burgos",
-      "partidos": 18,
+      "partidos": 19,
       "players": [
         {
           "name": "Ander Cantero",
@@ -15102,9 +15102,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.95,
           "rendimiento": 0,
-          "importancia": 0.6
+          "importancia": 0.57
         },
         {
           "name": "Bruno Alemán",
@@ -15177,9 +15177,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.19,
-          "importancia": 0.83
+          "importancia": 0.79
         },
         {
           "name": "Oier Luengo",
@@ -15192,9 +15192,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0.15,
-          "importancia": 0.61
+          "importancia": 0.58
         },
         {
           "name": "Gregorio Sierra",
@@ -15207,9 +15207,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.78,
+          "titular": 0.74,
           "rendimiento": 0,
-          "importancia": 0.47
+          "importancia": 0.44
         },
         {
           "name": "Ignasi Vilarrasa",
@@ -15222,9 +15222,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
+          "titular": 0.47,
           "rendimiento": 0.05,
-          "importancia": 0.35
+          "importancia": 0.33
         },
         {
           "name": "Álex Lizancos",
@@ -15237,9 +15237,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
+          "titular": 0.53,
           "rendimiento": 0,
-          "importancia": 0.34
+          "importancia": 0.32
         },
         {
           "name": "Brais Martínez",
@@ -15252,9 +15252,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
+          "titular": 0.47,
           "rendimiento": 0,
-          "importancia": 0.3
+          "importancia": 0.28
         },
         {
           "name": "Sergio González",
@@ -15267,9 +15267,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0,
-          "importancia": 0.26
+          "importancia": 0.25
         },
         {
           "name": "Iván Martínez",
@@ -15312,9 +15312,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.3,
-          "importancia": 0.82
+          "importancia": 0.78
         },
         {
           "name": "David González",
@@ -15327,9 +15327,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
+          "titular": 0.53,
           "rendimiento": 0.37,
-          "importancia": 0.56
+          "importancia": 0.53
         },
         {
           "name": "Unai Vencedor",
@@ -15342,9 +15342,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.78,
+          "titular": 0.74,
           "rendimiento": 0,
-          "importancia": 0.47
+          "importancia": 0.44
         },
         {
           "name": "Pablo Galdames",
@@ -15357,9 +15357,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
+          "titular": 0.53,
           "rendimiento": 0.06,
-          "importancia": 0.37
+          "importancia": 0.35
         },
         {
           "name": "José Gragera",
@@ -15372,9 +15372,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0,
-          "importancia": 0.26
+          "importancia": 0.25
         },
         {
           "name": "Saúl del Cerro",
@@ -15387,7 +15387,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0,
           "importancia": 0.13
         },
@@ -15402,7 +15402,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.17,
+          "titular": 0.16,
           "rendimiento": 0,
           "importancia": 0.1
         },
@@ -15462,9 +15462,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 0.25,
-          "importancia": 0.75
+          "importancia": 0.71
         },
         {
           "name": "Alex Fores",
@@ -15477,9 +15477,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0.36,
-          "importancia": 0.59
+          "importancia": 0.56
         },
         {
           "name": "Jon Karrikaburu",
@@ -15492,9 +15492,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0.49,
-          "importancia": 0.39
+          "importancia": 0.37
         },
         {
           "name": "Victor Mollejo",
@@ -15507,9 +15507,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0.05,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Fermín García",
@@ -15561,7 +15561,7 @@
     {
       "league": "segunda",
       "team": "CD Sabadell",
-      "partidos": 18,
+      "partidos": 19,
       "players": [
         {
           "name": "Diego Fuoli",
@@ -15574,9 +15574,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.95,
           "rendimiento": 0,
-          "importancia": 0.6
+          "importancia": 0.57
         },
         {
           "name": "Marc Vidal",
@@ -15634,9 +15634,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.07,
-          "importancia": 0.79
+          "importancia": 0.75
         },
         {
           "name": "Miquel Codina",
@@ -15649,9 +15649,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0.08,
-          "importancia": 0.61
+          "importancia": 0.58
         },
         {
           "name": "José Luis Català Vázquez",
@@ -15664,9 +15664,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0,
-          "importancia": 0.23
+          "importancia": 0.22
         },
         {
           "name": "Gerard Fornés",
@@ -15679,9 +15679,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0,
-          "importancia": 0.2
+          "importancia": 0.19
         },
         {
           "name": "Juan Carlos Lázaro Cervera",
@@ -15694,9 +15694,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Pipa",
@@ -15709,9 +15709,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Roger Farrerons Vila",
@@ -15739,9 +15739,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 0.12,
-          "importancia": 0.81
+          "importancia": 0.77
         },
         {
           "name": "Quadri Liameed",
@@ -15754,9 +15754,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.14,
-          "importancia": 0.76
+          "importancia": 0.72
         },
         {
           "name": "Urri",
@@ -15769,9 +15769,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0.13,
-          "importancia": 0.6
+          "importancia": 0.56
         },
         {
           "name": "Pere Pons",
@@ -15784,9 +15784,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.04,
-          "importancia": 0.57
+          "importancia": 0.54
         },
         {
           "name": "Arthur Bonaldo",
@@ -15799,9 +15799,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0,
-          "importancia": 0.26
+          "importancia": 0.25
         },
         {
           "name": "Alain Ribeiro",
@@ -15844,7 +15844,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0.06,
           "importancia": 0.04
         },
@@ -15859,9 +15859,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Samuel Bauló Mejías",
@@ -15889,9 +15889,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.95,
           "rendimiento": 0.16,
-          "importancia": 0.71
+          "importancia": 0.67
         },
         {
           "name": "Joel Priego",
@@ -15904,9 +15904,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.95,
           "rendimiento": 0.08,
-          "importancia": 0.65
+          "importancia": 0.62
         },
         {
           "name": "Ángel Baena",
@@ -15919,9 +15919,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0.25,
-          "importancia": 0.51
+          "importancia": 0.48
         },
         {
           "name": "Yanis Rahmani",
@@ -15934,9 +15934,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0.05,
-          "importancia": 0.25
+          "importancia": 0.23
         },
         {
           "name": "Nicholas Gioacchini",
@@ -15949,9 +15949,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0.6,
-          "importancia": 0.22
+          "importancia": 0.21
         },
         {
           "name": "Gastón Valles",
@@ -15964,9 +15964,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0.1,
-          "importancia": 0.22
+          "importancia": 0.21
         },
         {
           "name": "Nikolai Óbolo",
@@ -15979,9 +15979,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Patrick Nuamah",
@@ -16610,7 +16610,7 @@
     {
       "league": "segunda",
       "team": "Ceuta",
-      "partidos": 18,
+      "partidos": 19,
       "players": [
         {
           "name": "Guillermo",
@@ -16623,9 +16623,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0,
-          "importancia": 0.37
+          "importancia": 0.35
         },
         {
           "name": "Pedro López",
@@ -16638,9 +16638,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0,
-          "importancia": 0.23
+          "importancia": 0.22
         },
         {
           "name": "Ayoube Akabou",
@@ -16668,9 +16668,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 0.26,
-          "importancia": 0.94
+          "importancia": 0.89
         },
         {
           "name": "Matos",
@@ -16683,9 +16683,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0,
-          "importancia": 0.4
+          "importancia": 0.38
         },
         {
           "name": "Adrián Lapeña Ruíz",
@@ -16698,9 +16698,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0.12,
-          "importancia": 0.26
+          "importancia": 0.25
         },
         {
           "name": "Redru",
@@ -16713,9 +16713,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0,
-          "importancia": 0.23
+          "importancia": 0.22
         },
         {
           "name": "Capa",
@@ -16728,9 +16728,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0,
-          "importancia": 0.23
+          "importancia": 0.22
         },
         {
           "name": "José Antonio Abad",
@@ -16743,9 +16743,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.28,
+          "titular": 0.26,
           "rendimiento": 0,
-          "importancia": 0.17
+          "importancia": 0.16
         },
         {
           "name": "Alex Petxarromán",
@@ -16758,9 +16758,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.28,
+          "titular": 0.26,
           "rendimiento": 0,
-          "importancia": 0.17
+          "importancia": 0.16
         },
         {
           "name": "Daniel Mas Soria",
@@ -16773,7 +16773,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.17,
+          "titular": 0.16,
           "rendimiento": 0,
           "importancia": 0.1
         },
@@ -16818,9 +16818,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.95,
           "rendimiento": 0.09,
-          "importancia": 0.86
+          "importancia": 0.81
         },
         {
           "name": "Yann Bodiger",
@@ -16833,9 +16833,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0.14,
-          "importancia": 0.61
+          "importancia": 0.58
         },
         {
           "name": "Cedric Teguia",
@@ -16848,9 +16848,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0.1,
-          "importancia": 0.39
+          "importancia": 0.37
         },
         {
           "name": "Alejandro Meléndez",
@@ -16863,9 +16863,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0,
-          "importancia": 0.37
+          "importancia": 0.35
         },
         {
           "name": "Marino Illescas",
@@ -16878,9 +16878,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0,
-          "importancia": 0.37
+          "importancia": 0.35
         },
         {
           "name": "Anuar",
@@ -16893,9 +16893,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0.1,
-          "importancia": 0.35
+          "importancia": 0.33
         },
         {
           "name": "Edgar Sevikyan",
@@ -16908,9 +16908,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
+          "titular": 0.53,
           "rendimiento": 0,
-          "importancia": 0.34
+          "importancia": 0.32
         },
         {
           "name": "Joaquín Felipe González Rodríguez",
@@ -16923,9 +16923,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0.12,
-          "importancia": 0.21
+          "importancia": 0.2
         },
         {
           "name": "Gabriel Okoro",
@@ -16938,9 +16938,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0,
-          "importancia": 0.2
+          "importancia": 0.19
         },
         {
           "name": "Mawuli Mensah",
@@ -16968,9 +16968,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Kenneth Mamah",
@@ -17028,9 +17028,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
+          "titular": 0.47,
           "rendimiento": 0.31,
-          "importancia": 0.5
+          "importancia": 0.47
         },
         {
           "name": "Alejandro Camacho",
@@ -17043,9 +17043,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
+          "titular": 0.53,
           "rendimiento": 0.11,
-          "importancia": 0.42
+          "importancia": 0.39
         },
         {
           "name": "Kialy Kone",
@@ -17058,9 +17058,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.28,
+          "titular": 0.26,
           "rendimiento": 0.23,
-          "importancia": 0.25
+          "importancia": 0.23
         },
         {
           "name": "Omar Sadik",
@@ -17073,9 +17073,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.28,
+          "titular": 0.26,
           "rendimiento": 0.05,
-          "importancia": 0.19
+          "importancia": 0.17
         },
         {
           "name": "Umaru",
@@ -17599,7 +17599,7 @@
     {
       "league": "segunda",
       "team": "Córdoba",
-      "partidos": 18,
+      "partidos": 19,
       "players": [
         {
           "name": "Iker Álvarez",
@@ -17612,9 +17612,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0,
-          "importancia": 0.4
+          "importancia": 0.38
         },
         {
           "name": "Guilherme Fernandes",
@@ -17627,9 +17627,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0,
-          "importancia": 0.2
+          "importancia": 0.19
         },
         {
           "name": "Alejandro Arevalo",
@@ -17657,9 +17657,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.4,
-          "importancia": 0.89
+          "importancia": 0.84
         },
         {
           "name": "Rubén González",
@@ -17672,9 +17672,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.12,
-          "importancia": 0.6
+          "importancia": 0.57
         },
         {
           "name": "Daniel Budesca",
@@ -17687,9 +17687,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.78,
+          "titular": 0.74,
           "rendimiento": 0.15,
-          "importancia": 0.59
+          "importancia": 0.55
         },
         {
           "name": "Dani Tasende",
@@ -17702,9 +17702,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.05,
-          "importancia": 0.54
+          "importancia": 0.51
         },
         {
           "name": "Juan Gutiérrez",
@@ -17717,9 +17717,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0,
-          "importancia": 0.37
+          "importancia": 0.35
         },
         {
           "name": "Álex Martín",
@@ -17732,9 +17732,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0,
-          "importancia": 0.26
+          "importancia": 0.25
         },
         {
           "name": "Egoitz Muñoz",
@@ -17747,7 +17747,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0.1,
           "importancia": 0.15
         },
@@ -17762,7 +17762,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.17,
+          "titular": 0.16,
           "rendimiento": 0,
           "importancia": 0.1
         },
@@ -17852,9 +17852,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 0.36,
-          "importancia": 0.94
+          "importancia": 0.89
         },
         {
           "name": "Isma Ruiz",
@@ -17867,9 +17867,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 0.16,
-          "importancia": 0.73
+          "importancia": 0.69
         },
         {
           "name": "Youssouf Diarra",
@@ -17882,9 +17882,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0.11,
-          "importancia": 0.28
+          "importancia": 0.27
         },
         {
           "name": "Damián",
@@ -17897,9 +17897,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Theo Zidane",
@@ -17942,9 +17942,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.66,
-          "importancia": 0.89
+          "importancia": 0.84
         },
         {
           "name": "Cristian Carracedo",
@@ -17957,9 +17957,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.46,
-          "importancia": 0.73
+          "importancia": 0.69
         },
         {
           "name": "Adnane Ghailan",
@@ -17972,9 +17972,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0.3,
-          "importancia": 0.52
+          "importancia": 0.49
         },
         {
           "name": "Salim El Jebari",
@@ -17987,9 +17987,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.17,
+          "titular": 0.16,
           "rendimiento": 0.14,
-          "importancia": 0.12
+          "importancia": 0.11
         },
         {
           "name": "Kevin Villodres",
@@ -18002,7 +18002,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0.17,
           "importancia": 0.04
         },
@@ -18017,7 +18017,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0.17,
           "importancia": 0.04
         },
@@ -18056,7 +18056,7 @@
     {
       "league": "segunda",
       "team": "Eibar",
-      "partidos": 18,
+      "partidos": 19,
       "players": [
         {
           "name": "Jon Mikel Magunagoitia",
@@ -18069,9 +18069,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.95,
           "rendimiento": 0,
-          "importancia": 0.6
+          "importancia": 0.57
         },
         {
           "name": "Luis López",
@@ -18099,9 +18099,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.78,
+          "titular": 0.74,
           "rendimiento": 0.18,
-          "importancia": 0.78
+          "importancia": 0.74
         },
         {
           "name": "Anaitz Arbilla",
@@ -18114,9 +18114,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0,
-          "importancia": 0.53
+          "importancia": 0.5
         },
         {
           "name": "Unai Elgezabel",
@@ -18129,9 +18129,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.72,
+          "titular": 0.68,
           "rendimiento": 0,
-          "importancia": 0.43
+          "importancia": 0.41
         },
         {
           "name": "Juan Bernat",
@@ -18144,9 +18144,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
+          "titular": 0.53,
           "rendimiento": 0,
-          "importancia": 0.34
+          "importancia": 0.32
         },
         {
           "name": "Arana",
@@ -18159,9 +18159,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0,
-          "importancia": 0.2
+          "importancia": 0.19
         },
         {
           "name": "Sergio Cubero",
@@ -18174,9 +18174,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0.07,
-          "importancia": 0.17
+          "importancia": 0.16
         },
         {
           "name": "Jair Amador Silos",
@@ -18189,9 +18189,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Imanol García de Albéniz",
@@ -18204,9 +18204,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Oier Llorente",
@@ -18249,9 +18249,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 0.28,
-          "importancia": 0.86
+          "importancia": 0.81
         },
         {
           "name": "Jon Guruzeta",
@@ -18264,24 +18264,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.78,
+          "titular": 0.74,
           "rendimiento": 0.36,
-          "importancia": 0.78
-        },
-        {
-          "name": "Jon Magunacelaya",
-          "pos": "MED",
-          "apps": 15,
-          "starts": 12,
-          "goals": 3,
-          "assists": 2,
-          "yc": 0,
-          "rc": 1,
-          "status": "ok",
-          "motivo": null,
-          "titular": 0.67,
-          "rendimiento": 0.29,
-          "importancia": 0.62
+          "importancia": 0.74
         },
         {
           "name": "Aleix Garrido",
@@ -18294,9 +18279,24 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.09,
-          "importancia": 0.62
+          "importancia": 0.59
+        },
+        {
+          "name": "Jon Magunacelaya",
+          "pos": "MED",
+          "apps": 15,
+          "starts": 12,
+          "goals": 3,
+          "assists": 2,
+          "yc": 0,
+          "rc": 1,
+          "status": "ok",
+          "motivo": null,
+          "titular": 0.63,
+          "rendimiento": 0.29,
+          "importancia": 0.58
         },
         {
           "name": "Iván Gil",
@@ -18309,9 +18309,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0.28,
-          "importancia": 0.4
+          "importancia": 0.38
         },
         {
           "name": "Peru Nolaskoain",
@@ -18324,9 +18324,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0,
-          "importancia": 0.23
+          "importancia": 0.22
         },
         {
           "name": "Sergio Álvarez",
@@ -18339,7 +18339,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.17,
+          "titular": 0.16,
           "rendimiento": 0,
           "importancia": 0.1
         },
@@ -18384,9 +18384,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.34,
-          "importancia": 0.83
+          "importancia": 0.79
         },
         {
           "name": "Jon Bautista",
@@ -18399,9 +18399,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0.1,
-          "importancia": 0.44
+          "importancia": 0.42
         },
         {
           "name": "Javier Martón",
@@ -18414,9 +18414,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0.2,
-          "importancia": 0.33
+          "importancia": 0.31
         },
         {
           "name": "Pejiño",
@@ -18429,9 +18429,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.17,
+          "titular": 0.16,
           "rendimiento": 0.15,
-          "importancia": 0.13
+          "importancia": 0.12
         },
         {
           "name": "Eric Pérez",
@@ -18444,9 +18444,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Elijah Gift",
@@ -18459,9 +18459,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Carlos Lumbreras",
@@ -19397,7 +19397,7 @@
     {
       "league": "segunda",
       "team": "Girona",
-      "partidos": 18,
+      "partidos": 19,
       "players": [
         {
           "name": "Paulo Gazzaniga",
@@ -19410,9 +19410,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.95,
           "rendimiento": 0.04,
-          "importancia": 1
+          "importancia": 0.95
         },
         {
           "name": "Sergi Puig",
@@ -19470,9 +19470,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.94,
+          "titular": 0.89,
           "rendimiento": 0.14,
-          "importancia": 0.94
+          "importancia": 0.89
         },
         {
           "name": "Alejandro Francés",
@@ -19485,9 +19485,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0,
-          "importancia": 0.5
+          "importancia": 0.47
         },
         {
           "name": "David López",
@@ -19500,9 +19500,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.78,
+          "titular": 0.74,
           "rendimiento": 0,
-          "importancia": 0.47
+          "importancia": 0.44
         },
         {
           "name": "Holmes Zamorano",
@@ -19515,9 +19515,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0.13,
-          "importancia": 0.43
+          "importancia": 0.41
         },
         {
           "name": "Mateu Morey",
@@ -19530,9 +19530,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
+          "titular": 0.47,
           "rendimiento": 0.07,
-          "importancia": 0.4
+          "importancia": 0.38
         },
         {
           "name": "Javier Boñar",
@@ -19545,9 +19545,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0.07,
-          "importancia": 0.18
+          "importancia": 0.17
         },
         {
           "name": "Abdul Mumin",
@@ -19635,9 +19635,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.1,
-          "importancia": 0.62
+          "importancia": 0.58
         },
         {
           "name": "Izan González",
@@ -19650,9 +19650,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.06,
-          "importancia": 0.58
+          "importancia": 0.55
         },
         {
           "name": "Yáser Asprilla",
@@ -19665,9 +19665,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
+          "titular": 0.47,
           "rendimiento": 0.43,
-          "importancia": 0.5
+          "importancia": 0.47
         },
         {
           "name": "Unai Hernandez",
@@ -19680,9 +19680,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.39,
+          "titular": 0.37,
           "rendimiento": 0.23,
-          "importancia": 0.32
+          "importancia": 0.3
         },
         {
           "name": "Donny van de Beek",
@@ -19695,9 +19695,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0.25,
-          "importancia": 0.18
+          "importancia": 0.17
         },
         {
           "name": "Ivan Ruiz Morante",
@@ -19710,9 +19710,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.28,
+          "titular": 0.26,
           "rendimiento": 0.06,
-          "importancia": 0.18
+          "importancia": 0.17
         },
         {
           "name": "Lancinet Kourouma",
@@ -19740,9 +19740,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.72,
+          "titular": 0.68,
           "rendimiento": 0.65,
-          "importancia": 0.72
+          "importancia": 0.68
         },
         {
           "name": "Carles Pérez",
@@ -19755,9 +19755,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0.25,
-          "importancia": 0.51
+          "importancia": 0.47
         },
         {
           "name": "Abel Ruiz",
@@ -19770,9 +19770,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
+          "titular": 0.47,
           "rendimiento": 0.31,
-          "importancia": 0.4
+          "importancia": 0.37
         },
         {
           "name": "Bryan Gil",
@@ -19785,9 +19785,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0.11,
-          "importancia": 0.22
+          "importancia": 0.21
         },
         {
           "name": "Oleksandr Pishchur",
@@ -19800,9 +19800,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0.18,
-          "importancia": 0.16
+          "importancia": 0.15
         },
         {
           "name": "Javier Sarasa",
@@ -19830,7 +19830,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0.5,
           "importancia": 0.05
         },
@@ -19845,9 +19845,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Cristhian Stuani",
@@ -20326,7 +20326,7 @@
     {
       "league": "segunda",
       "team": "Las Palmas",
-      "partidos": 18,
+      "partidos": 19,
       "players": [
         {
           "name": "Caro",
@@ -20339,9 +20339,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 1,
+          "titular": 0.95,
           "rendimiento": 0,
-          "importancia": 0.6
+          "importancia": 0.57
         },
         {
           "name": "Jorge Valverde",
@@ -20399,9 +20399,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.28,
-          "importancia": 0.84
+          "importancia": 0.79
         },
         {
           "name": "Álex Suárez",
@@ -20414,9 +20414,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.07,
-          "importancia": 0.57
+          "importancia": 0.54
         },
         {
           "name": "Juanma Herzog",
@@ -20429,9 +20429,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0,
-          "importancia": 0.5
+          "importancia": 0.47
         },
         {
           "name": "Giovanni Bonfanti",
@@ -20444,9 +20444,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.5,
+          "titular": 0.47,
           "rendimiento": 0,
-          "importancia": 0.3
+          "importancia": 0.28
         },
         {
           "name": "Adrián Rodríguez Del Rosario",
@@ -20459,9 +20459,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0,
-          "importancia": 0.2
+          "importancia": 0.19
         },
         {
           "name": "Andrés Rodríguez",
@@ -20474,9 +20474,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.28,
+          "titular": 0.26,
           "rendimiento": 0.07,
-          "importancia": 0.19
+          "importancia": 0.18
         },
         {
           "name": "Enrique Clemente",
@@ -20579,9 +20579,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.78,
+          "titular": 0.74,
           "rendimiento": 0.34,
-          "importancia": 0.78
+          "importancia": 0.74
         },
         {
           "name": "Manu Fuster",
@@ -20594,9 +20594,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.21,
-          "importancia": 0.7
+          "importancia": 0.67
         },
         {
           "name": "Enzo Loiodice",
@@ -20609,9 +20609,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.09,
-          "importancia": 0.59
+          "importancia": 0.56
         },
         {
           "name": "Kirian Rodríguez",
@@ -20624,9 +20624,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.04,
-          "importancia": 0.58
+          "importancia": 0.54
         },
         {
           "name": "Iñaki González",
@@ -20639,9 +20639,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0.13,
-          "importancia": 0.25
+          "importancia": 0.24
         },
         {
           "name": "Elias Romero",
@@ -20669,9 +20669,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0.25,
-          "importancia": 0.05
+          "importancia": 0.04
         },
         {
           "name": "Sergio Ruiz",
@@ -20684,9 +20684,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Aboubacar Bassinga",
@@ -20699,9 +20699,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Sergio Viera García",
@@ -20714,9 +20714,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Viti",
@@ -20804,9 +20804,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.4,
-          "importancia": 0.89
+          "importancia": 0.84
         },
         {
           "name": "Jesé",
@@ -20819,9 +20819,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.34,
-          "importancia": 0.78
+          "importancia": 0.74
         },
         {
           "name": "Jefté",
@@ -20834,9 +20834,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0.28,
-          "importancia": 0.29
+          "importancia": 0.28
         },
         {
           "name": "Sandro",
@@ -20849,9 +20849,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0.24,
-          "importancia": 0.05
+          "importancia": 0.04
         },
         {
           "name": "Adam Arvelo",
@@ -22941,7 +22941,7 @@
     {
       "league": "segunda",
       "team": "Real Sociedad II",
-      "partidos": 18,
+      "partidos": 19,
       "players": [
         {
           "name": "Aitor Fraga",
@@ -22954,9 +22954,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.72,
+          "titular": 0.68,
           "rendimiento": 0,
-          "importancia": 0.43
+          "importancia": 0.41
         },
         {
           "name": "Lander Olasagasti",
@@ -22969,9 +22969,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.28,
+          "titular": 0.26,
           "rendimiento": 0,
-          "importancia": 0.17
+          "importancia": 0.16
         },
         {
           "name": "Theo Folgado",
@@ -23014,9 +23014,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.83,
+          "titular": 0.79,
           "rendimiento": 0.07,
-          "importancia": 0.65
+          "importancia": 0.62
         },
         {
           "name": "Jon Balda",
@@ -23029,9 +23029,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.72,
+          "titular": 0.68,
           "rendimiento": 0.11,
-          "importancia": 0.64
+          "importancia": 0.61
         },
         {
           "name": "Iñaki Rupérez",
@@ -23044,9 +23044,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
+          "titular": 0.53,
           "rendimiento": 0.15,
-          "importancia": 0.56
+          "importancia": 0.53
         },
         {
           "name": "Iker Calderon",
@@ -23059,9 +23059,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.56,
+          "titular": 0.53,
           "rendimiento": 0,
-          "importancia": 0.34
+          "importancia": 0.32
         },
         {
           "name": "Jon Garro",
@@ -23074,9 +23074,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0,
-          "importancia": 0.26
+          "importancia": 0.25
         },
         {
           "name": "Luken Beitia",
@@ -23089,9 +23089,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0,
-          "importancia": 0.2
+          "importancia": 0.19
         },
         {
           "name": "Unax Agote",
@@ -23104,9 +23104,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0,
-          "importancia": 0.2
+          "importancia": 0.19
         },
         {
           "name": "Iker Ropero",
@@ -23119,7 +23119,7 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.22,
+          "titular": 0.21,
           "rendimiento": 0,
           "importancia": 0.13
         },
@@ -23179,9 +23179,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0.22,
-          "importancia": 0.67
+          "importancia": 0.63
         },
         {
           "name": "Tomás Carbonell",
@@ -23194,9 +23194,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.08,
-          "importancia": 0.66
+          "importancia": 0.63
         },
         {
           "name": "Ibai Aguirre",
@@ -23209,9 +23209,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0,
-          "importancia": 0.37
+          "importancia": 0.35
         },
         {
           "name": "Alex Lebarbier",
@@ -23224,9 +23224,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0.09,
-          "importancia": 0.34
+          "importancia": 0.32
         },
         {
           "name": "Jon Eceizabarrena",
@@ -23284,9 +23284,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.89,
+          "titular": 0.84,
           "rendimiento": 0.39,
-          "importancia": 0.89
+          "importancia": 0.84
         },
         {
           "name": "Lander Astiazarán",
@@ -23299,9 +23299,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.67,
+          "titular": 0.63,
           "rendimiento": 0.29,
-          "importancia": 0.6
+          "importancia": 0.57
         },
         {
           "name": "Gorka Carrera",
@@ -23314,9 +23314,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.61,
+          "titular": 0.58,
           "rendimiento": 0.2,
-          "importancia": 0.49
+          "importancia": 0.47
         },
         {
           "name": "Javier Soroeta",
@@ -23329,9 +23329,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.33,
+          "titular": 0.32,
           "rendimiento": 0.25,
-          "importancia": 0.28
+          "importancia": 0.27
         },
         {
           "name": "Alex Marchal",
@@ -23344,9 +23344,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.44,
+          "titular": 0.42,
           "rendimiento": 0,
-          "importancia": 0.26
+          "importancia": 0.25
         },
         {
           "name": "Arkaitz Mariezkurrena",
@@ -23359,9 +23359,9 @@
           "rc": 1,
           "status": "ok",
           "motivo": null,
-          "titular": 0.28,
+          "titular": 0.26,
           "rendimiento": 0.19,
-          "importancia": 0.22
+          "importancia": 0.21
         },
         {
           "name": "Sydney Osazuwa",
@@ -23374,9 +23374,9 @@
           "rc": 0,
           "status": "ok",
           "motivo": null,
-          "titular": 0.06,
+          "titular": 0.05,
           "rendimiento": 0,
-          "importancia": 0.04
+          "importancia": 0.03
         },
         {
           "name": "Ekain Orobengoa",

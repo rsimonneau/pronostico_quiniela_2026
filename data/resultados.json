@@ -1,5 +1,93 @@
 [
   {
+    "id": "fd_564793",
+    "league": "primera",
+    "date": "2026-12-19T20:00:00Z",
+    "round": "Jornada 17",
+    "home": "FC Barcelona",
+    "away": "Real Sociedad de Fútbol",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "fd_564792",
+    "league": "primera",
+    "date": "2026-12-19T17:30:00Z",
+    "round": "Jornada 17",
+    "home": "CA Osasuna",
+    "away": "Villarreal CF",
+    "golesLocal": 1,
+    "golesVisitante": 3,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883084",
+    "league": "segunda",
+    "date": "2026-12-19T17:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Burgos",
+    "away": "Girona",
+    "golesLocal": 3,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401882285",
+    "league": "segunda",
+    "date": "2026-12-19T17:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Real Sociedad II",
+    "away": "Córdoba",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "fd_564791",
+    "league": "primera",
+    "date": "2026-12-19T15:15:00Z",
+    "round": "Jornada 17",
+    "home": "Valencia CF",
+    "away": "RCD Espanyol de Barcelona",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "espn_401883083",
+    "league": "segunda",
+    "date": "2026-12-19T15:15Z",
+    "round": "Semana 2026-12-14",
+    "home": "Ceuta",
+    "away": "Eibar",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
+    "id": "fd_564797",
+    "league": "primera",
+    "date": "2026-12-19T13:00:00Z",
+    "round": "Jornada 17",
+    "home": "Sevilla FC",
+    "away": "Real Racing Club de Santander",
+    "golesLocal": 4,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401883082",
+    "league": "segunda",
+    "date": "2026-12-19T13:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "CD Sabadell",
+    "away": "Las Palmas",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "espn_401882466",
     "league": "liga_f",
     "date": "2026-12-16T19:00Z",
