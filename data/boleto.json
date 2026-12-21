@@ -1,6 +1,6 @@
 {
   "fuente": "https://www.laranadetrespatas.com/quiniela-inteligente",
-  "actualizado": "2026-12-21T15:02:22.938Z",
+  "actualizado": "2026-12-21T23:33:41.625Z",
   "jornada": 32,
   "fechaSorteo": "2026-12-24",
   "partidos": [
@@ -13,7 +13,11 @@
         "2": 0.31,
         "X": 0.28
       },
-      "lae": null,
+      "lae": {
+        "1": 0.53,
+        "2": 0.21,
+        "X": 0.26
+      },
       "league": null,
       "fixtureId": null,
       "home": "ASTON VILLA",
@@ -29,7 +33,11 @@
         "2": 0.22,
         "X": 0.27
       },
-      "lae": null,
+      "lae": {
+        "1": 0.58,
+        "2": 0.18,
+        "X": 0.24
+      },
       "league": null,
       "fixtureId": null,
       "home": "EVERTON",
@@ -41,11 +49,15 @@
       "local": "FULHAM",
       "visitante": "BRIGHTON",
       "casas": {
-        "1": 0.26,
-        "2": 0.47,
-        "X": 0.27
+        "1": 0.24,
+        "2": 0.5,
+        "X": 0.26
       },
-      "lae": null,
+      "lae": {
+        "1": 0.31,
+        "2": 0.41,
+        "X": 0.28
+      },
       "league": null,
       "fixtureId": null,
       "home": "FULHAM",
@@ -57,11 +69,15 @@
       "local": "IPSWICH TOWN",
       "visitante": "BRENTFORD",
       "casas": {
-        "1": 0.23,
-        "2": 0.53,
-        "X": 0.24
+        "1": 0.22,
+        "2": 0.55,
+        "X": 0.23
       },
-      "lae": null,
+      "lae": {
+        "1": 0.32,
+        "2": 0.43,
+        "X": 0.25
+      },
       "league": null,
       "fixtureId": null,
       "home": "IPSWICH TOWN",
@@ -73,11 +89,15 @@
       "local": "TOTTENHAM",
       "visitante": "BOURNEMOUTH",
       "casas": {
-        "1": 0.44,
-        "2": 0.29,
+        "1": 0.43,
+        "2": 0.3,
         "X": 0.27
       },
-      "lae": null,
+      "lae": {
+        "1": 0.52,
+        "2": 0.22,
+        "X": 0.26
+      },
       "league": null,
       "fixtureId": null,
       "home": "TOTTENHAM",
@@ -93,7 +113,11 @@
         "2": 0.63,
         "X": 0.22
       },
-      "lae": null,
+      "lae": {
+        "1": 0.26,
+        "2": 0.53,
+        "X": 0.21
+      },
       "league": null,
       "fixtureId": null,
       "home": "HULL CITY",
@@ -109,7 +133,11 @@
         "2": 0.51,
         "X": 0.24
       },
-      "lae": null,
+      "lae": {
+        "1": 0.29,
+        "2": 0.45,
+        "X": 0.26
+      },
       "league": null,
       "fixtureId": null,
       "home": "NEWCASTLE",
@@ -121,11 +149,15 @@
       "local": "COVENTRY",
       "visitante": "CHELSEA",
       "casas": {
-        "1": 0.22,
-        "2": 0.55,
-        "X": 0.23
+        "1": 0.21,
+        "2": 0.57,
+        "X": 0.22
       },
-      "lae": null,
+      "lae": {
+        "1": 0.26,
+        "2": 0.54,
+        "X": 0.2
+      },
       "league": null,
       "fixtureId": null,
       "home": "COVENTRY",
@@ -141,7 +173,11 @@
         "2": 0.29,
         "X": 0.26
       },
-      "lae": null,
+      "lae": {
+        "1": 0.5,
+        "2": 0.21,
+        "X": 0.29
+      },
       "league": null,
       "fixtureId": null,
       "home": "MANCHESTER UNITED",
@@ -153,11 +189,15 @@
       "local": "CELTIC",
       "visitante": "MOTHERWELL",
       "casas": {
-        "1": 0.74,
+        "1": 0.75,
         "2": 0.1,
-        "X": 0.16
+        "X": 0.15
       },
-      "lae": null,
+      "lae": {
+        "1": 0.65,
+        "2": 0.16,
+        "X": 0.19
+      },
       "league": null,
       "fixtureId": null,
       "home": "CELTIC",
@@ -173,7 +213,11 @@
         "2": 0.34,
         "X": 0.25
       },
-      "lae": null,
+      "lae": {
+        "1": 0.45,
+        "2": 0.28,
+        "X": 0.27
+      },
       "league": null,
       "fixtureId": null,
       "home": "DUNDEE",
@@ -185,11 +229,15 @@
       "local": "FALKIRK",
       "visitante": "DUNDEE UNITED",
       "casas": {
-        "1": 0.35,
-        "2": 0.4,
-        "X": 0.25
+        "1": 0.36,
+        "2": 0.38,
+        "X": 0.26
       },
-      "lae": null,
+      "lae": {
+        "1": 0.37,
+        "2": 0.29,
+        "X": 0.34
+      },
       "league": null,
       "fixtureId": null,
       "home": "FALKIRK",
@@ -201,11 +249,15 @@
       "local": "ST. JOHNSTONE",
       "visitante": "ABERDEEN",
       "casas": {
-        "1": 0.4,
+        "1": 0.39,
         "2": 0.34,
-        "X": 0.26
+        "X": 0.27
       },
-      "lae": null,
+      "lae": {
+        "1": 0.42,
+        "2": 0.28,
+        "X": 0.3
+      },
       "league": null,
       "fixtureId": null,
       "home": "ST. JOHNSTONE",
@@ -217,11 +269,15 @@
       "local": "KILMARNOCK",
       "visitante": "RANGERS",
       "casas": {
-        "1": 0.1,
-        "2": 0.74,
-        "X": 0.16
+        "1": 0.14,
+        "2": 0.67,
+        "X": 0.19
       },
-      "lae": null,
+      "lae": {
+        "1": 0.27,
+        "2": 0.53,
+        "X": 0.2
+      },
       "league": null,
       "fixtureId": null,
       "home": "KILMARNOCK",
@@ -249,7 +305,20 @@
           "M": 0.34
         }
       },
-      "laeGoles": null,
+      "laeGoles": {
+        "local": {
+          "0": 0.18,
+          "1": 0.52,
+          "2": 0.2,
+          "M": 0.1
+        },
+        "visitante": {
+          "0": 0.15,
+          "1": 0.31,
+          "2": 0.31,
+          "M": 0.23
+        }
+      },
       "league": null,
       "fixtureId": null,
       "home": "CRYSTAL PALACE",
