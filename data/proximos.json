@@ -1,1 +1,66 @@
-[]
+[
+  {
+    "id": "fd_564807",
+    "league": "primera",
+    "date": "2027-01-02T13:00:00Z",
+    "round": "Jornada 18",
+    "home": "Rayo Vallecano de Madrid",
+    "away": "Club Atlético de Madrid"
+  },
+  {
+    "id": "espn_401883077",
+    "league": "segunda",
+    "date": "2027-01-02T13:00Z",
+    "round": "Semana 2026-12-28",
+    "home": "Eibar",
+    "away": "Real Sociedad II"
+  },
+  {
+    "id": "fd_564800",
+    "league": "primera",
+    "date": "2027-01-02T15:15:00Z",
+    "round": "Jornada 18",
+    "home": "Levante UD",
+    "away": "Valencia CF"
+  },
+  {
+    "id": "espn_401883075",
+    "league": "segunda",
+    "date": "2027-01-02T15:15Z",
+    "round": "Semana 2026-12-28",
+    "home": "Girona",
+    "away": "CD Sabadell"
+  },
+  {
+    "id": "fd_564799",
+    "league": "primera",
+    "date": "2027-01-02T17:30:00Z",
+    "round": "Jornada 18",
+    "home": "Real Sociedad de Fútbol",
+    "away": "CA Osasuna"
+  },
+  {
+    "id": "espn_401882284",
+    "league": "segunda",
+    "date": "2027-01-02T17:30Z",
+    "round": "Semana 2026-12-28",
+    "home": "Real Valladolid",
+    "away": "Burgos"
+  },
+  {
+    "id": "fd_564805",
+    "league": "primera",
+    "date": "2027-01-02T20:00:00Z",
+    "round": "Jornada 18",
+    "home": "RCD Espanyol de Barcelona",
+    "away": "FC Barcelona"
+  },
+  {
+    "id": "espn_401883074",
+    "league": "segunda",
+    "date": "2027-01-02T20:00Z",
+    "round": "Semana 2026-12-28",
+    "home": "Granada",
+    "away": "Almería"
+  }
+]
