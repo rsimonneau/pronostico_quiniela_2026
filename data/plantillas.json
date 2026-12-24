@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-24T13:45:21.307Z",
+  "actualizado": "2026-12-24T21:58:00.121Z",
   "avisos": [],
   "equipos": [
     {
@@ -682,13 +682,13 @@
           "assists": 0,
           "yc": 2,
           "rc": 1,
-          "fantasyStatus": "ok",
+          "fantasyStatus": "injured",
           "fantasyPts": 96,
           "fantasyAvg": 6,
           "valor": 39558073,
           "alias": "Laporte",
-          "status": "ok",
-          "motivo": null,
+          "status": "baja",
+          "motivo": "Lesionado",
           "titular": 0.82,
           "rendimiento": 6,
           "importancia": 0.82
