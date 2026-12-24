@@ -1,6 +1,352 @@
 [
   {
     "fuente": "https://www.laranadetrespatas.com/quiniela-inteligente",
+    "actualizado": "2026-12-24T13:45:22.890Z",
+    "jornada": 32,
+    "fechaSorteo": "2026-12-31",
+    "partidos": [
+      {
+        "n": 1,
+        "local": "ASTON VILLA",
+        "visitante": "LEEDS",
+        "casas": {
+          "1": 0.43,
+          "2": 0.29,
+          "X": 0.28
+        },
+        "lae": {
+          "1": 0.61,
+          "2": 0.16,
+          "X": 0.23
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "ASTON VILLA",
+        "away": "LEEDS",
+        "date": null
+      },
+      {
+        "n": 2,
+        "local": "EVERTON",
+        "visitante": "SUNDERLAND",
+        "casas": {
+          "1": 0.51,
+          "2": 0.22,
+          "X": 0.27
+        },
+        "lae": {
+          "1": 0.65,
+          "2": 0.12,
+          "X": 0.23
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "EVERTON",
+        "away": "SUNDERLAND",
+        "date": null
+      },
+      {
+        "n": 3,
+        "local": "FULHAM",
+        "visitante": "BRIGHTON",
+        "casas": {
+          "1": 0.24,
+          "2": 0.5,
+          "X": 0.26
+        },
+        "lae": {
+          "1": 0.19,
+          "2": 0.59,
+          "X": 0.22
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "FULHAM",
+        "away": "BRIGHTON",
+        "date": null
+      },
+      {
+        "n": 4,
+        "local": "IPSWICH TOWN",
+        "visitante": "BRENTFORD",
+        "casas": {
+          "1": 0.21,
+          "2": 0.56,
+          "X": 0.23
+        },
+        "lae": {
+          "1": 0.17,
+          "2": 0.64,
+          "X": 0.19
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "IPSWICH TOWN",
+        "away": "BRENTFORD",
+        "date": null
+      },
+      {
+        "n": 5,
+        "local": "TOTTENHAM",
+        "visitante": "BOURNEMOUTH",
+        "casas": {
+          "1": 0.43,
+          "2": 0.3,
+          "X": 0.27
+        },
+        "lae": {
+          "1": 0.59,
+          "2": 0.16,
+          "X": 0.25
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "TOTTENHAM",
+        "away": "BOURNEMOUTH",
+        "date": null
+      },
+      {
+        "n": 6,
+        "local": "HULL CITY",
+        "visitante": "LIVERPOOL",
+        "casas": {
+          "1": 0.15,
+          "2": 0.63,
+          "X": 0.22
+        },
+        "lae": {
+          "1": 0.14,
+          "2": 0.69,
+          "X": 0.17
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "HULL CITY",
+        "away": "LIVERPOOL",
+        "date": null
+      },
+      {
+        "n": 7,
+        "local": "NEWCASTLE",
+        "visitante": "MANCHESTER CITY",
+        "casas": {
+          "1": 0.25,
+          "2": 0.51,
+          "X": 0.24
+        },
+        "lae": {
+          "1": 0.2,
+          "2": 0.58,
+          "X": 0.22
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "NEWCASTLE",
+        "away": "MANCHESTER CITY",
+        "date": null
+      },
+      {
+        "n": 8,
+        "local": "COVENTRY",
+        "visitante": "CHELSEA",
+        "casas": {
+          "1": 0.21,
+          "2": 0.57,
+          "X": 0.22
+        },
+        "lae": {
+          "1": 0.13,
+          "2": 0.72,
+          "X": 0.15
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "COVENTRY",
+        "away": "CHELSEA",
+        "date": null
+      },
+      {
+        "n": 9,
+        "local": "MANCHESTER UNITED",
+        "visitante": "NOTTINGHAM FOREST",
+        "casas": {
+          "1": 0.47,
+          "2": 0.28,
+          "X": 0.25
+        },
+        "lae": {
+          "1": 0.57,
+          "2": 0.19,
+          "X": 0.24
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "MANCHESTER UNITED",
+        "away": "NOTTINGHAM FOREST",
+        "date": null
+      },
+      {
+        "n": 10,
+        "local": "CELTIC",
+        "visitante": "MOTHERWELL",
+        "casas": {
+          "1": 0.78,
+          "2": 0.09,
+          "X": 0.13
+        },
+        "lae": {
+          "1": 0.82,
+          "2": 0.08,
+          "X": 0.1
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "CELTIC",
+        "away": "MOTHERWELL",
+        "date": null
+      },
+      {
+        "n": 11,
+        "local": "DUNDEE",
+        "visitante": "ST. MIRREN",
+        "casas": {
+          "1": 0.41,
+          "2": 0.34,
+          "X": 0.25
+        },
+        "lae": {
+          "1": 0.46,
+          "2": 0.24,
+          "X": 0.3
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "DUNDEE",
+        "away": "ST. MIRREN",
+        "date": null
+      },
+      {
+        "n": 12,
+        "local": "FALKIRK",
+        "visitante": "DUNDEE UNITED",
+        "casas": {
+          "1": 0.36,
+          "2": 0.38,
+          "X": 0.26
+        },
+        "lae": {
+          "1": 0.38,
+          "2": 0.29,
+          "X": 0.33
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "FALKIRK",
+        "away": "DUNDEE UNITED",
+        "date": null
+      },
+      {
+        "n": 13,
+        "local": "ST. JOHNSTONE",
+        "visitante": "ABERDEEN",
+        "casas": {
+          "1": 0.39,
+          "2": 0.34,
+          "X": 0.27
+        },
+        "lae": {
+          "1": 0.5,
+          "2": 0.24,
+          "X": 0.26
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "ST. JOHNSTONE",
+        "away": "ABERDEEN",
+        "date": null
+      },
+      {
+        "n": 14,
+        "local": "KILMARNOCK",
+        "visitante": "RANGERS",
+        "casas": {
+          "1": 0.11,
+          "2": 0.72,
+          "X": 0.17
+        },
+        "lae": {
+          "1": 0.13,
+          "2": 0.75,
+          "X": 0.12
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "KILMARNOCK",
+        "away": "RANGERS",
+        "date": null
+      },
+      {
+        "n": 15,
+        "local": "CRYSTAL PALACE",
+        "visitante": "ARSENAL",
+        "pleno": true,
+        "casas": null,
+        "lae": null,
+        "casasGoles": {
+          "local": {
+            "0": 0.42,
+            "1": 0.36,
+            "2": 0.16,
+            "M": 0.06
+          },
+          "visitante": {
+            "0": 0.13,
+            "1": 0.26,
+            "2": 0.27,
+            "M": 0.34
+          }
+        },
+        "laeGoles": {
+          "local": {
+            "0": 0.24,
+            "1": 0.56,
+            "2": 0.15,
+            "M": 0.05
+          },
+          "visitante": {
+            "0": 0.06,
+            "1": 0.14,
+            "2": 0.34,
+            "M": 0.46
+          }
+        },
+        "league": null,
+        "fixtureId": null,
+        "home": "CRYSTAL PALACE",
+        "away": "ARSENAL",
+        "date": null
+      }
+    ],
+    "avisos": [
+      "Partido 1 (ASTON VILLA - LEEDS) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 2 (EVERTON - SUNDERLAND) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 3 (FULHAM - BRIGHTON) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 4 (IPSWICH TOWN - BRENTFORD) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 5 (TOTTENHAM - BOURNEMOUTH) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 6 (HULL CITY - LIVERPOOL) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 7 (NEWCASTLE - MANCHESTER CITY) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 8 (COVENTRY - CHELSEA) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 9 (MANCHESTER UNITED - NOTTINGHAM FOREST) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 10 (CELTIC - MOTHERWELL) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 11 (DUNDEE - ST. MIRREN) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 12 (FALKIRK - DUNDEE UNITED) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 13 (ST. JOHNSTONE - ABERDEEN) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 14 (KILMARNOCK - RANGERS) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
+      "Partido 15 (CRYSTAL PALACE - ARSENAL) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\"."
+    ]
+  },
+  {
+    "fuente": "https://www.laranadetrespatas.com/quiniela-inteligente",
     "actualizado": "2026-12-23T21:55:42.460Z",
     "jornada": 32,
     "fechaSorteo": "2026-12-24",

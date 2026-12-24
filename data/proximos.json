@@ -62,5 +62,85 @@
     "round": "Semana 2026-12-28",
     "home": "Granada",
     "away": "Almería"
+  },
+  {
+    "id": "fd_564806",
+    "league": "primera",
+    "date": "2027-01-03T13:00:00Z",
+    "round": "Jornada 18",
+    "home": "Villarreal CF",
+    "away": "Sevilla FC"
+  },
+  {
+    "id": "espn_401883078",
+    "league": "segunda",
+    "date": "2027-01-03T13:00Z",
+    "round": "Semana 2026-12-28",
+    "home": "Córdoba",
+    "away": "FC Andorra"
+  },
+  {
+    "id": "fd_564798",
+    "league": "primera",
+    "date": "2027-01-03T15:15:00Z",
+    "round": "Jornada 18",
+    "home": "Real Madrid CF",
+    "away": "Getafe CF"
+  },
+  {
+    "id": "espn_401883079",
+    "league": "segunda",
+    "date": "2027-01-03T15:15Z",
+    "round": "Semana 2026-12-28",
+    "home": "Cádiz",
+    "away": "Albacete"
+  },
+  {
+    "id": "fd_564801",
+    "league": "primera",
+    "date": "2027-01-03T17:30:00Z",
+    "round": "Jornada 18",
+    "home": "Real Racing Club de Santander",
+    "away": "Athletic Club"
+  },
+  {
+    "id": "fd_564802",
+    "league": "primera",
+    "date": "2027-01-03T17:30:00Z",
+    "round": "Jornada 18",
+    "home": "Málaga CF",
+    "away": "Elche CF"
+  },
+  {
+    "id": "espn_401883073",
+    "league": "segunda",
+    "date": "2027-01-03T17:30Z",
+    "round": "Semana 2026-12-28",
+    "home": "Las Palmas",
+    "away": "Tenerife"
+  },
+  {
+    "id": "espn_401883071",
+    "league": "segunda",
+    "date": "2027-01-03T17:30Z",
+    "round": "Semana 2026-12-28",
+    "home": "Real Oviedo",
+    "away": "Castellón"
+  },
+  {
+    "id": "fd_564804",
+    "league": "primera",
+    "date": "2027-01-03T20:00:00Z",
+    "round": "Jornada 18",
+    "home": "RC Celta de Vigo",
+    "away": "RC Deportivo La Coruña"
+  },
+  {
+    "id": "espn_401883072",
+    "league": "segunda",
+    "date": "2027-01-03T20:00Z",
+    "round": "Semana 2026-12-28",
+    "home": "Mallorca",
+    "away": "Sporting Gijón"
   }
 ]
