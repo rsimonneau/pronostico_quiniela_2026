@@ -1661,6 +1661,8 @@ function buildColumn(j){
 
 const REPARTO = [0.16, 0.075, 0.075, 0.075, 0.09];  // 14, 13, 12, 11 y 10 aciertos
 const MIN_PREMIO_10 = 1.5;                          // por debajo, los de 10 no cobran
+const MIN_PREMIO_11 = 1;                            // los de 11 tampoco, y su fondo pasa a los de 12
+                                                    // (supuesto deducido del escrutinio de la jornada 31, 2026/27)
 const JORNADAS_MIN_HIST = 10;                       // antes, el histórico no pesa
 const ORDEN_SIGNO = ['1','X','2'];
 
@@ -1680,11 +1682,13 @@ function masPartido(d, si, no){
 /** Nº de nuestras apuestas con 0..4 fallos y premio bruto en un resultado dado. */
 function premioEstimado(nuestras, publico, apuestasPublico, recaudacion){
   let t = 0;
+  const sin11 = REPARTO[3]*recaudacion/Math.max(1, nuestras[3] + apuestasPublico*publico[3]) < MIN_PREMIO_11;
   for(let k=0;k<5;k++){
+    if(k===3 && sin11) continue;
     const n = nuestras[k]; if(!n) continue;
     const w = apuestasPublico*publico[k];
     // E[1/(1+W)] con W ~ Poisson(w); con varias apuestas propias, aproximación
-    const porApuesta = REPARTO[k]*recaudacion*(n===1 ? (w>1e-6 ? (1-Math.exp(-w))/w : 1) : 1/(n+w));
+    const porApuesta = (REPARTO[k] + (k===2 && sin11 ? REPARTO[3] : 0))*recaudacion*(n===1 ? (w>1e-6 ? (1-Math.exp(-w))/w : 1) : 1/(n+w));
     if(k===4 && porApuesta < MIN_PREMIO_10) continue;
     t += n*porApuesta;
   }
