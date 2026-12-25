@@ -65,3 +65,15 @@ console.log('\nOK: parser del boleto, emparejado y ESPN');
   assert.strictEqual(L.normalizeEspnEvent(ev(false),'otra').resultado,null);
   console.log('OK ligas extranjeras y aplazados');
 }
+
+// Escrutinio
+{
+  const fila = (a,b,c)=>`<tr><td>${a}</td><td>${b}</td><td>${c}</td></tr>`;
+  const html = `<h1>Quiniela jornada 29</h1><p>Recaudación<b>3.595.319,25 €</b></p><table>${fila('14 aciertos','53','10.853,79 €')}${fila('13 aciertos','1.294','208,38 €')}${fila('12 aciertos','14.926','18,07 €')}${fila('11 aciertos','86.815','3,11 €')}${fila('10 aciertos','303.875','0,00 €')}</table>`;
+  const p = L.parsePremiosHtml(html, 29);
+  assert.strictEqual(p.recaudacion, 3595319.25);
+  assert.deepStrictEqual(p.categorias['13'], { acertantes: 1294, premio: 208.38 });
+  assert.strictEqual(L.parsePremiosHtml(html, 30), null);
+  assert.strictEqual(L.parsePremiosHtml(html.replace('14 aciertos','x'), 29), null);
+  console.log('OK escrutinio');
+}

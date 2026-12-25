@@ -36,7 +36,7 @@ const path = require('path');
 
 const TOKEN = process.env.FOOTBALL_DATA_TOKEN;
 const {
-  parseBoletoHtml, normalizeEspnEvent, matchFixture, nameScore,
+  parseBoletoHtml, parsePremiosHtml, normalizeEspnEvent, matchFixture, nameScore,
 } = require('./boleto-lib');
 const { buildPlantillas } = require('./plantillas');
 
@@ -46,6 +46,8 @@ const { buildPlantillas } = require('./plantillas');
 // pronósticos. Si un día cambia de dirección, cámbiala aquí o en el Secret
 // BOLETO_URL (sin tocar código).
 const BOLETO_URL = process.env.BOLETO_URL || 'https://www.laranadetrespatas.com/quiniela-inteligente';
+// Escrutinio (recaudación y premios) de cada jornada, para el histórico
+const PREMIOS_URL = process.env.PREMIOS_URL || 'https://www.quinieladirecta.es/quiniela/jornada-';
 const ESPN_BASE = 'https://site.api.espn.com/apis/site/v2/sports/soccer';
 const UA = 'Mozilla/5.0 (compatible; quiniela-bot/1.0; +https://github.com/rsimonneau/pronostico_quiniela_2026)';
 const BASE = 'https://api.football-data.org/v4';
@@ -300,6 +302,28 @@ async function main() {
   } catch (err) {
     errores.push(`boleto: ${err.message}`);
     console.error(`✕ Error leyendo el boleto: ${err.message}`);
+  }
+
+  // ---- Premios oficiales de las últimas jornadas ----
+  try {
+    const premios = loadJson('premios.json', []);
+    const dias = (a, b) => Math.abs(new Date(a) - new Date(b)) / 86400000;
+    const pendientes = [];
+    loadJson('boletos-historico.json', []).forEach(b => {
+      if (dias(b.actualizado, hoy) > 45 || pendientes.some(p => p.jornada === b.jornada)) return;
+      if (premios.some(p => p.jornada === b.jornada && dias(p.fecha, b.fechaSorteo) < 60)) return;
+      pendientes.push({ jornada: b.jornada, fecha: b.fechaSorteo });
+    });
+    for (const j of pendientes.slice(0, 5)) {
+      const res = await fetch(PREMIOS_URL + j.jornada, { headers: { 'User-Agent': UA } });
+      const p = res.ok ? parsePremiosHtml(await readHtml(res), j.jornada) : null;
+      if (p) premios.unshift({ ...j, ...p });
+      console.log(p ? `✓ Premios jornada ${j.jornada}` : `· Premios jornada ${j.jornada}: aún no disponibles (HTTP ${res.status})`);
+    }
+    saveJson('premios.json', premios);
+  } catch (err) {
+    errores.push(`premios: ${err.message}`);
+    console.error(`✕ Error leyendo premios: ${err.message}`);
   }
 
   console.log(`\nHecho: ${resultadosOrdenados.length} resultados, ${proximosOrdenados.length} próximos.`);

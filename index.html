@@ -1453,7 +1453,8 @@ function importBoleto(b){
   db.jornada = {
     label: boletoLabel(b),
     boletoKey: boletoKey(b), boletoActualizado: b.actualizado, avisos: b.avisos || [],
-    matches, columnaFoto: prev ? prev.columnaFoto : undefined,
+    matches,
+    ...(prev ? { columnaFoto:prev.columnaFoto, columnaValorFoto:prev.columnaValorFoto, jugadaFoto:prev.jugadaFoto, columnaElegida:prev.columnaElegida, recaudacion:prev.recaudacion } : {}),
   };
   saveDB();
   return createdTeams;
@@ -1481,6 +1482,7 @@ function refreshBoletoPercentages(b){
 async function autoUpdate(){
   const partes = [];
   await loadContextData();
+  try { premiosCache = await fetchJson('./data/premios.json'); } catch(e){ /* aún no hay */ }
   try {
     const r = await syncResultadosDesdeAPI({ silent:true });
     if(r && r.applied) partes.push(`${r.applied} resultado(s) nuevo(s) aplicados al Elo`);
@@ -1525,6 +1527,9 @@ function fotoJornada(j, forzar){
   });
   const col = buildColumn(j);
   j.columnaFoto = col ? { D: col.D, T: col.T, signs: col.rows.map(r=>r.signs) } : null;
+  const comp = compararJornada(j, col);
+  j.columnaValorFoto = comp ? { D: col.D, T: col.T, signs: comp.B.signs } : null;
+  j.jugadaFoto = comp && !comp.iguales && j.columnaElegida==='valor' ? 'valor' : 'prob';
   saveDB();
 }
 
@@ -1533,7 +1538,9 @@ function archiveJornada(j){
   db.history.unshift({
     label: j.label, matches: j.matches, resolved: j.matches.every(m=>m.realResult), date: new Date().toISOString(),
     boletoKey: j.boletoKey || null,
-    columna: j.columnaFoto || null,
+    columna: (j.jugadaFoto==='valor' && j.columnaValorFoto) || j.columnaFoto || null,
+    columnaProb: j.columnaFoto || null, columnaValor: j.columnaValorFoto || null,
+    jugada: j.jugadaFoto || 'prob', recaudacion: j.recaudacion || null,
   });
 }
 
@@ -1641,6 +1648,201 @@ function buildColumn(j){
 }
 
 /* =============================================================================
+   COLUMNA «MENOS JUGADA» Y ORIENTACIÓN
+   -----------------------------------------------------------------------------
+   La columna principal maximiza P(14). Esta alternativa, con los mismos dobles
+   y triples (mismo coste), busca signos poco jugados por el público, porque el
+   fondo de cada categoría se reparte entre los acertantes.
+   Devolución estimada = premios esperados (10 a 14 aciertos) por euro jugado:
+   recorre los resultados posibles y, en cada uno, estima cuántas apuestas del
+   público acertarían con los porcentajes LAE (partidos independientes).
+   No cuenta el Pleno al 15, los botes ni los impuestos.
+   ========================================================================== */
+
+const REPARTO = [0.16, 0.075, 0.075, 0.075, 0.09];  // 14, 13, 12, 11 y 10 aciertos
+const MIN_PREMIO_10 = 1.5;                          // por debajo, los de 10 no cobran
+const JORNADAS_MIN_HIST = 10;                       // antes, el histórico no pesa
+const ORDEN_SIGNO = ['1','X','2'];
+
+/** Recaudación orientativa: las jornadas extranjeras venden bastante menos. */
+function recaudacionPara(j){
+  if(j && j.recaudacion > 0) return j.recaudacion;
+  const ms = (j && j.matches) || [];
+  return ms.filter(m=>m.league==='otra').length > ms.length/2 ? 1200000 : 3000000;
+}
+const vec = o => o && [o['1'], o['X'], o['2']];
+/** Fallos 0..4: añade un partido a la distribución. */
+function masPartido(d, si, no){
+  const r = new Array(5);
+  for(let k=0;k<5;k++) r[k] = d[k]*si + (k ? d[k-1]*no : 0);
+  return r;
+}
+/** Nº de nuestras apuestas con 0..4 fallos y premio bruto en un resultado dado. */
+function premioEstimado(nuestras, publico, apuestasPublico, recaudacion){
+  let t = 0;
+  for(let k=0;k<5;k++){
+    const n = nuestras[k]; if(!n) continue;
+    const w = apuestasPublico*publico[k];
+    // E[1/(1+W)] con W ~ Poisson(w); con varias apuestas propias, aproximación
+    const porApuesta = REPARTO[k]*recaudacion*(n===1 ? (w>1e-6 ? (1-Math.exp(-w))/w : 1) : 1/(n+w));
+    if(k===4 && porApuesta < MIN_PREMIO_10) continue;
+    t += n*porApuesta;
+  }
+  return t;
+}
+/** Devolución estimada por euro. juez/pub: arrays [p1,pX,p2]; signs: '1', '1X'… */
+function devolucionEstimada(signs, juez, pub, recaudacion, precio){
+  const n = signs.length, N = recaudacion/QUINIELA_RULES.precioApuesta;
+  const cub = signs.map(s=>ORDEN_SIGNO.map(x=>s.includes(x)));
+  let total = 0;
+  (function rec(i, prob, nos, pb, minFallos){
+    if(minFallos > 4 || prob < 1e-13) return;
+    if(i===n){ total += prob*premioEstimado(nos, pb, N, recaudacion); return; }
+    const size = signs[i].length;
+    for(let s=0;s<3;s++){
+      const ok = cub[i][s];
+      rec(i+1, prob*juez[i][s], masPartido(nos, ok?1:0, ok?size-1:size), masPartido(pb, pub[i][s], 1-pub[i][s]), minFallos+(ok?0:1));
+    }
+  })(0, 1, [1,0,0,0,0], [1,0,0,0,0], 0);
+  return total / (signs.reduce((a,x)=>a*x.length,1)*precio);
+}
+/** Reparto exacto de D dobles y T triples maximizando Σ log(Σ p·q^-alfa). alfa=0 → P(14). */
+function repartoPorValor(ps, pub, D, T, alfa){
+  const n = ps.length;
+  const best = ps.map((p,i)=>{
+    const f = p.map((v,s)=>v*Math.pow(Math.max(pub[i][s],0.01), -alfa));
+    const o = [0,1,2].sort((a,b)=>f[b]-f[a]);
+    return [1,2,3].map(k=>{
+      const idx = o.slice(0,k).sort();
+      return { signs: idx.map(x=>ORDEN_SIGNO[x]).join(''), f: Math.log(Math.max(1e-12, idx.reduce((a,x)=>a+f[x],0))) };
+    });
+  });
+  let dp = new Map([['0,0', { v:0, s:[] }]]);
+  for(let i=0;i<n;i++){
+    const nx = new Map();
+    dp.forEach((e,k)=>{
+      const [d,t] = k.split(',').map(Number);
+      [[d,t,0],[d+1,t,1],[d,t+1,2]].forEach(([dd,tt,o])=>{
+        if(dd>D || tt>T || D+T-dd-tt > n-i-1) return;
+        const kk = dd+','+tt, v = e.v + best[i][o].f;
+        if(!nx.has(kk) || v > nx.get(kk).v) nx.set(kk, { v, s:e.s.concat(best[i][o].signs) });
+      });
+    });
+    dp = nx;
+  }
+  const r = dp.get(D+','+T);
+  return r ? r.s : null;
+}
+const pCubierta = (p, signs) => ORDEN_SIGNO.reduce((a,x,i)=>a + (signs.includes(x) ? p[i] : 0), 0);
+const p14De = (ps, signs) => signs.reduce((a,s,i)=>a*pCubierta(ps[i], s), 1);
+
+/**
+ * Compara la columna más probable con la menos jugada.
+ * datos: [{ p, juez, pub }] — p: probabilidades de tu configuración;
+ * juez: casas si las hay (más fiables que el modelo), si no p.
+ */
+const _cacheComp = new Map();
+function compararColumnas(datos, signsA, D, T, recaudacion, precio, maxPerdida){
+  if(datos.length < QUINIELA_RULES.combinables || datos.some(x=>!x.pub)) return null;
+  const key = JSON.stringify([datos, signsA, D, T, recaudacion, precio, maxPerdida]);
+  if(_cacheComp.has(key)) return _cacheComp.get(key);
+  const ps = datos.map(x=>x.p), pub = datos.map(x=>x.pub), juez = datos.map(x=>x.juez);
+  const dev = signs => devolucionEstimada(signs, juez, pub, recaudacion, precio);
+  const A = { signs:signsA, p14:p14De(ps, signsA) };
+  A.dev = dev(signsA);
+  let B = A;
+  const vistos = new Set([signsA.join()]);
+  [0.1,0.2,0.3,0.4,0.5,0.65,0.8,1].forEach(alfa=>{
+    const signs = repartoPorValor(ps, pub, D, T, alfa);
+    if(!signs || vistos.has(signs.join())) return;
+    vistos.add(signs.join());
+    const p14 = p14De(ps, signs);
+    if(p14 < A.p14*(1-maxPerdida)) return;
+    const d = dev(signs);
+    if(d > B.dev) B = { signs, p14, dev:d };
+  });
+  const N = recaudacion/QUINIELA_RULES.precioApuesta;
+  // Acertantes de 14 esperados si aciertas, ponderando por tus apuestas
+  [A,B].forEach(c=>{
+    let num = 0, den = 1;
+    num = c.signs.reduce((a,s,i)=>a*ORDEN_SIGNO.reduce((x,g,k)=>x+(s.includes(g)?juez[i][k]*pub[i][k]:0),0), 1);
+    den = c.signs.reduce((a,s,i)=>a*pCubierta(juez[i], s), 1);
+    c.acertantes = N*num/den;
+    c.premio14 = REPARTO[0]*recaudacion/(1+c.acertantes);
+  });
+  const r = { A, B, iguales: B===A };
+  if(_cacheComp.size > 40) _cacheComp.clear();
+  _cacheComp.set(key, r);
+  return r;
+}
+
+/** Comparación de la jornada abierta. */
+function compararJornada(j, col){
+  const cfg = db.columnaConfig || {};
+  if(!col) return null;
+  const datos = col.rows.map(r=>({ p:[r.pr.p1,r.pr.pX,r.pr.p2], juez: vec(r.m.casas) || [r.pr.p1,r.pr.pX,r.pr.p2], pub: vec(r.m.lae) }));
+  return compararColumnas(datos, col.rows.map(r=>r.signs), col.D, col.T, recaudacionPara(j), cfg.precio||QUINIELA_RULES.precioApuesta, cfg.maxPerdida ?? 0.3);
+}
+/** Misma estructura que buildColumn pero con otros signos. */
+function columnaCon(col, signs){
+  const rows = col.rows.map((r,i)=>({ ...r, signs:signs[i],
+    pick:{ kind:['F','D','T'][signs[i].length-1], signs:signs[i], q:pCubierta([r.pr.p1,r.pr.pX,r.pr.p2], signs[i]) } }));
+  const qs = rows.map(r=>r.pick.q);
+  return { ...col, rows, p14: qs.reduce((a,b)=>a*b,1), dist: hitDistribution(qs) };
+}
+
+/* ---- Histórico: las dos columnas en las jornadas archivadas ---- */
+let premiosCache = [];   // data/premios.json: premios oficiales por jornada
+function premiosDe(h){
+  return premiosCache.find(x=>mismoBoleto(h.boletoKey, `${x.fecha}#${x.jornada}`)) || null;
+}
+function historicoComparado(){
+  const toSign = {H:'1',D:'X',A:'2'}, out = [];
+  (db.history||[]).forEach(h=>{
+    const { comb } = splitJornada(h);
+    const base = h.columnaProb || h.columna;
+    if(comb.length < QUINIELA_RULES.combinables || !base || !base.signs || base.signs.length!==comb.length) return;
+    if(comb.some(m=>!m.realResult || !m.lae || !m.snapshot)) return;
+    const res = comb.map(m=>toSign[m.realResult]);
+    const premios = premiosDe(h);
+    const rec = (premios && premios.recaudacion) || recaudacionPara(h);
+    let valor = h.columnaValor, reconstruida = false;
+    if(!valor){
+      const datos = comb.map(m=>{ const p=[m.snapshot.p1,m.snapshot.pX,m.snapshot.p2]; return { p, juez:vec(m.casas)||p, pub:vec(m.lae) }; });
+      const c = compararColumnas(datos, base.signs, base.D, base.T, rec, QUINIELA_RULES.precioApuesta, 0.3);
+      if(!c) return;
+      valor = { signs:c.B.signs }; reconstruida = true;
+    }
+    const pub = comb.reduce((d,m,i)=>masPartido(d, m.lae[res[i]], 1-m.lae[res[i]]), [1,0,0,0,0]);
+    const eval1 = signs => {
+      const nos = signs.reduce((d,s,i)=>{ const ok=s.includes(res[i]); return masPartido(d, ok?1:0, ok?s.length-1:s.length); }, [1,0,0,0,0]);
+      const hits = signs.filter((s,i)=>s.includes(res[i])).length;
+      const cobro = premios
+        ? nos.reduce((a,n,k)=>a + n*(((premios.categorias||{})[14-k]||{}).premio||0), 0)
+        : premioEstimado(nos, pub, rec/QUINIELA_RULES.precioApuesta, rec);
+      return { hits, cobro };
+    };
+    out.push({ label:h.label, A:eval1(base.signs), B:eval1(valor.signs), oficial:!!premios, reconstruida,
+      coste: numApuestas(base.D, base.T)*QUINIELA_RULES.precioApuesta });
+  });
+  return out;
+}
+
+/** Orientación: manda la estimación; el histórico solo puede frenarla cuando hay muestra. */
+function orientar(comp){
+  const hist = historicoComparado(), n = hist.length;
+  const sum = k => hist.reduce((a,h)=>a+h[k].cobro, 0);
+  const histTxt = n < JORNADAS_MIN_HIST
+    ? `Histórico: ${n} de las ${JORNADAS_MIN_HIST} jornadas necesarias para que cuente. De momento decide solo la estimación.`
+    : `Histórico (${n} jornadas): más probable ${sum('A').toFixed(0)} €, menos jugada ${sum('B').toFixed(0)} €.`;
+  if(comp.iguales) return { cual:'prob', titulo:'Las dos apuestas coinciden', motivo:'Ninguna alternativa mejora la devolución estimada dentro del límite de probabilidad que aceptas perder.', histTxt };
+  const mejora = comp.B.dev/comp.A.dev - 1;
+  if(mejora < 0.10) return { cual:'prob', titulo:'Mejor la más probable', motivo:`La menos jugada solo mejora la devolución estimada un ${Math.round(mejora*100)} %: no compensa acertar menos.`, histTxt };
+  if(n >= JORNADAS_MIN_HIST && sum('B') < sum('A')) return { cual:'prob', titulo:'Mejor la más probable (señales opuestas)', motivo:'La estimación favorece a la menos jugada, pero en tus jornadas ha cobrado menos.', histTxt };
+  return { cual:'valor', titulo:'Mejor la menos jugada', motivo:`Devuelve un ${Math.round(mejora*100)} % más por euro según la estimación, aunque la probabilidad de 14 baja un ${Math.round((1-comp.B.p14/comp.A.p14)*100)} %.`, histTxt };
+}
+
+/* =============================================================================
    PESTAÑA COLUMNA
    ========================================================================== */
 
@@ -1665,7 +1867,10 @@ function renderColumna(){
     budgetOptions = bestForBudget(probs, cfg.presupuesto, cfg.precio);
     if(budgetOptions.length){ cfg.dobles = budgetOptions[0].D; cfg.triples = budgetOptions[0].T; }
   }
-  const col = buildColumn(db.jornada);
+  const colProb = buildColumn(db.jornada);
+  const comp = colProb && compararJornada(db.jornada, colProb);
+  const elegida = comp && !comp.iguales && db.jornada.columnaElegida==='valor' ? 'valor' : 'prob';
+  const col = elegida==='valor' ? columnaCon(colProb, comp.B.signs) : colProb;
   if(!col){ app.innerHTML = '<div class="empty"><div class="big">No hay partidos con equipos válidos.</div></div>'; return; }
   const apuestas = numApuestas(col.D, col.T);
   const coste = apuestas * cfg.precio;
@@ -1709,8 +1914,36 @@ function renderColumna(){
     </label>
   </div>`;
 
+  // Las dos apuestas y la orientación
+  html += `<h2 class="section-title">¿Qué apuesta me conviene?</h2>`;
+  if(!comp){
+    html += `<div class="hint" style="margin-bottom:12px;">Cuando se publiquen los porcentajes del público en los 14 partidos, aquí podrás comparar la columna más probable con otra de signos menos jugados.</div>`;
+  } else {
+    const o = orientar(comp), eur = x => Math.round(x).toLocaleString('es-ES') + ' €';
+    const cent = x => Math.round(x*100) + ' cént.';
+    const difs = colProb.rows.map((r,i)=>({ r, a:comp.A.signs[i], b:comp.B.signs[i] })).filter(x=>x.a!==x.b);
+    html += `<div class="info-box" style="border-color:var(--gold);"><b>${o.titulo}</b><br>${o.motivo}<div class="hint">${o.histTxt}</div></div>
+    <table class="mini"><tr><th></th><th>Más probable</th><th>Menos jugada</th></tr>
+      <tr><td>Probabilidad de 14</td><td class="mono">${pctSmall(comp.A.p14)}</td><td class="mono">${pctSmall(comp.B.p14)}</td></tr>
+      <tr><td>Acertantes de 14 previstos</td><td class="mono">${Math.round(comp.A.acertantes).toLocaleString('es-ES')}</td><td class="mono">${Math.round(comp.B.acertantes).toLocaleString('es-ES')}</td></tr>
+      <tr><td>Premio de 14 estimado</td><td class="mono">${eur(comp.A.premio14)}</td><td class="mono">${eur(comp.B.premio14)}</td></tr>
+      <tr><td>Devolución por euro</td><td class="mono">${cent(comp.A.dev)}</td><td class="mono">${cent(comp.B.dev)}</td></tr>
+    </table>
+    ${difs.length ? `<div class="hint">Cambian ${difs.length} partidos: ${difs.map(x=>`${x.r.m.boletoN||''} ${escapeHtml(ensureTeam(x.r.m.homeId).name)} (${x.a} → ${x.b})`).join(' · ')}</div>
+    <div class="seg" style="margin-top:12px;">
+      <button class="${elegida==='prob'?'on':''}" data-elegida="prob">Juego la más probable</button>
+      <button class="${elegida==='valor'?'on':''}" data-elegida="valor">Juego la menos jugada</button>
+    </div>
+    <div class="hint">La que marques es la que ves abajo, la que se exporta y la que cuenta como jugada en Historial. Las dos se guardan para compararlas.</div>`:''}
+    <div class="ctrl-row" style="margin:10px 0 14px;">
+      <div><label class="field">Recaudación prevista (€)</label><input type="number" id="recaudacion" min="100000" step="100000" value="${recaudacionPara(db.jornada)}"></div>
+      <div><label class="field">Probabilidad de 14 que acepto perder (%)</label><input type="number" id="maxPerdida" min="5" max="80" step="5" value="${Math.round((cfg.maxPerdida??0.3)*100)}"></div>
+    </div>
+    <div class="hint" style="margin-bottom:12px;">Estimación con los porcentajes de las casas y del público, que cambian hasta el cierre. Importes brutos, de 10 a 14 aciertos, sin Pleno al 15 ni botes. ${Math.max(comp.A.dev,comp.B.dev)<1 ? 'Por debajo de 100 céntimos, lo esperable a la larga es perder dinero con las dos.' : 'Más de 100 céntimos no es una garantía: la estimación supone que las casas aciertan y casi todo depende de premios muy improbables.'}</div>`;
+  }
+
   // Resumen
-  html += `<div class="summary">
+  html += `<h2 class="section-title">${elegida==='valor' ? 'Columna menos jugada' : 'Columna más probable de 14'}</h2><div class="summary">
     <div><span>Apuestas</span><b class="mono">${apuestas.toLocaleString('es-ES')}</b></div>
     <div><span>Coste</span><b class="mono">${coste.toFixed(2)} €</b></div>
     <div><span>P(14)</span><b class="mono">${pctSmall(col.p14)}</b></div>
@@ -1728,7 +1961,7 @@ function renderColumna(){
     html += `<tr>
       <td class="mono n">${String(r.m.boletoN || i+1).padStart(2,'0')}</td>
       <td class="tm">${escapeHtml(home.name)} - ${escapeHtml(away.name)}
-        <div class="sub">${LEAGUE_CONFIG[r.m.league].name}${r.pr.fuente!=='modelo'?' · '+escapeHtml(r.pr.fuente):''}${r.m.lae?` · público ${pct(r.m.lae['1'])}/${pct(r.m.lae['X'])}/${pct(r.m.lae['2'])}`:''}${val.length?` · <span class="valor">valor ${val.map(v=>v.sign).join(',')}</span>`:''}</div></td>
+        <div class="sub">${LEAGUE_CONFIG[r.m.league].name}${r.pr.fuente!=='modelo'?' · '+escapeHtml(r.pr.fuente):''}${r.m.lae?` · público ${pct(r.m.lae['1'])}/${pct(r.m.lae['X'])}/${pct(r.m.lae['2'])}`:''}${val.length?` · <span class="valor">${val.map(v=>`${v.sign} poco jugado: ${pct(v.model)} frente a ${pct(v.public)}`).join(' · ')}</span>`:''}</div></td>
       <td class="mono pr">${pct(r.pr.p1)}<br>${pct(r.pr.pX)}<br>${pct(r.pr.p2)}</td>
       <td class="mono marks ${cls}">${r.signs}</td>
       <td><span class="conf ${confCls}">${pct(conf)}</span></td>
@@ -1757,13 +1990,13 @@ function renderColumna(){
 
   // Valor
   const valRows = col.rows.map(r=>({ r, v:valueSigns(r.pr, r.m.lae) })).filter(x=>x.v.length);
-  html += `<h2 class="section-title">Signos de valor</h2>`;
+  html += `<h2 class="section-title">Signos poco jugados</h2>`;
   if(!col.rows.some(r=>r.m.lae)){
     html += `<div class="hint">Aún no hay porcentajes de apuestas del público (LAE). Suelen aparecer a mitad de semana; la Action los descarga sola.</div>`;
   } else if(!valRows.length){
     html += `<div class="hint">Ningún signo donde tu modelo vea al menos un 25% más de probabilidad que el público.</div>`;
   } else {
-    html += `<div class="hint">Signos que el modelo ve bastante más probables que el público. Si aciertas con ellos compartes premio con menos gente: buenos candidatos para tus dobles.</div><ul class="column-list">` +
+    html += `<div class="hint">Signos que el modelo ve bastante más probables que el público. Si aciertas con ellos compartes premio con menos gente: la columna menos jugada los tiene en cuenta.</div><ul class="column-list">` +
       valRows.map(({r,v})=>{ const h=ensureTeam(r.m.homeId), a=ensureTeam(r.m.awayId);
         return `<li><span class="n mono">${String(r.m.boletoN||'').padStart(2,'0')}</span><span class="teams">${escapeHtml(h.name)} - ${escapeHtml(a.name)}</span><span class="mono">${v.map(x=>`${x.sign}: ${pct(x.model)} vs ${pct(x.public)}`).join(' · ')}</span></li>`; }).join('') + `</ul>`;
   }
@@ -1793,6 +2026,11 @@ function renderColumna(){
   };
   document.getElementById('btnPdf').onclick = ()=>printColumn(col, apuestas, coste);
 
+  app.querySelectorAll('[data-elegida]').forEach(b=>b.onclick=()=>{ db.jornada.columnaElegida = b.dataset.elegida; saveDB(); renderColumna(); });
+  const recEl = document.getElementById('recaudacion');
+  if(recEl) recEl.addEventListener('change', ()=>{ const v = parseFloat(recEl.value); db.jornada.recaudacion = v>=100000 ? v : null; saveDB(); renderColumna(); });
+  const perEl = document.getElementById('maxPerdida');
+  if(perEl) perEl.addEventListener('change', ()=>{ const v = parseFloat(perEl.value); cfg.maxPerdida = Math.min(0.8, Math.max(0.05, (isNaN(v)?30:v)/100)); saveDB(); renderColumna(); });
   const num = (id, fallback) => { const el = document.getElementById(id); if(!el) return fallback; const v = parseFloat(el.value); return isNaN(v) ? fallback : v; };
   app.querySelectorAll('[data-modo]').forEach(b=>b.onclick=()=>{ cfg.modo = b.dataset.modo; saveDB(); renderColumna(); });
   const apply = ()=>{
@@ -1962,6 +2200,15 @@ async function renderBacktestInto(el){
   html += `<h2 class="section-title" style="font-size:13px;">¿Qué peso de las casas funciona mejor?</h2>` + (pc
     ? pesoCasasTable(pc)
     : `<div class="hint">Aparecerá cuando cierres la primera jornada del boleto oficial y lleguen sus resultados (se cierran solas al cargar el boleto siguiente). Compara 0 %, 30 %, 50 %, 60 %, 70 % y 100 %.</div>`);
+  const hc = historicoComparado();
+  if(hc.length){
+    const tot = k => hc.reduce((a,x)=>a+x[k].cobro,0), eur = x => x.toFixed(2) + ' €';
+    html += `<h2 class="section-title" style="font-size:13px;">Más probable o menos jugada: qué habría pasado</h2>
+      <table class="mini"><tr><th>Jornada</th><th>Coste</th><th>Más probable</th><th>Menos jugada</th></tr>
+      ${hc.map(x=>`<tr><td>${escapeHtml(x.label.replace(/ de La Quiniela.*/,''))}${x.oficial?'':' *'}${x.reconstruida?' †':''}</td><td class="mono">${eur(x.coste)}</td><td class="mono">${x.A.hits} ac. · ${eur(x.A.cobro)}</td><td class="mono">${x.B.hits} ac. · ${eur(x.B.cobro)}</td></tr>`).join('')}
+      <tr class="sel"><td>Total</td><td class="mono">${eur(hc.reduce((a,x)=>a+x.coste,0))}</td><td class="mono">${eur(tot('A'))}</td><td class="mono">${eur(tot('B'))}</td></tr></table>
+      <div class="hint">Premios brutos de 10 a 14 aciertos, sin Pleno al 15.${hc.some(x=>!x.oficial)?' * Premio estimado: aún no está el oficial.':''}${hc.some(x=>x.reconstruida)?' † Columna menos jugada calculada después de la jornada.':''} Con pocas jornadas manda la suerte: la orientación no usa este histórico hasta tener ${JORNADAS_MIN_HIST}.</div>`;
+  }
   html += real.n
     ? `<div class="hint">Con tus ${real.n} jornada(s) cerradas (probabilidades guardadas al cerrar cada jornada; aciertos sobre 14):</div>` + backtestTable(real)
     : `<div class="hint">Backtest real: aún no hay jornadas cerradas con foto de probabilidades y resultado. Se va llenando solo al cerrar cada jornada.</div>`;
@@ -2143,7 +2390,7 @@ function renderHistorial(){
     const conRes = comb.filter(m=>m.realResult).length;
     if(signs && conRes){
       const ok = comb.filter((m,i)=>m.realResult && signs[i].includes(toSign[m.realResult])).length;
-      html += `<div class="info-box"><b>${ok} aciertos</b> de ${conRes} partidos con resultado, según la columna guardada (${h.columna.D} dobles, ${h.columna.T} triples).</div>`;
+      html += `<div class="info-box"><b>${ok} aciertos</b> de ${conRes} partidos con resultado, según la columna ${h.jugada==='valor'?'menos jugada':'guardada'} (${h.columna.D} dobles, ${h.columna.T} triples).</div>`;
     }
     h.matches.forEach((m, mIdx)=>{
       const home = ensureTeam(m.homeId), away = ensureTeam(m.awayId);

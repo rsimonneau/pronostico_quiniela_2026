@@ -264,7 +264,38 @@ function matchFixture(item, fixtures, fechaSorteo) {
   return best;
 }
 
+/** "29.983,56 €" → 29983.56 */
+function importeEs(s) {
+  const m = String(s || '').match(/\d[\d.]*(?:,\d+)?/);
+  return m ? parseFloat(m[0].replace(/\./g, '').replace(',', '.')) : null;
+}
+
+/**
+ * Escrutinio de una jornada: filas "14 aciertos | acertantes | premio".
+ * Devuelve null si no están las cinco categorías y la recaudación (es decir,
+ * mientras la jornada no se haya cerrado o si cambia el formato).
+ */
+function parsePremiosHtml(html, jornada) {
+  const text = stripTags(html);
+  if (!new RegExp(`jornada\\s+${jornada}\\b`, 'i').test(text)) return null;
+  const categorias = {};
+  tableRows(html).forEach(c => {
+    const m = String(c[0]).match(/(?:^|\()\s*(1[0-4])\s+aciertos/i);
+    if (!m || c.length < 3 || categorias[m[1]] || !/^\s*\d/.test(c[1])) return;
+    const premio = /\d/.test(c[2]) ? importeEs(c[2]) : 0;
+    categorias[m[1]] = { acertantes: importeEs(c[1]), premio };
+  });
+  const r = text.match(/recaudaci[oó]n[^0-9]{0,20}(\d{1,3}(?:\.\d{3})+(?:,\d+)?)/i);
+  const recaudacion = r ? importeEs(r[1]) : null;
+  if (!recaudacion || ['14', '13', '12', '11', '10'].some(k => !categorias[k])) return null;
+  // Comprobación: el fondo de 13 debe rondar el 7,5 % de la recaudación
+  const c13 = categorias['13'];
+  if (c13.acertantes && Math.abs(c13.acertantes * c13.premio / recaudacion - 0.075) > 0.02) return null;
+  return { recaudacion, categorias };
+}
+
 module.exports = {
+  parsePremiosHtml, importeEs,
   parseBoletoHtml, tableRows, stripTags, normalizeEspnEvent, weekendLabel,
   tokens, nameScore, matchFixture, isWomenName,
 };
