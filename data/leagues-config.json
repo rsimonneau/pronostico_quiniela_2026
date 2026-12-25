@@ -13,5 +13,17 @@
     "provider": "espn",
     "code": "esp.w.1",
     "name": "Liga F — JSON público de ESPN (sin clave)"
+  },
+  "inglaterra": {
+    "provider": "espn",
+    "code": "eng.1",
+    "grupo": "otra",
+    "name": "Premier League — ESPN (solo resultados del boleto)"
+  },
+  "escocia": {
+    "provider": "espn",
+    "code": "sco.1",
+    "grupo": "otra",
+    "name": "Scottish Premiership — ESPN (solo resultados del boleto)"
   }
 }

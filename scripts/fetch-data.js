@@ -162,12 +162,18 @@ async function fetchFootballData(leagueKey, cfg, desde, hoy, hasta, resultadosBy
   });
 }
 
-async function fetchEspn(leagueKey, cfg, hoy, hasta, resultadosById, proximos) {
+/**
+ * cfg.grupo ('otra'): ligas extranjeras del boleto. Se guardan con esa clave,
+ * solo para enlazar partidos y traer resultados (no alimentan el Elo), así
+ * que basta con los últimos días.
+ */
+async function fetchEspn(configKey, cfg, hoy, hasta, resultadosById, proximos) {
+  const leagueKey = cfg.grupo || configKey;
   // Primera ejecución de una liga ESPN: se descarga toda la temporada para
   // que el Elo arranque con datos reales. Después, solo los últimos 10 días.
-  const yaHay = [...resultadosById.values()].some(r => r.league === leagueKey);
+  const yaHay = !!cfg.grupo || [...resultadosById.values()].some(r => r.league === leagueKey);
   const desde = yaHay ? new Date(hoy.getTime() - MAX_DIAS_RANGO * 86400000) : inicioTemporada(hoy);
-  console.log(`↓ ${leagueKey} (ESPN ${cfg.code}): ${fechaISO(desde)} → ${fechaISO(hasta)}${yaHay ? '' : ' (temporada completa)'}`);
+  console.log(`↓ ${configKey} (ESPN ${cfg.code}): ${fechaISO(desde)} → ${fechaISO(hasta)}${yaHay ? '' : ' (temporada completa)'}`);
   const events = await espnRange(cfg.code, desde, hasta);
   let r = 0, p = 0;
   events.forEach(ev => {
@@ -193,13 +199,14 @@ async function fetchBoleto(fixtures) {
   }
   const partidos = parsed.partidos.map(p => {
     const f = matchFixture(p, fixtures, parsed.fechaSorteo);
-    if (!f) avisos.push(`Partido ${p.n} (${p.local} - ${p.visitante}) no encontrado en Primera/Segunda/Liga F: se tratará como "otra competición".`);
+    if (!f) avisos.push(`Partido ${p.n} (${p.local} - ${p.visitante}) no encontrado en las ligas configuradas: se tratará como "otra competición".`);
     return {
       ...p,
       league: f ? f.league : null,
       fixtureId: f ? f.id : null,
-      home: f ? f.home : p.local,
-      away: f ? f.away : p.visitante,
+      // Ligas extranjeras: se conserva el nombre del boleto
+      home: f && f.league !== 'otra' ? f.home : p.local,
+      away: f && f.league !== 'otra' ? f.away : p.visitante,
       date: f ? f.date : null,
     };
   });

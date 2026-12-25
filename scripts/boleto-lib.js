@@ -151,7 +151,8 @@ function normalizeEspnEvent(ev, leagueKey) {
   const away = (comp.competitors || []).find(c => c.homeAway === 'away');
   if (!home || !away) return null;
   const st = (comp.status || ev.status || {}).type || {};
-  const done = st.completed === true || st.state === 'post';
+  // Ojo: los aplazados también llegan con state 'post' (0-0) pero sin completed
+  const done = st.completed === true;
   const gh = done ? parseInt(home.score, 10) : null;
   const ga = done ? parseInt(away.score, 10) : null;
   const ok = done && Number.isFinite(gh) && Number.isFinite(ga);

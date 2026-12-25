@@ -974,6 +974,7 @@ async function syncResultadosDesdeAPI(opts={}){
     linked.forEach(({h, m})=>{ m.realResult = r.resultado; h.resolved = h.matches.every(mm=>mm.realResult); });
     if(enJuego.has(r.id)) enJuego.get(r.id).realResult = r.resultado;
     // 2) Aplicar al Elo una sola vez
+    if(r.league==='otra') return; // ligas extranjeras: solo resultado, sin Elo
     if(appliedSet.has(r.id)) return;
     if(yaManual){ appliedSet.add(r.id); return; } // el Elo ya se actualizó a mano
     const homeId = ensureTeamByName(r.home, r.league, createdTeams);
@@ -1874,7 +1875,7 @@ function backtestReal(){
 async function backtestAprox(){
   const res = await fetchJson('./data/resultados.json');
   const toSign = {H:'1',D:'X',A:'2'};
-  const items = res.filter(r=>r.resultado && LEAGUE_CONFIG[r.league]).sort((a,b)=>new Date(a.date)-new Date(b.date));
+  const items = res.filter(r=>r.resultado && r.league!=='otra' && LEAGUE_CONFIG[r.league]).sort((a,b)=>new Date(a.date)-new Date(b.date));
   const teams = {};
   const T = (name, league) => {
     const k = league + '|' + normTeamName(name);
@@ -2132,7 +2133,7 @@ function renderHistorial(){
     renderBacktestInto(document.getElementById('backtestBox'));
     return;
   }
-  let html = `<div id="backtestBox"></div><div class="info-box"><b>Sincronización automática:</b> al abrir la app se aplican solos los resultados nuevos de Primera, Segunda y Liga F al Elo, y se marcan los de las jornadas archivadas del boleto oficial. Los botones 1/X/2 quedan para partidos de otras competiciones o correcciones.</div>
+  let html = `<div id="backtestBox"></div><div class="info-box"><b>Sincronización automática:</b> al abrir la app se aplican solos los resultados nuevos de Primera, Segunda y Liga F al Elo, y se marcan los de las jornadas del boleto oficial (también Inglaterra y Escocia). Los botones 1/X/2 quedan para partidos de otras competiciones o correcciones.</div>
   <div style="margin-bottom:18px;"><button class="primary" id="btnSyncAPI">↓ Sincronizar API</button></div>`;
   db.history.forEach((h, hIdx)=>{
     html += `<h2 class="section-title">${escapeHtml(h.label)} ${h.resolved?'✓':''}</h2>`;

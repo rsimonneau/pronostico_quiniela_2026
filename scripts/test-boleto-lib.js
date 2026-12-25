@@ -30,7 +30,7 @@ assert.strictEqual(b.partidos[14].pleno, true);
 assert.ok(Math.abs(b.partidos[14].casasGoles.visitante['1'] - 0.37) < 1e-9);
 
 // Partidos reales tal como los nombran las APIs
-const proximos = require('../data/proximos.json');
+const proximos = require('../data/resultados.json').filter(r => r.league === 'primera'); // temporada completa: no caduca como proximos.json
 const extra = [
   ['Deportivo La Coruña','Real Madrid','segunda'], // trampa: no existe en Primera
   ['Burgos CF','Girona FC','segunda'],['CD Castellón','Granada CF','segunda'],['AD Ceuta FC','SD Eibar','segunda'],
@@ -51,3 +51,17 @@ const ev = {id:'99', date:'2026-12-13T15:00Z', competitions:[{status:{type:{comp
 const n = L.normalizeEspnEvent(ev,'segunda');
 assert.deepStrictEqual([n.id,n.resultado,n.golesLocal,n.round],['espn_99','D',2,'Semana 2026-12-07']);
 console.log('\nOK: parser del boleto, emparejado y ESPN');
+
+// Ligas extranjeras (Inglaterra y Escocia) y partidos aplazados
+{
+  const fx = [['Dundee United','Celtic'],['Falkirk','Dundee United'],['Dundee','St Mirren'],['Newcastle United','Manchester City'],
+    ['Manchester United','Nottingham Forest'],['St Johnstone','Aberdeen'],['Tottenham Hotspur','AFC Bournemouth'],['Fulham','Brighton & Hove Albion']]
+    .map((x,i)=>({id:'o'+i, home:x[0], away:x[1], league:'otra', date:'2026-12-30T15:00Z'}));
+  [['FALKIRK','DUNDEE UNITED','o1'],['DUNDEE','ST. MIRREN','o2'],['NEWCASTLE','MANCHESTER CITY','o3'],['MANCHESTER UNITED','NOTTINGHAM FOREST','o4'],
+   ['ST. JOHNSTONE','ABERDEEN','o5'],['TOTTENHAM','BOURNEMOUTH','o6'],['FULHAM','BRIGHTON','o7']]
+    .forEach(([local,visitante,id])=>assert.strictEqual((L.matchFixture({local,visitante},fx,'2026-12-31')||{}).id, id, local));
+  const ev = (completed)=>({id:1,date:'2026-12-30T15:00Z',competitions:[{status:{type:{state:'post',completed}},competitors:[{homeAway:'home',score:'0',team:{displayName:'A'}},{homeAway:'away',score:'0',team:{displayName:'B'}}]}]});
+  assert.strictEqual(L.normalizeEspnEvent(ev(true),'otra').resultado,'D');
+  assert.strictEqual(L.normalizeEspnEvent(ev(false),'otra').resultado,null);
+  console.log('OK ligas extranjeras y aplazados');
+}
