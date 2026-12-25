@@ -219,6 +219,7 @@
   .conf.hi{background:var(--ink);} .conf.mid{background:var(--gold);} .conf.lo{background:var(--red);}
   .valor{color:var(--gold); font-weight:700;}
   button.small{padding:6px 10px; font-size:12px;}
+  button.small.marcado{background:var(--ink); color:#fff; font-weight:700;}
   #printArea{display:none;}
   .players-cols .player-row{flex-direction:column; align-items:stretch; gap:4px;}
   .players-cols .status-select{width:100%;}
@@ -531,6 +532,7 @@ document.querySelectorAll('nav.tabs button').forEach(btn=>{
 });
 
 function render(){
+  fotoJornada(db.jornada);
   document.getElementById('jornadaTag').textContent = db.jornada
     ? `Jornada · ${db.jornada.matches.length} partidos`
     : 'sin jornada activa';
@@ -563,12 +565,16 @@ function renderJornada(){
   }
 
   let html = '';
-  if(boletoRemoto && boletoRemoto.partidos && boletoRemoto.partidos.length>=14 && db.jornada.boletoKey !== boletoKey(boletoRemoto) && !boletoArchivado(boletoRemoto)){
+  if(boletoRemoto && boletoRemoto.partidos && boletoRemoto.partidos.length>=14 && !mismoBoleto(db.jornada.boletoKey, boletoKey(boletoRemoto)) && !boletoArchivado(boletoRemoto)){
     html += `<div class="info-box" style="border-color:var(--gold);"><b>Hay un boleto oficial nuevo: jornada ${boletoRemoto.jornada}.</b>
       <div style="margin-top:8px;"><button class="primary small" id="btnBoletoBanner">Cargar boleto (archiva la jornada actual)</button></div></div>`;
   }
   if(autoUpdateMsg) html += `<div class="hint" style="margin-bottom:10px;">${escapeHtml(autoUpdateMsg)}</div>`;
-  if(db.jornada.avisos && db.jornada.avisos.length) html += `<div class="info-box">${db.jornada.avisos.map(a=>'· '+escapeHtml(a)).join('<br>')}</div>`;
+  // Resumir en una línea los partidos de otras competiciones
+  const avisos = (db.jornada.avisos||[]).filter(a=>!/otra competición/.test(a));
+  const nOtras = (db.jornada.avisos||[]).length - avisos.length;
+  if(nOtras) avisos.unshift(`${nOtras} partido(s) de otras competiciones: se usan los porcentajes de las casas de apuestas.`);
+  if(avisos.length) html += `<div class="info-box">${avisos.map(a=>'· '+escapeHtml(a)).join('<br>')}</div>`;
   html += `<h2 class="section-title">${escapeHtml(db.jornada.label)}</h2>`;
   if(db.jornada.matches.length===0){
     html += `<div class="empty"><div class="big">Añade partidos con "+ Partido" o trae los de Primera automáticamente con "↓ Importar API" (abajo).</div></div>`;
@@ -629,7 +635,17 @@ function renderCoupon(match, idx){
   const home = ensureTeam(match.homeId);
   const away = ensureTeam(match.awayId);
   if(!home || !away) return '';
-  const pred = computePrediction(match);
+  // Mismas probabilidades que la pestaña Columna (incluye las casas de apuestas)
+  const pr = matchProbs(match);
+  const orden = sortedSigns(pr);
+  const sign = orden[0][0];
+  const doble = orden[0][1]-orden[1][1] < 0.08 ? ['1','X','2'].filter(x=>x===orden[0][0]||x===orden[1][0]).join('') : null;
+  const pl = match.pleno ? plenoFor(match) : null;
+  const marcador = pl ? `Pleno al 15: ${pl.local}-${pl.visitante}` : `Marcador probable ${marcadorPara(match, pr, sign).join('-')}`;
+  const notas = pr.pred.notes.filter(n=>!n.startsWith('Otra competición:'));
+  if(pr.fuente==='casas') notas.unshift('Probabilidades de las casas de apuestas.');
+  else if(pr.fuente==='sin datos') notas.unshift('Sin datos de las casas: porcentajes genéricos, no los uses para decidir.');
+  else if(pr.fuente!=='modelo') notas.unshift('Mezcla: ' + pr.fuente + '.');
   const pct = x => Math.round(x*100);
   return `
   <div class="coupon" id="coupon-${idx}">
@@ -642,19 +658,19 @@ function renderCoupon(match, idx){
       <div class="coupon-caret">▾</div>
     </div>
     <div class="prob-bar">
-      <span class="h" style="width:${pct(pred.pH)}%"></span>
-      <span class="d" style="width:${pct(pred.pD)}%"></span>
-      <span class="a" style="width:${pct(pred.pA)}%"></span>
+      <span class="h" style="width:${pct(pr.p1)}%"></span>
+      <span class="d" style="width:${pct(pr.pX)}%"></span>
+      <span class="a" style="width:${pct(pr.p2)}%"></span>
     </div>
     <div class="prob-labels">
-      <span>1 · ${pct(pred.pH)}%</span><span>X · ${pct(pred.pD)}%</span><span>2 · ${pct(pred.pA)}%</span>
+      <span>1 · ${pct(pr.p1)}%</span><span>X · ${pct(pr.pX)}%</span><span>2 · ${pct(pr.p2)}%</span>
     </div>
     <div class="sign-row">
-      <span class="sign-pill">${pred.sign}</span>
-      <span>Marcador probable ${pred.score[0]}-${pred.score[1]}</span>
-      ${pred.recommendDouble ? `<span class="double">· doble ${pred.doubleSigns} recomendado</span>` : ''}
+      <span class="sign-pill">${sign}</span>
+      <span>${marcador}</span>
+      ${doble && !pl ? `<span class="double">· doble ${doble} recomendado</span>` : ''}
     </div>
-    ${pred.notes.length ? `<div class="notes">${pred.notes.map(n=>'· '+escapeHtml(n)).join('<br>')}</div>` : ''}
+    ${notas.length ? `<div class="notes">${notas.map(n=>'· '+escapeHtml(n)).join('<br>')}</div>` : ''}
     <div class="players-panel">
       <div class="players-cols">
         <div>
@@ -820,6 +836,8 @@ function teamNamesMatch(a, b){
 }
 
 function findTeamByName(apiName, league){
+  // Otras competiciones: solo nombre exacto (Dundee ≠ Dundee United)
+  if(league==='otra') return Object.keys(db.teams).find(id=>db.teams[id].league==='otra' && db.teams[id].name.trim().toLowerCase()===String(apiName).trim().toLowerCase()) || null;
   const match = Object.entries(db.teams).find(([id,t]) => t.league===league && teamNamesMatch(t.name, apiName));
   return match ? match[0] : null;
 }
@@ -933,7 +951,12 @@ async function syncResultadosDesdeAPI(opts={}){
   // Partidos archivados del Historial enlazados con la API (boleto oficial):
   // se les pone el resultado real automáticamente (para el backtest).
   const histByApi = new Map();
-  (db.history||[]).forEach(h=>h.matches.forEach(m=>{ if(m.apiId) histByApi.set(m.apiId, {h, m}); }));
+  (db.history||[]).forEach(h=>h.matches.forEach(m=>{
+    if(!m.apiId) return;
+    if(!histByApi.has(m.apiId)) histByApi.set(m.apiId, []);
+    histByApi.get(m.apiId).push({h, m});
+  }));
+  const enJuego = new Map(((db.jornada && db.jornada.matches)||[]).filter(m=>m.apiId).map(m=>[m.apiId, m]));
 
   db.appliedApiResults = db.appliedApiResults || [];
   const appliedSet = new Set(db.appliedApiResults);
@@ -943,14 +966,16 @@ async function syncResultadosDesdeAPI(opts={}){
   // Aplicar en orden cronológico (el fichero viene del más nuevo al más antiguo)
   items = items.slice().sort((a,b)=>new Date(a.date)-new Date(b.date));
   items.forEach(r=>{
-    if(appliedSet.has(r.id) || !r.resultado || !LEAGUE_CONFIG[r.league]) return;
-    const linked = histByApi.get(r.id);
-    if(linked){
-      const yaManual = !!linked.m.realResult;
-      linked.m.realResult = r.resultado;
-      linked.h.resolved = linked.h.matches.every(mm=>mm.realResult);
-      if(yaManual){ appliedSet.add(r.id); return; } // el Elo ya se actualizó a mano
-    }
+    if(!r.resultado || !LEAGUE_CONFIG[r.league]) return;
+    // 1) Marcar el resultado, aunque el Elo ya se aplicase cuando la jornada
+    //    seguía abierta (antes esos partidos se quedaban sin resultado).
+    const linked = histByApi.get(r.id) || [];
+    const yaManual = linked.some(x=>x.m.realResult);
+    linked.forEach(({h, m})=>{ m.realResult = r.resultado; h.resolved = h.matches.every(mm=>mm.realResult); });
+    if(enJuego.has(r.id)) enJuego.get(r.id).realResult = r.resultado;
+    // 2) Aplicar al Elo una sola vez
+    if(appliedSet.has(r.id)) return;
+    if(yaManual){ appliedSet.add(r.id); return; } // el Elo ya se actualizó a mano
     const homeId = ensureTeamByName(r.home, r.league, createdTeams);
     const awayId = ensureTeamByName(r.away, r.league, createdTeams);
     eloUpdate(db.teams[homeId], db.teams[awayId], r.league, r.resultado);
@@ -1375,7 +1400,14 @@ let autoUpdateMsg = '';       // aviso discreto para la pestaña Jornada
 
 function boletoKey(b){ return b ? `${b.fechaSorteo || ''}#${b.jornada || ''}` : null; }
 /** ¿Este boleto ya se jugó y está archivado en el Historial? */
-function boletoArchivado(b){ return (db.history||[]).some(h=>h.boletoKey && h.boletoKey===boletoKey(b)); }
+function boletoArchivado(b){ return (db.history||[]).some(h=>mismoBoleto(h.boletoKey, boletoKey(b))); }
+/** La web de origen cambia la fecha de una misma jornada: manda el número (con fechas a menos de 60 días). */
+function mismoBoleto(k1, k2){
+  if(!k1 || !k2) return false;
+  if(k1===k2) return true;
+  const [f1,n1] = k1.split('#'), [f2,n2] = k2.split('#');
+  return !!n1 && n1===n2 && Math.abs(new Date(f1)-new Date(f2)) < 60*864e5;
+}
 
 async function fetchJson(path){
   const res = await fetch(path, { cache:'no-store' });
@@ -1398,25 +1430,29 @@ function matchFromBoleto(p, createdTeams){
   };
 }
 
+function boletoLabel(b){
+  const fecha = b.fechaSorteo ? new Date(b.fechaSorteo+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'short'}) : '';
+  return `Jornada ${b.jornada ?? '?'} de La Quiniela${fecha ? ' — ' + fecha : ''}`;
+}
+
 /** Sustituye la jornada activa por el boleto oficial (si había otra abierta, se archiva). */
 function importBoleto(b){
   const createdTeams = [];
-  if(db.jornada && db.jornada.matches.length && db.jornada.boletoKey !== boletoKey(b)){
+  if(db.jornada && db.jornada.matches.length && !mismoBoleto(db.jornada.boletoKey, boletoKey(b))){
     archiveJornada(db.jornada);
   }
-  const prev = db.jornada && db.jornada.boletoKey === boletoKey(b) ? db.jornada : null;
+  const prev = db.jornada && mismoBoleto(db.jornada.boletoKey, boletoKey(b)) ? db.jornada : null;
   const matches = b.partidos.slice().sort((x,y)=>x.n-y.n).map(p=>{
     const m = matchFromBoleto(p, createdTeams);
     // conserva bajas y ajustes que ya hubieras marcado en esta misma jornada
     const old = prev && prev.matches.find(o=>o.boletoN===p.n);
-    if(old){ m.homeAbs = old.homeAbs; m.awayAbs = old.awayAbs; m.qHome = old.qHome; m.qAway = old.qAway; }
+    if(old){ m.homeAbs = old.homeAbs; m.awayAbs = old.awayAbs; m.qHome = old.qHome; m.qAway = old.qAway; ['realResult','snapshot','snapshotModelo'].forEach(k=>{ if(old[k]) m[k] = old[k]; }); }
     return m;
   });
-  const fecha = b.fechaSorteo ? new Date(b.fechaSorteo+'T12:00:00').toLocaleDateString('es-ES',{day:'numeric',month:'short'}) : '';
   db.jornada = {
-    label: `Jornada ${b.jornada ?? '?'} de La Quiniela${fecha ? ' — ' + fecha : ''}`,
+    label: boletoLabel(b),
     boletoKey: boletoKey(b), boletoActualizado: b.actualizado, avisos: b.avisos || [],
-    matches,
+    matches, columnaFoto: prev ? prev.columnaFoto : undefined,
   };
   saveDB();
   return createdTeams;
@@ -1424,8 +1460,9 @@ function importBoleto(b){
 
 /** Misma jornada: solo refresca porcentajes (casas / LAE), que cambian durante la semana. */
 function refreshBoletoPercentages(b){
-  if(!db.jornada || db.jornada.boletoKey !== boletoKey(b)) return false;
+  if(!db.jornada || !mismoBoleto(db.jornada.boletoKey, boletoKey(b))) return false;
   let changed = false;
+  if(db.jornada.boletoKey !== boletoKey(b)){ db.jornada.boletoKey = boletoKey(b); db.jornada.label = boletoLabel(b); changed = true; }
   b.partidos.forEach(p=>{
     const m = db.jornada.matches.find(x=>x.boletoN===p.n);
     if(!m) return;
@@ -1456,9 +1493,10 @@ async function autoUpdate(){
     } else if(!db.jornada || !db.jornada.matches.length){
       const created = importBoleto(boletoRemoto);
       partes.push(`boleto de la jornada ${boletoRemoto.jornada} cargado` + (created.length ? ` (${created.length} equipo(s) nuevos con Elo 1500)` : ''));
-    } else if(db.jornada.boletoKey === boletoKey(boletoRemoto)){
+    } else if(mismoBoleto(db.jornada.boletoKey, boletoKey(boletoRemoto))){
       // Si la Action ha corregido el emparejado (liga/partido), recargar conservando bajas y ajustes
-      const relink = boletoRemoto.partidos.some(p=>{ const m = db.jornada.matches.find(x=>x.boletoN===p.n); return m && (m.apiId||null) !== (p.fixtureId||null); });
+      const relink = boletoRemoto.partidos.some(p=>{ const m = db.jornada.matches.find(x=>x.boletoN===p.n); return m && ((m.apiId||null) !== (p.fixtureId||null)
+        || (m.league==='otra' && !p.league && [[m.homeId,p.home||p.local],[m.awayId,p.away||p.visitante]].some(([id,n])=>(ensureTeam(id)||{}).name !== n))); });
       if(relink){ importBoleto(boletoRemoto); partes.push('boleto actualizado'); }
       else if(refreshBoletoPercentages(boletoRemoto)) partes.push('porcentajes del boleto actualizados');
     }
@@ -1467,20 +1505,34 @@ async function autoUpdate(){
   render();
 }
 
-function archiveJornada(j){
-  // Guarda la foto de las probabilidades y la columna jugada para el backtest
+/**
+ * Foto de probabilidades y columna. Se renueva mientras no haya empezado la
+ * jornada; después queda fija, para que el backtest no use un Elo que ya
+ * conoce los resultados.
+ */
+function fotoJornada(j, forzar){
+  if(!j || !j.matches.length) return;
+  const fechas = j.matches.map(m=>m.date ? +new Date(m.date) : NaN).filter(x=>!isNaN(x));
+  const empezada = j.matches.some(m=>m.realResult) || (fechas.length && Date.now() >= Math.min(...fechas));
+  if(j.columnaFoto && empezada) return;
+  if(!forzar && (empezada || !resultadosCache)) return;
   j.matches.forEach(m=>{
     const p = matchProbs(m);
     if(p) m.snapshot = { p1:p.p1, pX:p.pX, p2:p.p2 };
-    // Modelo puro (sin casas ni empuje) para poder comparar pesos después
-    const pred = computePrediction(m);
-    if(pred) m.snapshotModelo = { p1:pred.pH, pX:pred.pD, p2:pred.pA };
+    // Modelo puro (sin casas) para poder comparar pesos después
+    if(p) m.snapshotModelo = { p1:p.pred.pH, pX:p.pred.pD, p2:p.pred.pA };
   });
   const col = buildColumn(j);
+  j.columnaFoto = col ? { D: col.D, T: col.T, signs: col.rows.map(r=>r.signs) } : null;
+  saveDB();
+}
+
+function archiveJornada(j){
+  fotoJornada(j, true);
   db.history.unshift({
-    label: j.label, matches: j.matches, resolved:false, date: new Date().toISOString(),
+    label: j.label, matches: j.matches, resolved: j.matches.every(m=>m.realResult), date: new Date().toISOString(),
     boletoKey: j.boletoKey || null,
-    columna: col ? { D: col.D, T: col.T, signs: col.rows.map(r=>r.signs) } : null,
+    columna: j.columnaFoto || null,
   });
 }
 
@@ -1509,8 +1561,42 @@ function matchProbs(m){
       fuente = `modelo ${Math.round((1-w)*100)}% · casas ${Math.round(w*100)}%`;
     }
   }
+  else if(m.league === 'otra' && m.casasGoles && m.casasGoles.local && m.casasGoles.visitante){
+    // Pleno al 15: no hay 1/X/2 de las casas, pero sí goles por equipo
+    [p1,pX,p2] = outcomeProbsFromMatrix(scoreMatrix(golesMedios(m.casasGoles.local), golesMedios(m.casasGoles.visitante)));
+    fuente = 'casas';
+  }
+  else if(m.league === 'otra') fuente = 'sin datos';
   const s = p1+pX+p2;
   return { p1:p1/s, pX:pX/s, p2:p2/s, fuente, pred };
+}
+
+/** Goles medios a partir de los porcentajes 0/1/2/M (M ≈ 3,4 goles). */
+function golesMedios(g){ return Math.max(0.1, (g['1']||0) + 2*(g['2']||0) + 3.4*(g['M']||0)); }
+
+/**
+ * Marcador más probable coherente con las probabilidades finales: conserva el
+ * total de goles esperado, lo reparte entre los equipos hasta reproducir la
+ * diferencia P(1)-P(2) y elige el marcador más probable DENTRO del signo
+ * pronosticado (en conjunto, el 1-1 suele ganar aunque el favorito sea claro).
+ */
+function marcadorPara(m, pr, sign){
+  const home = ensureTeam(m.homeId), away = ensureTeam(m.awayId);
+  const [h0,a0] = expectedGoals(home, away, LEAGUE_CONFIG[m.league], effectiveAbsences(m,'home',home), effectiveAbsences(m,'away',away), m.qHome||0, m.qAway||0);
+  const total = h0 + a0, objetivo = pr.p1 - pr.p2;
+  let lo = 0.03, hi = 0.97;
+  for(let i=0;i<30;i++){
+    const f = (lo+hi)/2;
+    const [a,,b] = outcomeProbsFromMatrix(scoreMatrix(total*f, total*(1-f)));
+    if(a-b < objetivo) lo = f; else hi = f;
+  }
+  const mat = scoreMatrix(total*lo, total*(1-lo));
+  let best = [0,0], bv = -1;
+  mat.forEach((row,i)=>row.forEach((v,j)=>{
+    const s = i>j ? '1' : i===j ? 'X' : '2';
+    if(s===sign && v>bv){ bv = v; best = [i,j]; }
+  }));
+  return best;
 }
 
 function plenoFor(m){
@@ -1558,6 +1644,7 @@ function buildColumn(j){
    ========================================================================== */
 
 function renderColumna(){
+  fotoJornada(db.jornada);
   fabBar.innerHTML = '';
   if(!db.jornada || db.jornada.matches.length===0){
     app.innerHTML = `<div class="empty"><div class="big">Todavía no hay boleto cargado.<br>Se carga solo en cuanto la Action publica <span class="mono">data/boleto.json</span>.</div>
@@ -1894,7 +1981,7 @@ async function openBoletoImport(){
   try { boletoRemoto = await fetchJson('./data/boleto.json'); }
   catch(e){ alert('Aún no existe data/boleto.json. Lanza la Action en GitHub (Actions → Actualizar datos de Quiniela → Run workflow).'); return; }
   if(!boletoRemoto.partidos || boletoRemoto.partidos.length < 14){ alert('El boleto publicado está incompleto. Revisa el log de la Action.'); return; }
-  const msg = db.jornada && db.jornada.matches.length && db.jornada.boletoKey !== boletoKey(boletoRemoto)
+  const msg = db.jornada && db.jornada.matches.length && !mismoBoleto(db.jornada.boletoKey, boletoKey(boletoRemoto))
     ? `Se archivará la jornada actual en el Historial y se cargará el boleto de la jornada ${boletoRemoto.jornada}. ¿Continuar?`
     : `¿Cargar el boleto de la jornada ${boletoRemoto.jornada}?`;
   if(boletoArchivado(boletoRemoto) && !confirm('Esta jornada ya la cerraste y está en el Historial. ¿Cargarla otra vez?')) return;
@@ -2049,16 +2136,27 @@ function renderHistorial(){
   <div style="margin-bottom:18px;"><button class="primary" id="btnSyncAPI">↓ Sincronizar API</button></div>`;
   db.history.forEach((h, hIdx)=>{
     html += `<h2 class="section-title">${escapeHtml(h.label)} ${h.resolved?'✓':''}</h2>`;
+    const toSign = {H:'1',D:'X',A:'2'};
+    const comb = splitJornada(h).comb;
+    const signs = h.columna && h.columna.signs && h.columna.signs.length===comb.length ? h.columna.signs : null;
+    const conRes = comb.filter(m=>m.realResult).length;
+    if(signs && conRes){
+      const ok = comb.filter((m,i)=>m.realResult && signs[i].includes(toSign[m.realResult])).length;
+      html += `<div class="info-box"><b>${ok} aciertos</b> de ${conRes} partidos con resultado, según la columna guardada (${h.columna.D} dobles, ${h.columna.T} triples).</div>`;
+    }
     h.matches.forEach((m, mIdx)=>{
       const home = ensureTeam(m.homeId), away = ensureTeam(m.awayId);
       if(!home||!away) return;
       const result = m.realResult;
       html += `<div class="team-card">
         <div class="head"><b>${escapeHtml(home.name)} - ${escapeHtml(away.name)}</b></div>
+        ${(()=>{ const i = comb.indexOf(m); if(!signs || i<0) return '';
+          const v = !result ? '' : signs[i].includes(toSign[result]) ? ' ✅' : ' ❌';
+          return `<div class="hint">Columna: <b>${signs[i]}</b>${v}</div>`; })()}
         <div style="margin-top:8px; display:flex; gap:8px;">
-          <button class="small ${result==='H'?'baja':''}" data-h="${hIdx}" data-m="${mIdx}" data-r="H">1</button>
-          <button class="small ${result==='D'?'baja':''}" data-h="${hIdx}" data-m="${mIdx}" data-r="D">X</button>
-          <button class="small ${result==='A'?'baja':''}" data-h="${hIdx}" data-m="${mIdx}" data-r="A">2</button>
+          <button class="small ${result==='H'?'marcado':''}" data-h="${hIdx}" data-m="${mIdx}" data-r="H">1</button>
+          <button class="small ${result==='D'?'marcado':''}" data-h="${hIdx}" data-m="${mIdx}" data-r="D">X</button>
+          <button class="small ${result==='A'?'marcado':''}" data-h="${hIdx}" data-m="${mIdx}" data-r="A">2</button>
         </div>
       </div>`;
     });
