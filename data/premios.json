@@ -1,0 +1,29 @@
+[
+  {
+    "jornada": 31,
+    "fecha": "2026-12-24",
+    "recaudacion": 3169171.5,
+    "categorias": {
+      "10": {
+        "acertantes": 671942,
+        "premio": 0
+      },
+      "11": {
+        "acertantes": 351731,
+        "premio": 0
+      },
+      "12": {
+        "acertantes": 109637,
+        "premio": 4.34
+      },
+      "13": {
+        "acertantes": 16673,
+        "premio": 14.26
+      },
+      "14": {
+        "acertantes": 929,
+        "premio": 545.82
+      }
+    }
+  }
+]
