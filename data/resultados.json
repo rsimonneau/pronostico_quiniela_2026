@@ -11,6 +11,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401879202",
+    "league": "otra",
+    "date": "2026-12-21T20:00Z",
+    "round": "Semana 2026-12-21",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "golesLocal": 0,
+    "golesVisitante": 2,
+    "resultado": "A"
+  },
+  {
     "id": "espn_401883300",
     "league": "segunda",
     "date": "2026-12-21T19:30Z",
@@ -88,6 +99,17 @@
     "resultado": "H"
   },
   {
+    "id": "espn_401879204",
+    "league": "otra",
+    "date": "2026-12-20T16:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "golesLocal": 3,
+    "golesVisitante": 2,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564794",
     "league": "primera",
     "date": "2026-12-20T15:15:00Z",
@@ -107,6 +129,50 @@
     "away": "Real Oviedo",
     "golesLocal": 0,
     "golesVisitante": 0,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401878304",
+    "league": "otra",
+    "date": "2026-12-20T14:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Rangers",
+    "away": "Heart of Midlothian",
+    "golesLocal": 4,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401878739",
+    "league": "otra",
+    "date": "2026-12-20T14:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Brighton & Hove Albion",
+    "away": "Ipswich Town",
+    "golesLocal": 4,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401879198",
+    "league": "otra",
+    "date": "2026-12-20T14:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Nottingham Forest",
+    "away": "Everton",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401878738",
+    "league": "otra",
+    "date": "2026-12-20T14:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Sunderland",
+    "away": "Crystal Palace",
+    "golesLocal": 2,
+    "golesVisitante": 2,
     "resultado": "D"
   },
   {
@@ -130,6 +196,17 @@
     "golesLocal": 1,
     "golesVisitante": 1,
     "resultado": "D"
+  },
+  {
+    "id": "espn_401878308",
+    "league": "otra",
+    "date": "2026-12-20T12:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Aberdeen",
+    "away": "Celtic",
+    "golesLocal": 0,
+    "golesVisitante": 3,
+    "resultado": "A"
   },
   {
     "id": "fd_564793",
@@ -187,6 +264,17 @@
     "resultado": "D"
   },
   {
+    "id": "espn_401879200",
+    "league": "otra",
+    "date": "2026-12-19T17:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Liverpool",
+    "away": "Tottenham Hotspur",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
     "id": "fd_564791",
     "league": "primera",
     "date": "2026-12-19T15:15:00Z",
@@ -209,6 +297,83 @@
     "resultado": "A"
   },
   {
+    "id": "espn_401878740",
+    "league": "otra",
+    "date": "2026-12-19T15:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "AFC Bournemouth",
+    "away": "Coventry City",
+    "golesLocal": 1,
+    "golesVisitante": 1,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401879201",
+    "league": "otra",
+    "date": "2026-12-19T15:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Leeds United",
+    "away": "Fulham",
+    "golesLocal": 3,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401879199",
+    "league": "otra",
+    "date": "2026-12-19T15:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "golesLocal": 2,
+    "golesVisitante": 1,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401878307",
+    "league": "otra",
+    "date": "2026-12-19T15:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Dundee United",
+    "away": "Kilmarnock",
+    "golesLocal": 1,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401878306",
+    "league": "otra",
+    "date": "2026-12-19T15:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Hibernian",
+    "away": "St Johnstone",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
+    "id": "espn_401878305",
+    "league": "otra",
+    "date": "2026-12-19T15:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "Motherwell",
+    "away": "Dundee",
+    "golesLocal": 2,
+    "golesVisitante": 0,
+    "resultado": "H"
+  },
+  {
+    "id": "espn_401878303",
+    "league": "otra",
+    "date": "2026-12-19T15:00Z",
+    "round": "Semana 2026-12-14",
+    "home": "St Mirren",
+    "away": "Falkirk",
+    "golesLocal": 2,
+    "golesVisitante": 2,
+    "resultado": "D"
+  },
+  {
     "id": "fd_564797",
     "league": "primera",
     "date": "2026-12-19T13:00:00Z",
@@ -229,6 +394,17 @@
     "golesLocal": 2,
     "golesVisitante": 1,
     "resultado": "H"
+  },
+  {
+    "id": "espn_401879203",
+    "league": "otra",
+    "date": "2026-12-19T12:30Z",
+    "round": "Semana 2026-12-14",
+    "home": "Brentford",
+    "away": "Newcastle United",
+    "golesLocal": 1,
+    "golesVisitante": 4,
+    "resultado": "A"
   },
   {
     "id": "espn_401882466",

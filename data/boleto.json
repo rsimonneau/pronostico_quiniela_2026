@@ -1,6 +1,6 @@
 {
   "fuente": "https://www.laranadetrespatas.com/quiniela-inteligente",
-  "actualizado": "2026-12-24T21:58:01.509Z",
+  "actualizado": "2026-12-25T09:22:20.809Z",
   "jornada": 32,
   "fechaSorteo": "2026-12-31",
   "partidos": [
@@ -18,11 +18,11 @@
         "2": 0.16,
         "X": 0.23
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878737",
       "home": "ASTON VILLA",
       "away": "LEEDS",
-      "date": null
+      "date": "2026-12-26T12:30Z"
     },
     {
       "n": 2,
@@ -38,11 +38,11 @@
         "2": 0.12,
         "X": 0.23
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401879197",
       "home": "EVERTON",
       "away": "SUNDERLAND",
-      "date": null
+      "date": "2026-12-26T15:00Z"
     },
     {
       "n": 3,
@@ -58,11 +58,11 @@
         "2": 0.59,
         "X": 0.22
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878734",
       "home": "FULHAM",
       "away": "BRIGHTON",
-      "date": null
+      "date": "2026-12-26T15:00Z"
     },
     {
       "n": 4,
@@ -78,11 +78,11 @@
         "2": 0.64,
         "X": 0.19
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401879196",
       "home": "IPSWICH TOWN",
       "away": "BRENTFORD",
-      "date": null
+      "date": "2026-12-26T15:00Z"
     },
     {
       "n": 5,
@@ -98,11 +98,11 @@
         "2": 0.16,
         "X": 0.25
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878731",
       "home": "TOTTENHAM",
       "away": "BOURNEMOUTH",
-      "date": null
+      "date": "2026-12-26T15:00Z"
     },
     {
       "n": 6,
@@ -118,11 +118,11 @@
         "2": 0.69,
         "X": 0.17
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878733",
       "home": "HULL CITY",
       "away": "LIVERPOOL",
-      "date": null
+      "date": "2026-12-26T17:30Z"
     },
     {
       "n": 7,
@@ -138,11 +138,11 @@
         "2": 0.58,
         "X": 0.22
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878732",
       "home": "NEWCASTLE",
       "away": "MANCHESTER CITY",
-      "date": null
+      "date": "2026-12-26T20:00Z"
     },
     {
       "n": 8,
@@ -158,11 +158,11 @@
         "2": 0.72,
         "X": 0.15
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878736",
       "home": "COVENTRY",
       "away": "CHELSEA",
-      "date": null
+      "date": "2026-12-27T14:00Z"
     },
     {
       "n": 9,
@@ -178,11 +178,11 @@
         "2": 0.19,
         "X": 0.24
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401879195",
       "home": "MANCHESTER UNITED",
       "away": "NOTTINGHAM FOREST",
-      "date": null
+      "date": "2026-12-27T16:30Z"
     },
     {
       "n": 10,
@@ -198,11 +198,11 @@
         "2": 0.08,
         "X": 0.1
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878302",
       "home": "CELTIC",
       "away": "MOTHERWELL",
-      "date": null
+      "date": "2026-12-26T15:00Z"
     },
     {
       "n": 11,
@@ -218,11 +218,11 @@
         "2": 0.24,
         "X": 0.3
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878301",
       "home": "DUNDEE",
       "away": "ST. MIRREN",
-      "date": null
+      "date": "2026-12-26T15:00Z"
     },
     {
       "n": 12,
@@ -238,11 +238,11 @@
         "2": 0.29,
         "X": 0.33
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878300",
       "home": "FALKIRK",
       "away": "DUNDEE UNITED",
-      "date": null
+      "date": "2026-12-26T15:00Z"
     },
     {
       "n": 13,
@@ -258,11 +258,11 @@
         "2": 0.24,
         "X": 0.26
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878297",
       "home": "ST. JOHNSTONE",
       "away": "ABERDEEN",
-      "date": null
+      "date": "2026-12-26T15:00Z"
     },
     {
       "n": 14,
@@ -278,11 +278,11 @@
         "2": 0.75,
         "X": 0.12
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878298",
       "home": "KILMARNOCK",
       "away": "RANGERS",
-      "date": null
+      "date": "2026-12-26T17:45Z"
     },
     {
       "n": 15,
@@ -319,28 +319,12 @@
           "M": 0.46
         }
       },
-      "league": null,
-      "fixtureId": null,
+      "league": "otra",
+      "fixtureId": "espn_401878735",
       "home": "CRYSTAL PALACE",
       "away": "ARSENAL",
-      "date": null
+      "date": "2026-12-27T19:00Z"
     }
   ],
-  "avisos": [
-    "Partido 1 (ASTON VILLA - LEEDS) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 2 (EVERTON - SUNDERLAND) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 3 (FULHAM - BRIGHTON) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 4 (IPSWICH TOWN - BRENTFORD) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 5 (TOTTENHAM - BOURNEMOUTH) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 6 (HULL CITY - LIVERPOOL) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 7 (NEWCASTLE - MANCHESTER CITY) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 8 (COVENTRY - CHELSEA) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 9 (MANCHESTER UNITED - NOTTINGHAM FOREST) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 10 (CELTIC - MOTHERWELL) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 11 (DUNDEE - ST. MIRREN) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 12 (FALKIRK - DUNDEE UNITED) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 13 (ST. JOHNSTONE - ABERDEEN) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 14 (KILMARNOCK - RANGERS) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\".",
-    "Partido 15 (CRYSTAL PALACE - ARSENAL) no encontrado en Primera/Segunda/Liga F: se tratará como \"otra competición\"."
-  ]
+  "avisos": []
 }
