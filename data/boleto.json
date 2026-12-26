@@ -1,329 +1,260 @@
 {
   "fuente": "https://www.laranadetrespatas.com/quiniela-inteligente",
-  "actualizado": "2026-12-26T12:55:29.670Z",
-  "jornada": 32,
+  "actualizado": "2026-12-26T20:50:45.791Z",
+  "jornada": 33,
   "fechaSorteo": "2026-12-31",
   "partidos": [
     {
       "n": 1,
-      "local": "ASTON VILLA",
-      "visitante": "LEEDS",
+      "local": "RAYO VALLECANO",
+      "visitante": "AT. MADRID",
       "casas": {
-        "1": 0.44,
-        "2": 0.29,
-        "X": 0.27
+        "1": 0.21,
+        "2": 0.54,
+        "X": 0.25
       },
-      "lae": {
-        "1": 0.62,
-        "2": 0.15,
-        "X": 0.23
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878737",
-      "home": "ASTON VILLA",
-      "away": "LEEDS",
-      "date": "2026-12-26T12:30Z"
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564807",
+      "home": "Rayo Vallecano de Madrid",
+      "away": "Club Atlético de Madrid",
+      "date": "2027-01-02T13:00:00Z"
     },
     {
       "n": 2,
-      "local": "EVERTON",
-      "visitante": "SUNDERLAND",
+      "local": "LEVANTE",
+      "visitante": "VALENCIA",
+      "casas": {
+        "1": 0.37,
+        "2": 0.35,
+        "X": 0.28
+      },
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564800",
+      "home": "Levante UD",
+      "away": "Valencia CF",
+      "date": "2027-01-02T15:15:00Z"
+    },
+    {
+      "n": 3,
+      "local": "REAL SOCIEDAD",
+      "visitante": "OSASUNA",
+      "casas": {
+        "1": 0.56,
+        "2": 0.2,
+        "X": 0.24
+      },
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564799",
+      "home": "Real Sociedad de Fútbol",
+      "away": "CA Osasuna",
+      "date": "2027-01-02T17:30:00Z"
+    },
+    {
+      "n": 4,
+      "local": "VILLARREAL",
+      "visitante": "SEVILLA",
+      "casas": {
+        "1": 0.49,
+        "2": 0.26,
+        "X": 0.25
+      },
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564806",
+      "home": "Villarreal CF",
+      "away": "Sevilla FC",
+      "date": "2027-01-03T13:00:00Z"
+    },
+    {
+      "n": 5,
+      "local": "REAL MADRID",
+      "visitante": "GETAFE",
+      "casas": {
+        "1": 0.86,
+        "2": 0.04,
+        "X": 0.1
+      },
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564798",
+      "home": "Real Madrid CF",
+      "away": "Getafe CF",
+      "date": "2027-01-03T15:15:00Z"
+    },
+    {
+      "n": 6,
+      "local": "MÁLAGA",
+      "visitante": "ELCHE",
+      "casas": {
+        "1": 0.37,
+        "2": 0.36,
+        "X": 0.27
+      },
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564802",
+      "home": "Málaga CF",
+      "away": "Elche CF",
+      "date": "2027-01-03T17:30:00Z"
+    },
+    {
+      "n": 7,
+      "local": "RACING SANTANDER",
+      "visitante": "ATHLETIC CLUB",
+      "casas": {
+        "1": 0.24,
+        "2": 0.53,
+        "X": 0.23
+      },
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564801",
+      "home": "Real Racing Club de Santander",
+      "away": "Athletic Club",
+      "date": "2027-01-03T17:30:00Z"
+    },
+    {
+      "n": 8,
+      "local": "CELTA",
+      "visitante": "DEPORTIVO",
+      "casas": {
+        "1": 0.51,
+        "2": 0.22,
+        "X": 0.27
+      },
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564804",
+      "home": "RC Celta de Vigo",
+      "away": "RC Deportivo La Coruña",
+      "date": "2027-01-03T20:00:00Z"
+    },
+    {
+      "n": 9,
+      "local": "BETIS",
+      "visitante": "ALAVÉS",
+      "casas": {
+        "1": 0.56,
+        "2": 0.21,
+        "X": 0.23
+      },
+      "lae": null,
+      "league": "primera",
+      "fixtureId": "fd_564803",
+      "home": "Real Betis Balompié",
+      "away": "Deportivo Alavés",
+      "date": "2027-01-04T20:00:00Z"
+    },
+    {
+      "n": 10,
+      "local": "GIRONA",
+      "visitante": "SABADELL",
+      "casas": {
+        "1": 0.51,
+        "2": 0.21,
+        "X": 0.28
+      },
+      "lae": null,
+      "league": "segunda",
+      "fixtureId": "espn_401883075",
+      "home": "Girona",
+      "away": "CD Sabadell",
+      "date": "2027-01-02T15:15Z"
+    },
+    {
+      "n": 11,
+      "local": "R. VALLADOLID",
+      "visitante": "BURGOS",
       "casas": {
         "1": 0.5,
         "2": 0.22,
         "X": 0.28
       },
-      "lae": {
-        "1": 0.66,
-        "2": 0.11,
-        "X": 0.23
-      },
-      "league": "otra",
-      "fixtureId": "espn_401879197",
-      "home": "EVERTON",
-      "away": "SUNDERLAND",
-      "date": "2026-12-26T15:00Z"
-    },
-    {
-      "n": 3,
-      "local": "FULHAM",
-      "visitante": "BRIGHTON",
-      "casas": {
-        "1": 0.24,
-        "2": 0.5,
-        "X": 0.26
-      },
-      "lae": {
-        "1": 0.18,
-        "2": 0.61,
-        "X": 0.21
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878734",
-      "home": "FULHAM",
-      "away": "BRIGHTON",
-      "date": "2026-12-26T15:00Z"
-    },
-    {
-      "n": 4,
-      "local": "IPSWICH TOWN",
-      "visitante": "BRENTFORD",
-      "casas": {
-        "1": 0.21,
-        "2": 0.56,
-        "X": 0.23
-      },
-      "lae": {
-        "1": 0.16,
-        "2": 0.66,
-        "X": 0.18
-      },
-      "league": "otra",
-      "fixtureId": "espn_401879196",
-      "home": "IPSWICH TOWN",
-      "away": "BRENTFORD",
-      "date": "2026-12-26T15:00Z"
-    },
-    {
-      "n": 5,
-      "local": "TOTTENHAM",
-      "visitante": "BOURNEMOUTH",
-      "casas": {
-        "1": 0.42,
-        "2": 0.31,
-        "X": 0.27
-      },
-      "lae": {
-        "1": 0.59,
-        "2": 0.16,
-        "X": 0.25
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878731",
-      "home": "TOTTENHAM",
-      "away": "BOURNEMOUTH",
-      "date": "2026-12-26T15:00Z"
-    },
-    {
-      "n": 6,
-      "local": "HULL CITY",
-      "visitante": "LIVERPOOL",
-      "casas": {
-        "1": 0.15,
-        "2": 0.63,
-        "X": 0.22
-      },
-      "lae": {
-        "1": 0.13,
-        "2": 0.71,
-        "X": 0.16
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878733",
-      "home": "HULL CITY",
-      "away": "LIVERPOOL",
-      "date": "2026-12-26T17:30Z"
-    },
-    {
-      "n": 7,
-      "local": "NEWCASTLE",
-      "visitante": "MANCHESTER CITY",
-      "casas": {
-        "1": 0.25,
-        "2": 0.51,
-        "X": 0.24
-      },
-      "lae": {
-        "1": 0.19,
-        "2": 0.6,
-        "X": 0.21
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878732",
-      "home": "NEWCASTLE",
-      "away": "MANCHESTER CITY",
-      "date": "2026-12-26T20:00Z"
-    },
-    {
-      "n": 8,
-      "local": "COVENTRY",
-      "visitante": "CHELSEA",
-      "casas": {
-        "1": 0.21,
-        "2": 0.57,
-        "X": 0.22
-      },
-      "lae": {
-        "1": 0.12,
-        "2": 0.74,
-        "X": 0.14
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878736",
-      "home": "COVENTRY",
-      "away": "CHELSEA",
-      "date": "2026-12-27T14:00Z"
-    },
-    {
-      "n": 9,
-      "local": "MANCHESTER UNITED",
-      "visitante": "NOTTINGHAM FOREST",
-      "casas": {
-        "1": 0.47,
-        "2": 0.28,
-        "X": 0.25
-      },
-      "lae": {
-        "1": 0.57,
-        "2": 0.19,
-        "X": 0.24
-      },
-      "league": "otra",
-      "fixtureId": "espn_401879195",
-      "home": "MANCHESTER UNITED",
-      "away": "NOTTINGHAM FOREST",
-      "date": "2026-12-27T16:30Z"
-    },
-    {
-      "n": 10,
-      "local": "CELTIC",
-      "visitante": "MOTHERWELL",
-      "casas": {
-        "1": 0.78,
-        "2": 0.09,
-        "X": 0.13
-      },
-      "lae": {
-        "1": 0.84,
-        "2": 0.07,
-        "X": 0.09
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878302",
-      "home": "CELTIC",
-      "away": "MOTHERWELL",
-      "date": "2026-12-26T15:00Z"
-    },
-    {
-      "n": 11,
-      "local": "DUNDEE",
-      "visitante": "ST. MIRREN",
-      "casas": {
-        "1": 0.41,
-        "2": 0.34,
-        "X": 0.25
-      },
-      "lae": {
-        "1": 0.46,
-        "2": 0.24,
-        "X": 0.3
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878301",
-      "home": "DUNDEE",
-      "away": "ST. MIRREN",
-      "date": "2026-12-26T15:00Z"
+      "lae": null,
+      "league": "segunda",
+      "fixtureId": "espn_401882284",
+      "home": "Real Valladolid",
+      "away": "Burgos",
+      "date": "2027-01-02T17:30Z"
     },
     {
       "n": 12,
-      "local": "FALKIRK",
-      "visitante": "DUNDEE UNITED",
+      "local": "GRANADA",
+      "visitante": "ALMERÍA",
       "casas": {
-        "1": 0.36,
-        "2": 0.38,
-        "X": 0.26
+        "1": 0.37,
+        "2": 0.35,
+        "X": 0.28
       },
-      "lae": {
-        "1": 0.38,
-        "2": 0.3,
-        "X": 0.32
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878300",
-      "home": "FALKIRK",
-      "away": "DUNDEE UNITED",
-      "date": "2026-12-26T15:00Z"
+      "lae": null,
+      "league": "segunda",
+      "fixtureId": "espn_401883074",
+      "home": "Granada",
+      "away": "Almería",
+      "date": "2027-01-02T20:00Z"
     },
     {
       "n": 13,
-      "local": "ST. JOHNSTONE",
-      "visitante": "ABERDEEN",
+      "local": "LAS PALMAS",
+      "visitante": "TENERIFE",
       "casas": {
-        "1": 0.39,
-        "2": 0.34,
-        "X": 0.27
+        "1": 0.44,
+        "2": 0.26,
+        "X": 0.3
       },
-      "lae": {
-        "1": 0.5,
-        "2": 0.24,
-        "X": 0.26
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878297",
-      "home": "ST. JOHNSTONE",
-      "away": "ABERDEEN",
-      "date": "2026-12-26T15:00Z"
+      "lae": null,
+      "league": "segunda",
+      "fixtureId": "espn_401883073",
+      "home": "Las Palmas",
+      "away": "Tenerife",
+      "date": "2027-01-03T17:30Z"
     },
     {
       "n": 14,
-      "local": "KILMARNOCK",
-      "visitante": "RANGERS",
+      "local": "R. OVIEDO",
+      "visitante": "CASTELLÓN",
       "casas": {
-        "1": 0.11,
-        "2": 0.72,
-        "X": 0.17
+        "1": 0.24,
+        "2": 0.49,
+        "X": 0.27
       },
-      "lae": {
-        "1": 0.12,
-        "2": 0.77,
-        "X": 0.11
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878298",
-      "home": "KILMARNOCK",
-      "away": "RANGERS",
-      "date": "2026-12-26T17:45Z"
+      "lae": null,
+      "league": "segunda",
+      "fixtureId": "espn_401883071",
+      "home": "Real Oviedo",
+      "away": "Castellón",
+      "date": "2027-01-03T17:30Z"
     },
     {
       "n": 15,
-      "local": "CRYSTAL PALACE",
-      "visitante": "ARSENAL",
+      "local": "ESPANYOL",
+      "visitante": "BARCELONA",
       "pleno": true,
       "casas": null,
       "lae": null,
       "casasGoles": {
         "local": {
-          "0": 0.43,
-          "1": 0.36,
-          "2": 0.15,
-          "M": 0.06
+          "0": 0.48,
+          "1": 0.35,
+          "2": 0.13,
+          "M": 0.04
         },
         "visitante": {
-          "0": 0.12,
-          "1": 0.26,
-          "2": 0.27,
-          "M": 0.35
+          "0": 0.09,
+          "1": 0.21,
+          "2": 0.26,
+          "M": 0.44
         }
       },
-      "laeGoles": {
-        "local": {
-          "0": 0.24,
-          "1": 0.57,
-          "2": 0.14,
-          "M": 0.05
-        },
-        "visitante": {
-          "0": 0.05,
-          "1": 0.13,
-          "2": 0.35,
-          "M": 0.47
-        }
-      },
-      "league": "otra",
-      "fixtureId": "espn_401878735",
-      "home": "CRYSTAL PALACE",
-      "away": "ARSENAL",
-      "date": "2026-12-27T19:00Z"
+      "laeGoles": null,
+      "league": "primera",
+      "fixtureId": "fd_564805",
+      "home": "RCD Espanyol de Barcelona",
+      "away": "FC Barcelona",
+      "date": "2027-01-02T20:00:00Z"
     }
   ],
   "avisos": []
