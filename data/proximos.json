@@ -1,13 +1,5 @@
 [
   {
-    "id": "espn_401878732",
-    "league": "otra",
-    "date": "2026-12-26T20:00Z",
-    "round": "Semana 2026-12-21",
-    "home": "Newcastle United",
-    "away": "Manchester City"
-  },
-  {
     "id": "espn_401878299",
     "league": "otra",
     "date": "2026-12-27T12:00Z",
@@ -502,5 +494,37 @@
     "round": "Semana 2027-01-04",
     "home": "Sunderland",
     "away": "Liverpool"
+  },
+  {
+    "id": "espn_401879175",
+    "league": "otra",
+    "date": "2027-01-06T19:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Crystal Palace",
+    "away": "Chelsea"
+  },
+  {
+    "id": "espn_401879173",
+    "league": "otra",
+    "date": "2027-01-06T19:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Fulham",
+    "away": "Tottenham Hotspur"
+  },
+  {
+    "id": "espn_401879172",
+    "league": "otra",
+    "date": "2027-01-06T19:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Ipswich Town",
+    "away": "Coventry City"
+  },
+  {
+    "id": "espn_401879171",
+    "league": "otra",
+    "date": "2027-01-06T20:15Z",
+    "round": "Semana 2027-01-04",
+    "home": "Leeds United",
+    "away": "Manchester City"
   }
 ]
