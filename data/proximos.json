@@ -1,37 +1,5 @@
 [
   {
-    "id": "espn_401878299",
-    "league": "otra",
-    "date": "2026-12-27T12:00Z",
-    "round": "Semana 2026-12-21",
-    "home": "Heart of Midlothian",
-    "away": "Hibernian"
-  },
-  {
-    "id": "espn_401878736",
-    "league": "otra",
-    "date": "2026-12-27T14:00Z",
-    "round": "Semana 2026-12-21",
-    "home": "Coventry City",
-    "away": "Chelsea"
-  },
-  {
-    "id": "espn_401879195",
-    "league": "otra",
-    "date": "2026-12-27T16:30Z",
-    "round": "Semana 2026-12-21",
-    "home": "Manchester United",
-    "away": "Nottingham Forest"
-  },
-  {
-    "id": "espn_401878735",
-    "league": "otra",
-    "date": "2026-12-27T19:00Z",
-    "round": "Semana 2026-12-21",
-    "home": "Crystal Palace",
-    "away": "Arsenal"
-  },
-  {
     "id": "espn_401879190",
     "league": "otra",
     "date": "2026-12-29T19:30Z",
