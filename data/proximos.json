@@ -494,5 +494,13 @@
     "round": "Semana 2027-01-04",
     "home": "Leeds United",
     "away": "Manchester City"
+  },
+  {
+    "id": "espn_401879170",
+    "league": "otra",
+    "date": "2027-01-07T20:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Manchester United",
+    "away": "Newcastle United"
   }
 ]
