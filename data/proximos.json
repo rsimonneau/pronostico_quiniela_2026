@@ -502,5 +502,29 @@
     "round": "Semana 2027-01-04",
     "home": "Manchester United",
     "away": "Newcastle United"
+  },
+  {
+    "id": "espn_401882422",
+    "league": "liga_f",
+    "date": "2027-01-08T18:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Real Madrid",
+    "away": "Dux Logroño"
+  },
+  {
+    "id": "espn_401882282",
+    "league": "segunda",
+    "date": "2027-01-08T19:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "CD Sabadell",
+    "away": "Real Valladolid"
+  },
+  {
+    "id": "fd_564809",
+    "league": "primera",
+    "date": "2027-01-08T20:00:00Z",
+    "round": "Jornada 19",
+    "home": "Elche CF",
+    "away": "Getafe CF"
   }
 ]
