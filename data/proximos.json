@@ -1,29 +1,5 @@
 [
   {
-    "id": "espn_401879190",
-    "league": "otra",
-    "date": "2026-12-29T19:30Z",
-    "round": "Semana 2026-12-28",
-    "home": "Hull City",
-    "away": "Leeds United"
-  },
-  {
-    "id": "espn_401879186",
-    "league": "otra",
-    "date": "2026-12-29T19:30Z",
-    "round": "Semana 2026-12-28",
-    "home": "Tottenham Hotspur",
-    "away": "Brighton & Hove Albion"
-  },
-  {
-    "id": "espn_401879192",
-    "league": "otra",
-    "date": "2026-12-29T20:15Z",
-    "round": "Semana 2026-12-28",
-    "home": "Everton",
-    "away": "Manchester City"
-  },
-  {
     "id": "espn_401878730",
     "league": "otra",
     "date": "2026-12-30T19:30Z",
