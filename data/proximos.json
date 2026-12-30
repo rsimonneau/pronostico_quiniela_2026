@@ -502,5 +502,149 @@
     "round": "Jornada 19",
     "home": "Elche CF",
     "away": "Getafe CF"
+  },
+  {
+    "id": "espn_401882423",
+    "league": "liga_f",
+    "date": "2027-01-09T11:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "FC Badalona",
+    "away": "Alavés"
+  },
+  {
+    "id": "espn_401882426",
+    "league": "liga_f",
+    "date": "2027-01-09T11:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Eibar",
+    "away": "Barcelona"
+  },
+  {
+    "id": "fd_564813",
+    "league": "primera",
+    "date": "2027-01-09T13:00:00Z",
+    "round": "Jornada 19",
+    "home": "Club Atlético de Madrid",
+    "away": "Real Racing Club de Santander"
+  },
+  {
+    "id": "espn_401883298",
+    "league": "segunda",
+    "date": "2027-01-09T13:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "RC Celta Fortuna",
+    "away": "Granada"
+  },
+  {
+    "id": "espn_401882424",
+    "league": "liga_f",
+    "date": "2027-01-09T15:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Madrid CFF",
+    "away": "Real Sociedad"
+  },
+  {
+    "id": "espn_401878284",
+    "league": "otra",
+    "date": "2027-01-09T15:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Aberdeen",
+    "away": "Heart of Midlothian"
+  },
+  {
+    "id": "espn_401878283",
+    "league": "otra",
+    "date": "2027-01-09T15:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Celtic",
+    "away": "Dundee"
+  },
+  {
+    "id": "espn_401878281",
+    "league": "otra",
+    "date": "2027-01-09T15:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Hibernian",
+    "away": "Motherwell"
+  },
+  {
+    "id": "espn_401878280",
+    "league": "otra",
+    "date": "2027-01-09T15:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Kilmarnock",
+    "away": "St Mirren"
+  },
+  {
+    "id": "espn_401878279",
+    "league": "otra",
+    "date": "2027-01-09T15:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "St Johnstone",
+    "away": "Falkirk"
+  },
+  {
+    "id": "fd_564812",
+    "league": "primera",
+    "date": "2027-01-09T15:15:00Z",
+    "round": "Jornada 19",
+    "home": "RC Deportivo La Coruña",
+    "away": "Rayo Vallecano de Madrid"
+  },
+  {
+    "id": "espn_401883070",
+    "league": "segunda",
+    "date": "2027-01-09T15:15Z",
+    "round": "Semana 2027-01-04",
+    "home": "Albacete",
+    "away": "FC Andorra"
+  },
+  {
+    "id": "espn_401883069",
+    "league": "segunda",
+    "date": "2027-01-09T17:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Almería",
+    "away": "Las Palmas"
+  },
+  {
+    "id": "espn_401882283",
+    "league": "segunda",
+    "date": "2027-01-09T17:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Mallorca",
+    "away": "Real Oviedo"
+  },
+  {
+    "id": "espn_401878282",
+    "league": "otra",
+    "date": "2027-01-09T17:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Dundee United",
+    "away": "Rangers"
+  },
+  {
+    "id": "espn_401882427",
+    "league": "liga_f",
+    "date": "2027-01-09T18:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Atlético Madrid",
+    "away": "Espanyol"
+  },
+  {
+    "id": "fd_564810",
+    "league": "primera",
+    "date": "2027-01-09T20:00:00Z",
+    "round": "Jornada 19",
+    "home": "Real Madrid CF",
+    "away": "Levante UD"
+  },
+  {
+    "id": "espn_401883067",
+    "league": "segunda",
+    "date": "2027-01-09T20:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Ceuta",
+    "away": "Girona"
   }
 ]
