@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T14:25:51.095Z",
+  "actualizado": "2026-12-31T22:39:07.911Z",
   "avisos": [],
   "equipos": [
     {
@@ -10549,13 +10549,13 @@
           "assists": 0,
           "yc": 0,
           "rc": 0,
-          "fantasyStatus": "doubtful",
+          "fantasyStatus": "injured",
           "fantasyPts": 127,
           "fantasyAvg": 7.470588235294118,
           "valor": 52983293,
           "alias": "Courtois",
-          "status": "duda",
-          "motivo": "Duda",
+          "status": "baja",
+          "motivo": "Lesionado",
           "titular": 0.94,
           "rendimiento": 7.47,
           "importancia": 0.94
@@ -11174,13 +11174,13 @@
           "assists": 0,
           "yc": 0,
           "rc": 0,
-          "fantasyStatus": "ok",
+          "fantasyStatus": "injured",
           "fantasyPts": 13,
           "fantasyAvg": 1.0833333333333333,
           "valor": 954248,
           "alias": "Endrick",
-          "status": "ok",
-          "motivo": null,
+          "status": "baja",
+          "motivo": "Lesionado",
           "titular": 0.06,
           "rendimiento": 1.08,
           "importancia": 0.04
