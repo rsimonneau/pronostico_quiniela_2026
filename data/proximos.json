@@ -542,5 +542,101 @@
     "round": "Semana 2027-01-04",
     "home": "Ceuta",
     "away": "Girona"
+  },
+  {
+    "id": "espn_401882428",
+    "league": "liga_f",
+    "date": "2027-01-10T11:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Athletic Club",
+    "away": "Deportivo"
+  },
+  {
+    "id": "espn_401882425",
+    "league": "liga_f",
+    "date": "2027-01-10T11:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Granada",
+    "away": "Tenerife"
+  },
+  {
+    "id": "espn_401882421",
+    "league": "liga_f",
+    "date": "2027-01-10T11:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Sevilla",
+    "away": "Valencia"
+  },
+  {
+    "id": "fd_564814",
+    "league": "primera",
+    "date": "2027-01-10T13:00:00Z",
+    "round": "Jornada 19",
+    "home": "Deportivo Alavés",
+    "away": "Real Sociedad de Fútbol"
+  },
+  {
+    "id": "espn_401882280",
+    "league": "segunda",
+    "date": "2027-01-10T13:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Tenerife",
+    "away": "Burgos"
+  },
+  {
+    "id": "fd_564816",
+    "league": "primera",
+    "date": "2027-01-10T15:15:00Z",
+    "round": "Jornada 19",
+    "home": "RCD Espanyol de Barcelona",
+    "away": "Real Betis Balompié"
+  },
+  {
+    "id": "fd_564817",
+    "league": "primera",
+    "date": "2027-01-10T15:15:00Z",
+    "round": "Jornada 19",
+    "home": "Valencia CF",
+    "away": "Málaga CF"
+  },
+  {
+    "id": "espn_401883066",
+    "league": "segunda",
+    "date": "2027-01-10T15:15Z",
+    "round": "Semana 2027-01-04",
+    "home": "Leganés",
+    "away": "Eibar"
+  },
+  {
+    "id": "fd_564808",
+    "league": "primera",
+    "date": "2027-01-10T17:30:00Z",
+    "round": "Jornada 19",
+    "home": "Athletic Club",
+    "away": "Villarreal CF"
+  },
+  {
+    "id": "espn_401882281",
+    "league": "segunda",
+    "date": "2027-01-10T17:30Z",
+    "round": "Semana 2027-01-04",
+    "home": "Sporting Gijón",
+    "away": "Córdoba"
+  },
+  {
+    "id": "fd_564811",
+    "league": "primera",
+    "date": "2027-01-10T20:00:00Z",
+    "round": "Jornada 19",
+    "home": "CA Osasuna",
+    "away": "FC Barcelona"
+  },
+  {
+    "id": "espn_401883068",
+    "league": "segunda",
+    "date": "2027-01-10T20:00Z",
+    "round": "Semana 2027-01-04",
+    "home": "Castellón",
+    "away": "Cádiz"
   }
 ]
