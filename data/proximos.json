@@ -638,5 +638,21 @@
     "round": "Semana 2027-01-04",
     "home": "Castellón",
     "away": "Cádiz"
+  },
+  {
+    "id": "espn_401883065",
+    "league": "segunda",
+    "date": "2027-01-11T19:30Z",
+    "round": "Semana 2027-01-11",
+    "home": "Real Sociedad II",
+    "away": "Eldense"
+  },
+  {
+    "id": "fd_564815",
+    "league": "primera",
+    "date": "2027-01-11T20:00:00Z",
+    "round": "Jornada 19",
+    "home": "Sevilla FC",
+    "away": "RC Celta de Vigo"
   }
 ]
