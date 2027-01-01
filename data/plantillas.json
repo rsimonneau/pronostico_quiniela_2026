@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T14:53:36.512Z",
+  "actualizado": "2027-01-01T22:42:16.892Z",
   "avisos": [],
   "equipos": [
     {
@@ -2090,13 +2090,13 @@
           "assists": 0,
           "yc": 0,
           "rc": 0,
-          "fantasyStatus": "ok",
+          "fantasyStatus": "doubtful",
           "fantasyPts": 87,
           "fantasyAvg": 5.4375,
           "valor": 58845933,
           "alias": "Eric",
-          "status": "ok",
-          "motivo": null,
+          "status": "duda",
+          "motivo": "Duda",
           "titular": 0.72,
           "rendimiento": 5.44,
           "importancia": 0.7
